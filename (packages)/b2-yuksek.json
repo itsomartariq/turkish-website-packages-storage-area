@@ -1,0 +1,2036 @@
+{
+  "name": "B2 · Yüksek",
+  "description": "Upper-intermediate business, media, and abstract Turkish ordered by Yeni Hitit TÖMER Book 3.",
+  "cefr": "B2",
+  "content": [
+    {
+      "en": "Scotland",
+      "tr": "İskoçya",
+      "theme": "Western Europe",
+      "pos": "n",
+      "ipa": "[iskoʧja]"
+    },
+    {
+      "en": "to burn out",
+      "tr": "yanıp bitmek",
+      "theme": "Electricity",
+      "pos": "v",
+      "ipa": "[janip bitmæk]"
+    },
+    {
+      "en": "pitcher (earthenware)",
+      "tr": "testi",
+      "theme": "Containers",
+      "pos": "n",
+      "ipa": "[tæsti]",
+      "role": "object"
+    },
+    {
+      "en": "shoestring",
+      "tr": "bağ",
+      "theme": "Footwear",
+      "pos": "n",
+      "ipa": "[ba:]",
+      "role": "object"
+    },
+    {
+      "en": "worrying",
+      "tr": "endişe",
+      "theme": "Feelings. Emotions",
+      "pos": "n",
+      "ipa": "[ændiʃæ]"
+    },
+    {
+      "en": "navel",
+      "tr": "göbek",
+      "theme": "Human body",
+      "pos": "n",
+      "ipa": "[gøbæk]"
+    },
+    {
+      "en": "to be worried",
+      "tr": "endişelenmek",
+      "theme": "Feelings. Emotions",
+      "pos": "v",
+      "ipa": "[ændiʃælænmæk]"
+    },
+    {
+      "en": "complicated",
+      "tr": "karmaşık",
+      "theme": "Tools",
+      "pos": "adj",
+      "ipa": "[karmaʃık]"
+    },
+    {
+      "en": "waist",
+      "tr": "bel",
+      "theme": "Human body",
+      "pos": "n",
+      "ipa": "[bæʎ]"
+    },
+    {
+      "en": "fake (forged)",
+      "tr": "sahte",
+      "theme": "Breaking the law. Criminals. Part 1",
+      "pos": "n",
+      "ipa": "[sahtæ]"
+    },
+    {
+      "en": "to reproach",
+      "tr": "sitem etmek",
+      "theme": "Verbs N-S",
+      "pos": "v",
+      "ipa": "[sitæm ætmæk]"
+    },
+    {
+      "en": "temporary",
+      "tr": "geçici",
+      "theme": "Time. Miscellaneous",
+      "pos": "adj",
+      "ipa": "[gæʧiʤi]"
+    },
+    {
+      "en": "saying",
+      "tr": "deyim",
+      "theme": "Discussion, conversation. Part 1",
+      "pos": "n",
+      "ipa": "[dæjım]"
+    },
+    {
+      "en": "golf",
+      "tr": "golf",
+      "theme": "Kinds of sports. Miscellaneous",
+      "pos": "n",
+      "ipa": "[goʎf]"
+    },
+    {
+      "en": "golf trolley",
+      "tr": "golf arabası",
+      "theme": "Tennis. Golf",
+      "pos": "phrase",
+      "ipa": "[goʎf arabası]"
+    },
+    {
+      "en": "silent movies",
+      "tr": "sessiz film",
+      "theme": "Cinema",
+      "pos": "phrase",
+      "ipa": "[sæssiz film]"
+    },
+    {
+      "en": "drum",
+      "tr": "davul",
+      "theme": "Music. Pop music",
+      "pos": "n",
+      "ipa": "[davul]"
+    },
+    {
+      "en": "to betray",
+      "tr": "ihanet etmek",
+      "theme": "War. Military actions. Part 2",
+      "pos": "v",
+      "ipa": "[ihanæt ætmæk]"
+    },
+    {
+      "en": "betrayer",
+      "tr": "ihanet eden",
+      "theme": "War. Military actions. Part 2",
+      "pos": "phrase",
+      "ipa": "[ihanæt ædæn]"
+    },
+    {
+      "en": "betrayal",
+      "tr": "ihanet",
+      "theme": "War. Military actions. Part 2",
+      "pos": "n",
+      "ipa": "[ihanæt]"
+    },
+    {
+      "en": "planet",
+      "tr": "gezegen",
+      "theme": "Outer space",
+      "pos": "n",
+      "ipa": "[gæzægæn]"
+    },
+    {
+      "en": "naïve",
+      "tr": "saf",
+      "theme": "Character. Personality",
+      "pos": "adj",
+      "ipa": "[saf]"
+    },
+    {
+      "en": "viewer",
+      "tr": "izleyici",
+      "theme": "Rest. Games. Miscellaneous",
+      "pos": "n",
+      "ipa": "[izlæjıʤi]"
+    },
+    {
+      "en": "the rest",
+      "tr": "geri kalan",
+      "theme": "Numbers. Miscellaneous",
+      "pos": "phrase",
+      "ipa": "[gæri kalan]"
+    },
+    {
+      "en": "congenital",
+      "tr": "doğuştan",
+      "theme": "Symptoms. Treatments. Part 2",
+      "pos": "adj",
+      "ipa": "[douʃtan]"
+    },
+    {
+      "en": "play",
+      "tr": "tiyatro oyunu",
+      "theme": "Theater",
+      "pos": "phrase",
+      "ipa": "[tijatro ojunu]"
+    },
+    {
+      "en": "nowadays",
+      "tr": "bu günlerde",
+      "theme": "Time. Miscellaneous",
+      "pos": "adv",
+      "ipa": "[bu gynlærdæ]"
+    },
+    {
+      "en": "chocolate",
+      "tr": "çikolatalı",
+      "theme": "Bread. Candy",
+      "pos": "adj",
+      "ipa": "[ʧikolatalı]"
+    },
+    {
+      "en": "to sweat (perspire)",
+      "tr": "terlemek",
+      "theme": "Symptoms. Treatments. Part 2",
+      "pos": "v",
+      "ipa": "[tærlæmæk]"
+    },
+    {
+      "en": "period, half",
+      "tr": "yarı",
+      "theme": "Football",
+      "pos": "n",
+      "ipa": "[jarı]"
+    },
+    {
+      "en": "astronomy",
+      "tr": "astronomi",
+      "theme": "Sciences. Disciplines",
+      "pos": "n",
+      "ipa": "[astronomi]"
+    },
+    {
+      "en": "to confess (criminal)",
+      "tr": "itiraf etmek",
+      "theme": "Verbs A-C",
+      "pos": "v",
+      "ipa": "[itiraf ætmæk]"
+    },
+    {
+      "en": "to complain",
+      "tr": "şikayet etmek",
+      "theme": "The most important verbs. Part 1",
+      "pos": "v",
+      "ipa": "[ʃikajæt ætmæk]"
+    },
+    {
+      "en": "for good",
+      "tr": "sonsuza kadar",
+      "theme": "Function words. Adverbs. Part 1",
+      "pos": "adv",
+      "ipa": "[sonsuza kadar]"
+    },
+    {
+      "en": "sunrise",
+      "tr": "güneşin doğuşu",
+      "theme": "Hours. Day and night",
+      "pos": "phrase",
+      "ipa": "[gynæʃin douʃu]"
+    },
+    {
+      "en": "cube",
+      "tr": "küp",
+      "theme": "Lines and shapes",
+      "pos": "n",
+      "ipa": "[kyp]"
+    },
+    {
+      "en": "clay",
+      "tr": "kil",
+      "theme": "Materials",
+      "pos": "n",
+      "ipa": "[kiʎ]"
+    },
+    {
+      "en": "leg",
+      "tr": "bacak",
+      "theme": "Human body",
+      "pos": "n",
+      "ipa": "[baʤak]"
+    },
+    {
+      "en": "jam",
+      "tr": "reçel",
+      "theme": "Food",
+      "pos": "n",
+      "ipa": "[ræʧæʎ], [marmælat]",
+      "alts": [
+        "marmelat"
+      ],
+      "role": "food"
+    },
+    {
+      "en": "cake",
+      "tr": "ufak kek",
+      "theme": "Bread. Candy",
+      "pos": "phrase",
+      "ipa": "[ufak kæk]"
+    },
+    {
+      "en": "grandson",
+      "tr": "erkek torun",
+      "theme": "Family members. Relatives",
+      "pos": "phrase",
+      "ipa": "[ærkæk torun]"
+    },
+    {
+      "en": "granddaughter",
+      "tr": "kız torun",
+      "theme": "Family members. Relatives",
+      "pos": "phrase",
+      "ipa": "[kız torun]"
+    },
+    {
+      "en": "neighbor",
+      "tr": "komşu",
+      "theme": "Friends. Coworkers",
+      "pos": "n",
+      "ipa": "[komʃu]",
+      "role": "person"
+    },
+    {
+      "en": "well-bred",
+      "tr": "terbiyeli",
+      "theme": "Children",
+      "pos": "adj",
+      "ipa": "[tærbijæli]"
+    },
+    {
+      "en": "trusting (naïve)",
+      "tr": "güvenen",
+      "theme": "Character. Personality",
+      "pos": "n",
+      "ipa": "[gyvænæn]"
+    },
+    {
+      "en": "sheet",
+      "tr": "çarşaf",
+      "theme": "Sleep. Dreams",
+      "pos": "n",
+      "ipa": "[ʧarʃaf]"
+    },
+    {
+      "en": "laugh, laughter",
+      "tr": "gülme",
+      "theme": "Humour. Laughter. Gladness",
+      "pos": "n",
+      "ipa": "[gyʎmæ]"
+    },
+    {
+      "en": "to tap (on the shoulder)",
+      "tr": "hafifçe vurmak",
+      "theme": "Discussion, conversation. Part 3",
+      "pos": "v",
+      "ipa": "[hafifʧæ vurmak]"
+    },
+    {
+      "en": "conflict",
+      "tr": "anlaşmazlık",
+      "theme": "Quarrels. Negative emotions",
+      "pos": "n",
+      "ipa": "[anlaʃmazlık]"
+    },
+    {
+      "en": "misunderstanding",
+      "tr": "yanlış anlama",
+      "theme": "Quarrels. Negative emotions",
+      "pos": "phrase",
+      "ipa": "[janlıʃ anlama]"
+    },
+    {
+      "en": "cataract",
+      "tr": "katarakt",
+      "theme": "Diseases",
+      "pos": "n",
+      "ipa": "[katarakt]"
+    },
+    {
+      "en": "vomiting",
+      "tr": "kusma",
+      "theme": "Symptoms. Treatments. Part 2",
+      "pos": "n",
+      "ipa": "[kusma]"
+    },
+    {
+      "en": "ophthalmologist",
+      "tr": "göz doktoru",
+      "theme": "Doctors",
+      "pos": "phrase",
+      "ipa": "[gøz doktoru]"
+    },
+    {
+      "en": "pediatrician",
+      "tr": "çocuk doktoru",
+      "theme": "Doctors",
+      "pos": "phrase",
+      "ipa": "[ʧoʤuk doktoru]"
+    },
+    {
+      "en": "gynecologist",
+      "tr": "kadın doktoru",
+      "theme": "Doctors",
+      "pos": "phrase",
+      "ipa": "[kadın doktoru]"
+    },
+    {
+      "en": "to whitewash",
+      "tr": "badanalamak",
+      "theme": "Repairs. Renovation",
+      "pos": "v",
+      "ipa": "[badanalamak]"
+    },
+    {
+      "en": "to arrange, to set up",
+      "tr": "ayarlamak",
+      "theme": "Office. Working in the office",
+      "pos": "v",
+      "ipa": "[ajarlamak]"
+    },
+    {
+      "en": "deal",
+      "tr": "anlaşma",
+      "theme": "Business processes. Part 1",
+      "pos": "n",
+      "ipa": "[anlaʃma]"
+    },
+    {
+      "en": "cubic meter",
+      "tr": "metre küp",
+      "theme": "Import and Export",
+      "pos": "phrase",
+      "ipa": "[mætræ kyp]"
+    },
+    {
+      "en": "soldier",
+      "tr": "asker",
+      "theme": "Military professions and ranks",
+      "pos": "n",
+      "ipa": "[askær]"
+    },
+    {
+      "en": "psychology",
+      "tr": "psikoloji",
+      "theme": "Sciences. Disciplines",
+      "pos": "n",
+      "ipa": "[psikoloʒi]"
+    },
+    {
+      "en": "portrait",
+      "tr": "portre",
+      "theme": "Painting",
+      "pos": "n",
+      "ipa": "[portræ]"
+    },
+    {
+      "en": "self-portrait",
+      "tr": "kendi portresi",
+      "theme": "Painting",
+      "pos": "phrase",
+      "ipa": "[kændi portræsi]"
+    },
+    {
+      "en": "to publish",
+      "tr": "yayımlamak",
+      "theme": "Books. Reading",
+      "pos": "v",
+      "ipa": "[jajımlamak]"
+    },
+    {
+      "en": "negative",
+      "tr": "negatif",
+      "theme": "Photography",
+      "pos": "n",
+      "ipa": "[nægatif]",
+      "role": "object"
+    },
+    {
+      "en": "laser",
+      "tr": "lazer",
+      "theme": "Tools",
+      "pos": "n",
+      "ipa": "[lazær]",
+      "role": "object"
+    },
+    {
+      "en": "ship's doctor",
+      "tr": "gemi doktoru",
+      "theme": "Ship",
+      "pos": "phrase",
+      "ipa": "[gæmi doktoru]"
+    },
+    {
+      "en": "to go by bicycle",
+      "tr": "bisikletle gitmek",
+      "theme": "Bicycle. Motorcycle",
+      "pos": "v",
+      "ipa": "[bisiklætlæ gitmæk]"
+    },
+    {
+      "en": "national day",
+      "tr": "ulusal bayram",
+      "theme": "Holidays. Event",
+      "pos": "phrase",
+      "ipa": "[ulusal bajram]"
+    },
+    {
+      "en": "Scottish",
+      "tr": "İskoçyalı",
+      "theme": "Western Europe",
+      "pos": "n",
+      "ipa": "[iskoʧjalı]"
+    },
+    {
+      "en": "Scottish",
+      "tr": "İskoç",
+      "theme": "Western Europe",
+      "pos": "adj",
+      "ipa": "[iskoʧ]"
+    },
+    {
+      "en": "Prague",
+      "tr": "Prag",
+      "theme": "Cities",
+      "pos": "n",
+      "ipa": "[prag]",
+      "role": "place"
+    },
+    {
+      "en": "to shiver (with cold)",
+      "tr": "titremek",
+      "theme": "Verbs N-S",
+      "pos": "v",
+      "ipa": "[titræmæk]"
+    },
+    {
+      "en": "percent",
+      "tr": "yüzde",
+      "theme": "Finances",
+      "pos": "n",
+      "ipa": "[juzdæ]"
+    },
+    {
+      "en": "cliff",
+      "tr": "kaya",
+      "theme": "Mountains",
+      "pos": "n",
+      "ipa": "[kaja]",
+      "role": "place"
+    },
+    {
+      "en": "archives",
+      "tr": "arşiv",
+      "theme": "Time. Miscellaneous",
+      "pos": "n",
+      "ipa": "[arʃiv]"
+    },
+    {
+      "en": "rock painting",
+      "tr": "kaya resmi",
+      "theme": "Ancient people",
+      "pos": "phrase",
+      "ipa": "[kaja ræsmi]"
+    },
+    {
+      "en": "lower back",
+      "tr": "alt bel",
+      "theme": "Human body",
+      "pos": "phrase",
+      "ipa": "[alt bæʎ]"
+    },
+    {
+      "en": "to wake",
+      "tr": "uyandırmak",
+      "theme": "Sleep. Dreams",
+      "pos": "v",
+      "ipa": "[ujandırmak]"
+    },
+    {
+      "en": "to deliver",
+      "tr": "doğurmak",
+      "theme": "Symptoms. Treatments. Part 2",
+      "pos": "v",
+      "ipa": "[dourmak]"
+    },
+    {
+      "en": "memory (faculty)",
+      "tr": "hafıza",
+      "theme": "Symptoms. Treatments. Part 3",
+      "pos": "n",
+      "ipa": "[hafıza]"
+    },
+    {
+      "en": "economical",
+      "tr": "tutumlu",
+      "theme": "Money",
+      "pos": "n",
+      "ipa": "[tutumlu]",
+      "role": "object"
+    },
+    {
+      "en": "swimming pool",
+      "tr": "havuz",
+      "theme": "Villa. Mansion",
+      "pos": "n",
+      "ipa": "[havuz]",
+      "role": "place"
+    },
+    {
+      "en": "employment agency",
+      "tr": "iş bulma bürosu",
+      "theme": "Kinds of business",
+      "pos": "phrase",
+      "ipa": "[iʃ bulma byrosu]"
+    },
+    {
+      "en": "geometry",
+      "tr": "geometri",
+      "theme": "Sciences. Disciplines",
+      "pos": "n",
+      "ipa": "[gæomætri]"
+    },
+    {
+      "en": "depth (deep water)",
+      "tr": "derinlik",
+      "theme": "Sea. Ocean",
+      "pos": "n",
+      "ipa": "[dærinlik]",
+      "role": "place"
+    },
+    {
+      "en": "thunder",
+      "tr": "gök gürültüsü",
+      "theme": "Severe weather. Natural disasters",
+      "pos": "phrase",
+      "ipa": "[gøk gyryltysy]"
+    },
+    {
+      "en": "unclear",
+      "tr": "donuk",
+      "theme": "Modifiers. Adjectives. Part 2",
+      "pos": "adj",
+      "ipa": "[donuk]"
+    },
+    {
+      "en": "formula",
+      "tr": "formül",
+      "theme": "Numbers. Miscellaneous",
+      "pos": "n",
+      "ipa": "[formyl]"
+    },
+    {
+      "en": "seam",
+      "tr": "dikiş",
+      "theme": "Clothing. Miscellaneous",
+      "pos": "n",
+      "ipa": "[dikiʃ]"
+    },
+    {
+      "en": "to approve",
+      "tr": "onaylamak",
+      "theme": "Agreement. Refusal",
+      "pos": "v",
+      "ipa": "[onajlamak]"
+    },
+    {
+      "en": "to go upstairs",
+      "tr": "üst kata çıkmak",
+      "theme": "House. Dwelling",
+      "pos": "v",
+      "ipa": "[just kata ʧikmak]"
+    },
+    {
+      "en": "dishwasher",
+      "tr": "bulaşık makinesi",
+      "theme": "Kitchen",
+      "pos": "phrase",
+      "ipa": "[bulaʃık makinæsi]"
+    },
+    {
+      "en": "sewing machine",
+      "tr": "dikiş makinesi",
+      "theme": "Household appliances",
+      "pos": "phrase",
+      "ipa": "[dikiʃ makinæsi]"
+    },
+    {
+      "en": "theory",
+      "tr": "teori",
+      "theme": "Business processes. Part 1",
+      "pos": "n",
+      "ipa": "[tæori]"
+    },
+    {
+      "en": "trade show",
+      "tr": "ticari gösteri",
+      "theme": "Show. Exhibition",
+      "pos": "phrase",
+      "ipa": "[tiʤari gøstæri]"
+    },
+    {
+      "en": "scandalous",
+      "tr": "rezil",
+      "theme": "Mass Media",
+      "pos": "adj",
+      "ipa": "[ræziʎ], [utanılaʤak]",
+      "alts": [
+        "utanılacak"
+      ]
+    },
+    {
+      "en": "Secretary",
+      "tr": "bakan",
+      "theme": "Officials. Priests",
+      "pos": "n",
+      "ipa": "[bakan]"
+    },
+    {
+      "en": "producer",
+      "tr": "yapımcı",
+      "theme": "Art professions",
+      "pos": "n",
+      "ipa": "[japımʤı]",
+      "role": "person"
+    },
+    {
+      "en": "scriptwriter",
+      "tr": "senaryo yazarı",
+      "theme": "Art professions",
+      "pos": "phrase",
+      "ipa": "[sænarʲo jazarı]"
+    },
+    {
+      "en": "episode",
+      "tr": "kısım",
+      "theme": "Books. Reading",
+      "pos": "n",
+      "ipa": "[kısım]",
+      "role": "object"
+    },
+    {
+      "en": "to shuffle (cards)",
+      "tr": "karıştırmak",
+      "theme": "Games. Playing cards",
+      "pos": "v",
+      "ipa": "[karıʃtırmak]"
+    },
+    {
+      "en": "rules (of game)",
+      "tr": "oyun kuralları",
+      "theme": "Casino. Roulette",
+      "pos": "phrase",
+      "ipa": "[ojun kuralları]"
+    },
+    {
+      "en": "website",
+      "tr": "internet sitesi",
+      "theme": "Internet. E-mail",
+      "pos": "phrase",
+      "ipa": "[intærnæt sitæsi]"
+    },
+    {
+      "en": "to slow down (to brake)",
+      "tr": "yavaşlamak",
+      "theme": "Cars. Bodywork",
+      "pos": "v",
+      "ipa": "[javaʃlamak]"
+    },
+    {
+      "en": "Mexico",
+      "tr": "Meksika",
+      "theme": "North America",
+      "pos": "n",
+      "ipa": "[mæksika]"
+    },
+    {
+      "en": "saint",
+      "tr": "aziz",
+      "theme": "Faith. Christianity. Islam",
+      "pos": "n",
+      "ipa": "[aziz]"
+    },
+    {
+      "en": "to greet",
+      "tr": "selamlamak",
+      "theme": "Greetings. Salutations. Farewells",
+      "pos": "v",
+      "ipa": "[sæʎamlamak]"
+    },
+    {
+      "en": "seven hundred",
+      "tr": "yedi yüz",
+      "theme": "Cardinal numbers. Part 2",
+      "pos": "phrase",
+      "ipa": "[jædi juz]"
+    },
+    {
+      "en": "digit, figure",
+      "tr": "rakam",
+      "theme": "Numbers. Miscellaneous",
+      "pos": "n",
+      "ipa": "[rakam]"
+    },
+    {
+      "en": "to boast",
+      "tr": "övünmek",
+      "theme": "The most important verbs. Part 1",
+      "pos": "v",
+      "ipa": "[øvynmæk]"
+    },
+    {
+      "en": "to doubt (have doubts)",
+      "tr": "tereddüt etmek",
+      "theme": "The most important verbs. Part 2",
+      "pos": "v",
+      "ipa": "[tæræddyt ætmæk]"
+    },
+    {
+      "en": "to expect (foresee)",
+      "tr": "önceden görmek",
+      "theme": "The most important verbs. Part 2",
+      "pos": "v",
+      "ipa": "[ønʤædæn gørmæk]"
+    },
+    {
+      "en": "to have breakfast",
+      "tr": "kahvaltı yapmak",
+      "theme": "The most important verbs. Part 2",
+      "pos": "v",
+      "ipa": "[kahvaltı japmak]"
+    },
+    {
+      "en": "to insult",
+      "tr": "hakaret etmek",
+      "theme": "The most important verbs. Part 3",
+      "pos": "v",
+      "ipa": "[hakaræt ætmæk]"
+    },
+    {
+      "en": "secondly",
+      "tr": "ikinci olarak",
+      "theme": "Function words. Adverbs. Part 1",
+      "pos": "adv",
+      "ipa": "[ikinʤi olarak]"
+    },
+    {
+      "en": "any (no matter which)",
+      "tr": "herhangi biri",
+      "theme": "Function words. Adverbs. Part 2",
+      "pos": "phrase",
+      "ipa": "[hærhaŋi biri]"
+    },
+    {
+      "en": "working day",
+      "tr": "iş günü",
+      "theme": "Weekdays",
+      "pos": "phrase",
+      "ipa": "[iʃ gyny]"
+    },
+    {
+      "en": "trapezoid",
+      "tr": "yamuk",
+      "theme": "Lines and shapes",
+      "pos": "n",
+      "ipa": "[jamuk]"
+    },
+    {
+      "en": "sphere",
+      "tr": "küre",
+      "theme": "Lines and shapes",
+      "pos": "n",
+      "ipa": "[kyræ]"
+    },
+    {
+      "en": "platinum",
+      "tr": "platin",
+      "theme": "Metals",
+      "pos": "n",
+      "ipa": "[platin]"
+    },
+    {
+      "en": "old man",
+      "tr": "ihtiyar",
+      "theme": "Humans. Basic concepts",
+      "pos": "n",
+      "ipa": "[ihtijar]"
+    },
+    {
+      "en": "wrist",
+      "tr": "bilek",
+      "theme": "Human body",
+      "pos": "n",
+      "ipa": "[bilæk]"
+    },
+    {
+      "en": "slippers",
+      "tr": "terlik",
+      "theme": "Footwear",
+      "pos": "n",
+      "ipa": "[tærlik]",
+      "role": "object"
+    },
+    {
+      "en": "bow tie",
+      "tr": "papyon",
+      "theme": "Personal accessories",
+      "pos": "n",
+      "ipa": "[papʲon]",
+      "role": "object"
+    },
+    {
+      "en": "in vogue",
+      "tr": "modaya uygun",
+      "theme": "Clothing. Miscellaneous",
+      "pos": "adj",
+      "ipa": "[modaja ujgun]"
+    },
+    {
+      "en": "diamond",
+      "tr": "pırlanta",
+      "theme": "Jewelry",
+      "pos": "n",
+      "ipa": "[pırlanta]",
+      "role": "object"
+    },
+    {
+      "en": "veal",
+      "tr": "dana eti",
+      "theme": "Food",
+      "pos": "phrase",
+      "ipa": "[dana æti]"
+    },
+    {
+      "en": "seafood",
+      "tr": "deniz ürünleri",
+      "theme": "Food",
+      "pos": "phrase",
+      "ipa": "[dæniz jurynlæri]"
+    },
+    {
+      "en": "sturgeon",
+      "tr": "mersin balığı",
+      "theme": "Food",
+      "pos": "phrase",
+      "ipa": "[mærsin balı:]"
+    },
+    {
+      "en": "buttercream",
+      "tr": "krema",
+      "theme": "Food",
+      "pos": "n",
+      "ipa": "[kræma]",
+      "role": "food"
+    },
+    {
+      "en": "chewing gum",
+      "tr": "sakız",
+      "theme": "Food",
+      "pos": "n",
+      "ipa": "[sakız], [ʧiklæt]",
+      "alts": [
+        "çiklet"
+      ],
+      "role": "food"
+    },
+    {
+      "en": "champagne",
+      "tr": "şampanya",
+      "theme": "Drinks",
+      "pos": "n",
+      "ipa": "[ʃampaɲja]",
+      "role": "food"
+    },
+    {
+      "en": "green tea",
+      "tr": "yeşil çay",
+      "theme": "Drinks",
+      "pos": "phrase",
+      "ipa": "[jæʃiʎ ʧaj]"
+    },
+    {
+      "en": "eggplant",
+      "tr": "patlıcan",
+      "theme": "Vegetables",
+      "pos": "n",
+      "ipa": "[patlıʤan]",
+      "role": "food"
+    },
+    {
+      "en": "pepper",
+      "tr": "dolma biber",
+      "theme": "Vegetables",
+      "pos": "phrase",
+      "ipa": "[dolma bibær]"
+    },
+    {
+      "en": "recipe",
+      "tr": "yemek tarifi",
+      "theme": "Cooked dishes",
+      "pos": "phrase",
+      "ipa": "[jæmæk tarifı]"
+    },
+    {
+      "en": "mashed potatoes",
+      "tr": "patates püresi",
+      "theme": "Cooked dishes",
+      "pos": "phrase",
+      "ipa": "[patatæs pyræsi]"
+    },
+    {
+      "en": "aperitif",
+      "tr": "aperatif",
+      "theme": "Restaurant",
+      "pos": "n",
+      "ipa": "[apæratif]",
+      "role": "place"
+    },
+    {
+      "en": "chief (boss)",
+      "tr": "şef",
+      "theme": "Friends. Coworkers",
+      "pos": "n",
+      "ipa": "[ʃæf]",
+      "role": "person"
+    },
+    {
+      "en": "elegant",
+      "tr": "zarif",
+      "theme": "Man. Woman",
+      "pos": "adj",
+      "ipa": "[zarif]"
+    },
+    {
+      "en": "kindergarten",
+      "tr": "anaokulu",
+      "theme": "Children",
+      "pos": "n",
+      "ipa": "[anaokulu]",
+      "role": "person"
+    },
+    {
+      "en": "ill-bred",
+      "tr": "terbiyesiz",
+      "theme": "Children",
+      "pos": "adj",
+      "ipa": "[tærbijæsiz]"
+    },
+    {
+      "en": "to divorce",
+      "tr": "boşanmak",
+      "theme": "Married couples. Family life",
+      "pos": "v",
+      "ipa": "[boʃanmak]"
+    },
+    {
+      "en": "to quarrel",
+      "tr": "kavga etmek",
+      "theme": "Married couples. Family life",
+      "pos": "v",
+      "ipa": "[kavga ætmæk]"
+    },
+    {
+      "en": "to seclude oneself",
+      "tr": "inzivaya çekilmek",
+      "theme": "Feelings. Emotions",
+      "pos": "v",
+      "ipa": "[inzivaja ʧækiʎmæk]"
+    },
+    {
+      "en": "to panic",
+      "tr": "panik yapmak",
+      "theme": "Feelings. Emotions",
+      "pos": "v",
+      "ipa": "[panik japmak]"
+    },
+    {
+      "en": "laziness",
+      "tr": "tembellik",
+      "theme": "Character. Personality",
+      "pos": "n",
+      "ipa": "[tæmbælik]"
+    },
+    {
+      "en": "sincerity",
+      "tr": "samimiyet",
+      "theme": "Character. Personality",
+      "pos": "n",
+      "ipa": "[samimijæt]"
+    },
+    {
+      "en": "unpleasant",
+      "tr": "sevimsiz",
+      "theme": "Character. Personality",
+      "pos": "adj",
+      "ipa": "[sævimsiz]"
+    },
+    {
+      "en": "blanket (comforter)",
+      "tr": "battaniye",
+      "theme": "Sleep. Dreams",
+      "pos": "n",
+      "ipa": "[battanijæ]"
+    },
+    {
+      "en": "to fall asleep",
+      "tr": "uykuya dalmak",
+      "theme": "Sleep. Dreams",
+      "pos": "v",
+      "ipa": "[ujkuja dalmak]"
+    },
+    {
+      "en": "to start laughing",
+      "tr": "gülmeye başlamak",
+      "theme": "Humour. Laughter. Gladness",
+      "pos": "v",
+      "ipa": "[gyʎmæjæ baʃlamak]"
+    },
+    {
+      "en": "glad, cheerful",
+      "tr": "sevinçli",
+      "theme": "Humour. Laughter. Gladness",
+      "pos": "adj",
+      "ipa": "[sævinʧli]"
+    },
+    {
+      "en": "riddle (poser)",
+      "tr": "bilmece",
+      "theme": "Discussion, conversation. Part 1",
+      "pos": "n",
+      "ipa": "[biʎmæʤæ]"
+    },
+    {
+      "en": "to ask a riddle",
+      "tr": "bilmece sormak",
+      "theme": "Discussion, conversation. Part 1",
+      "pos": "v",
+      "ipa": "[biʎmæʤæ sormak]"
+    },
+    {
+      "en": "oath (vow)",
+      "tr": "yemin",
+      "theme": "Discussion, conversation. Part 1",
+      "pos": "n",
+      "ipa": "[jæmin]"
+    },
+    {
+      "en": "to swear (an oath)",
+      "tr": "yemin etmek",
+      "theme": "Discussion, conversation. Part 1",
+      "pos": "v",
+      "ipa": "[jæmin ætmæk]"
+    },
+    {
+      "en": "to give back",
+      "tr": "iade etmek",
+      "theme": "Discussion, conversation. Part 2",
+      "pos": "v",
+      "ipa": "[iadæ ætmæk]"
+    },
+    {
+      "en": "to mock (make fun of)",
+      "tr": "alay etmek",
+      "theme": "Discussion, conversation. Part 2",
+      "pos": "v",
+      "ipa": "[alaj ætmæk]"
+    },
+    {
+      "en": "allusion",
+      "tr": "ima",
+      "theme": "Discussion, conversation. Part 2",
+      "pos": "n",
+      "ipa": "[ima]"
+    },
+    {
+      "en": "to allude",
+      "tr": "ima etmek",
+      "theme": "Discussion, conversation. Part 2",
+      "pos": "v",
+      "ipa": "[ima ætmæk]"
+    },
+    {
+      "en": "to wink",
+      "tr": "göz kırpmak",
+      "theme": "Discussion, conversation. Part 3",
+      "pos": "v",
+      "ipa": "[gøz kırpmak]"
+    },
+    {
+      "en": "successfully",
+      "tr": "başarıyla",
+      "theme": "Success. Good luck. Failure",
+      "pos": "adv",
+      "ipa": "[baʃarıjla]"
+    },
+    {
+      "en": "insult",
+      "tr": "hakaret",
+      "theme": "Quarrels. Negative emotions",
+      "pos": "n",
+      "ipa": "[hakaræt]"
+    },
+    {
+      "en": "insulted",
+      "tr": "aşağılanan",
+      "theme": "Quarrels. Negative emotions",
+      "pos": "adj",
+      "ipa": "[aʃaılanan]"
+    },
+    {
+      "en": "to be indignant",
+      "tr": "öfkelenmek",
+      "theme": "Quarrels. Negative emotions",
+      "pos": "v",
+      "ipa": "[øfkælænmæk]"
+    },
+    {
+      "en": "faint",
+      "tr": "baygınlık",
+      "theme": "Symptoms. Treatments. Part 1",
+      "pos": "n",
+      "ipa": "[bajgınlık]"
+    },
+    {
+      "en": "consciousness",
+      "tr": "bilinç",
+      "theme": "Symptoms. Treatments. Part 3",
+      "pos": "n",
+      "ipa": "[bilinʧ]"
+    },
+    {
+      "en": "to litter",
+      "tr": "çöp atmak",
+      "theme": "City. Life in the city",
+      "pos": "v",
+      "ipa": "[ʧop atmak]"
+    },
+    {
+      "en": "opera",
+      "tr": "opera",
+      "theme": "Urban institutions",
+      "pos": "n",
+      "ipa": "[opæra]",
+      "role": "place"
+    },
+    {
+      "en": "cash",
+      "tr": "nakit para",
+      "theme": "Money",
+      "pos": "phrase",
+      "ipa": "[nakit para]"
+    },
+    {
+      "en": "trash chute",
+      "tr": "çöp bacası",
+      "theme": "House. Entrance. Lift",
+      "pos": "phrase",
+      "ipa": "[ʧop baʤası]"
+    },
+    {
+      "en": "order",
+      "tr": "düzen",
+      "theme": "Apartment. Cleaning",
+      "pos": "n",
+      "ipa": "[dyzæn]"
+    },
+    {
+      "en": "trash",
+      "tr": "çöp",
+      "theme": "Kitchen",
+      "pos": "n",
+      "ipa": "[ʧop]",
+      "role": "place"
+    },
+    {
+      "en": "trash can",
+      "tr": "çöp kovası",
+      "theme": "Kitchen",
+      "pos": "phrase",
+      "ipa": "[ʧop kovası]"
+    },
+    {
+      "en": "video, VCR",
+      "tr": "video",
+      "theme": "Household appliances",
+      "pos": "n",
+      "ipa": "[vidæo]",
+      "role": "object"
+    },
+    {
+      "en": "video camera",
+      "tr": "video kamera",
+      "theme": "Household appliances",
+      "pos": "phrase",
+      "ipa": "[vidæokamæra]"
+    },
+    {
+      "en": "typewriter",
+      "tr": "daktilo",
+      "theme": "Household appliances",
+      "pos": "n",
+      "ipa": "[daktilo]",
+      "role": "object"
+    },
+    {
+      "en": "partnership",
+      "tr": "ortaklık",
+      "theme": "Business processes. Part 1",
+      "pos": "n",
+      "ipa": "[ortaklık]"
+    },
+    {
+      "en": "assortment",
+      "tr": "çeşitlilik",
+      "theme": "Business processes. Part 1",
+      "pos": "n",
+      "ipa": "[ʧæʃitlilik]"
+    },
+    {
+      "en": "life insurance",
+      "tr": "hayat sigortası",
+      "theme": "Business processes. Part 2",
+      "pos": "phrase",
+      "ipa": "[hajat sigortası]"
+    },
+    {
+      "en": "ruin",
+      "tr": "iflâs",
+      "theme": "Finances",
+      "pos": "n",
+      "ipa": "[ifʎas]"
+    },
+    {
+      "en": "to be ruined",
+      "tr": "iflâs etmek",
+      "theme": "Finances",
+      "pos": "v",
+      "ipa": "[ifʎas ætmæk]"
+    },
+    {
+      "en": "investment",
+      "tr": "yatırım",
+      "theme": "Finances",
+      "pos": "n",
+      "ipa": "[jatırım]"
+    },
+    {
+      "en": "to invest",
+      "tr": "yatırım yapmak",
+      "theme": "Finances",
+      "pos": "v",
+      "ipa": "[jatırım japmak]"
+    },
+    {
+      "en": "accounting",
+      "tr": "muhasebe",
+      "theme": "Finances",
+      "pos": "n",
+      "ipa": "[muhasæbæ]"
+    },
+    {
+      "en": "long distance",
+      "tr": "şehirlerarası",
+      "theme": "Telephone. Phone conversation",
+      "pos": "n",
+      "ipa": "[ʃæhirlerarası]"
+    },
+    {
+      "en": "long-distance call",
+      "tr": "şehirlerarası görüşme",
+      "theme": "Telephone. Phone conversation",
+      "pos": "phrase",
+      "ipa": "[ʃæhirlerarası gøryʃmæ]"
+    },
+    {
+      "en": "fountain pen",
+      "tr": "dolma kalem",
+      "theme": "Stationery",
+      "pos": "phrase",
+      "ipa": "[dolma kalæm]"
+    },
+    {
+      "en": "agenda (diary)",
+      "tr": "ajanda",
+      "theme": "Stationery",
+      "pos": "n",
+      "ipa": "[aʒanda]",
+      "role": "object"
+    },
+    {
+      "en": "calculator",
+      "tr": "hesap makinesi",
+      "theme": "Stationery",
+      "pos": "phrase",
+      "ipa": "[hæsap makinæsi]"
+    },
+    {
+      "en": "news agency",
+      "tr": "haber ajansı",
+      "theme": "Kinds of business",
+      "pos": "phrase",
+      "ipa": "[habær aʒansı]"
+    },
+    {
+      "en": "organizer",
+      "tr": "düzenleyici",
+      "theme": "Show. Exhibition",
+      "pos": "n",
+      "ipa": "[dyzænlæjıʤi]"
+    },
+    {
+      "en": "editor",
+      "tr": "editör",
+      "theme": "Mass Media",
+      "pos": "n",
+      "ipa": "[æditør]"
+    },
+    {
+      "en": "editor-in-chief",
+      "tr": "baş editör",
+      "theme": "Mass Media",
+      "pos": "phrase",
+      "ipa": "[baʃ æditør]"
+    },
+    {
+      "en": "peasant",
+      "tr": "köylü",
+      "theme": "Agriculture",
+      "pos": "n",
+      "ipa": "[køjly]",
+      "role": "place"
+    },
+    {
+      "en": "peasant",
+      "tr": "köylü kadın",
+      "theme": "Agriculture",
+      "pos": "phrase",
+      "ipa": "[køjly kadın]"
+    },
+    {
+      "en": "orchard",
+      "tr": "meyve bahçesi",
+      "theme": "Agriculture",
+      "pos": "phrase",
+      "ipa": "[mæjvæ bahʧæsi]"
+    },
+    {
+      "en": "foundation pile",
+      "tr": "kazık",
+      "theme": "Building. Building process",
+      "pos": "n",
+      "ipa": "[kazık]"
+    },
+    {
+      "en": "synthesis",
+      "tr": "sentez",
+      "theme": "Science. Research. Scientists",
+      "pos": "n",
+      "ipa": "[sæntæz]"
+    },
+    {
+      "en": "clown",
+      "tr": "palyaço",
+      "theme": "Art professions",
+      "pos": "n",
+      "ipa": "[paʎjaʧo]",
+      "role": "person"
+    },
+    {
+      "en": "rescuer",
+      "tr": "cankurtaran",
+      "theme": "Various professions",
+      "pos": "n",
+      "ipa": "[ʤaŋkurtaran]",
+      "role": "person"
+    },
+    {
+      "en": "semi-final",
+      "tr": "yarı final",
+      "theme": "Football",
+      "pos": "phrase",
+      "ipa": "[jarı final]"
+    },
+    {
+      "en": "to penalize",
+      "tr": "ceza vermek",
+      "theme": "Sports. Miscellaneous",
+      "pos": "v",
+      "ipa": "[ʤæza værmæk]"
+    },
+    {
+      "en": "headmaster",
+      "tr": "okul müdürü",
+      "theme": "School",
+      "pos": "phrase",
+      "ipa": "[okul mydyry]"
+    },
+    {
+      "en": "homework",
+      "tr": "ev ödevi",
+      "theme": "School",
+      "pos": "phrase",
+      "ipa": "[æv ødævi]"
+    },
+    {
+      "en": "grammar",
+      "tr": "gramer",
+      "theme": "Writing system. Orthography",
+      "pos": "n",
+      "ipa": "[gramær]"
+    },
+    {
+      "en": "ovation",
+      "tr": "şiddetli alkışlar",
+      "theme": "Theater",
+      "pos": "phrase",
+      "ipa": "[ʃiddætli alkiʃlar]"
+    },
+    {
+      "en": "musical instrument",
+      "tr": "müzik aleti",
+      "theme": "Music. Pop music",
+      "pos": "phrase",
+      "ipa": "[myzik alæti]"
+    },
+    {
+      "en": "clarinet",
+      "tr": "klarnet",
+      "theme": "Music. Pop music",
+      "pos": "n",
+      "ipa": "[klarnæt]"
+    },
+    {
+      "en": "accordion",
+      "tr": "akordeon",
+      "theme": "Music. Pop music",
+      "pos": "n",
+      "ipa": "[akordæon]"
+    },
+    {
+      "en": "buffet",
+      "tr": "açık büfe",
+      "theme": "Hotel",
+      "pos": "phrase",
+      "ipa": "[aʧık byfæ]"
+    },
+    {
+      "en": "bestseller",
+      "tr": "çok satılan kitap",
+      "theme": "Books. Reading",
+      "pos": "phrase",
+      "ipa": "[ʧok satılan kitap]"
+    },
+    {
+      "en": "mounted animal",
+      "tr": "doldurulmuş",
+      "theme": "Hunting. Fishing",
+      "pos": "n",
+      "ipa": "[doldurulmuʃ hajvan]"
+    },
+    {
+      "en": "to drown",
+      "tr": "suda boğulmak",
+      "theme": "Beach. Swimming",
+      "pos": "v",
+      "ipa": "[suda boulmak]"
+    },
+    {
+      "en": "speed",
+      "tr": "hız",
+      "theme": "Internet. E-mail",
+      "pos": "n",
+      "ipa": "[hız]"
+    },
+    {
+      "en": "to measure",
+      "tr": "ölçmek",
+      "theme": "Tools",
+      "pos": "v",
+      "ipa": "[øʎʧmæk]"
+    },
+    {
+      "en": "control column",
+      "tr": "kumanda kolu",
+      "theme": "Airplane",
+      "pos": "phrase",
+      "ipa": "[kumanda kolu]"
+    },
+    {
+      "en": "brake",
+      "tr": "fren",
+      "theme": "Cars. Bodywork",
+      "pos": "n",
+      "ipa": "[fræn]"
+    },
+    {
+      "en": "door handle",
+      "tr": "kapı kolu",
+      "theme": "Cars. Bodywork",
+      "pos": "phrase",
+      "ipa": "[kapı kolu]"
+    },
+    {
+      "en": "brake light",
+      "tr": "fren lambası",
+      "theme": "Cars. Bodywork",
+      "pos": "phrase",
+      "ipa": "[fræn lambası]"
+    },
+    {
+      "en": "speedometer",
+      "tr": "hız göstergesi",
+      "theme": "Cars. Passenger compartment",
+      "pos": "phrase",
+      "ipa": "[hız gøstærgæsi]"
+    },
+    {
+      "en": "fireworks",
+      "tr": "havai fişek",
+      "theme": "Holidays. Event",
+      "pos": "phrase",
+      "ipa": "[havai fiʃæk]"
+    },
+    {
+      "en": "to offer (a drink, etc.)",
+      "tr": "ikram etmek",
+      "theme": "Holidays. Event",
+      "pos": "v",
+      "ipa": "[ikram ætmæk]"
+    },
+    {
+      "en": "waltz",
+      "tr": "vals",
+      "theme": "Holidays. Event",
+      "pos": "n",
+      "ipa": "[vaʎs]"
+    },
+    {
+      "en": "panic",
+      "tr": "panik",
+      "theme": "War. Military actions. Part 2",
+      "pos": "n",
+      "ipa": "[panik]"
+    },
+    {
+      "en": "to survive",
+      "tr": "hayatta kalmak",
+      "theme": "War. Military actions. Part 2",
+      "pos": "v",
+      "ipa": "[hajatta kalmak]"
+    },
+    {
+      "en": "cartridge",
+      "tr": "fişek",
+      "theme": "Weapons",
+      "pos": "n",
+      "ipa": "[fiʃæk]"
+    },
+    {
+      "en": "weapons",
+      "tr": "silahlar",
+      "theme": "Weapons",
+      "pos": "n",
+      "ipa": "[silahlar]"
+    },
+    {
+      "en": "shell (projectile)",
+      "tr": "mermi",
+      "theme": "Weapons",
+      "pos": "n",
+      "ipa": "[mærmi]"
+    },
+    {
+      "en": "primitive (prehistoric)",
+      "tr": "ilkel",
+      "theme": "Ancient people",
+      "pos": "n",
+      "ipa": "[iʎkæl]"
+    },
+    {
+      "en": "earl",
+      "tr": "kont",
+      "theme": "Middle Ages",
+      "pos": "n",
+      "ipa": "[kont]"
+    },
+    {
+      "en": "shield",
+      "tr": "kalkan",
+      "theme": "Middle Ages",
+      "pos": "n",
+      "ipa": "[kalkan]"
+    },
+    {
+      "en": "ransom",
+      "tr": "fidye",
+      "theme": "Breaking the law. Criminals. Part 1",
+      "pos": "n",
+      "ipa": "[fidʲæ]"
+    },
+    {
+      "en": "to demand ransom",
+      "tr": "fidye istemek",
+      "theme": "Breaking the law. Criminals. Part 1",
+      "pos": "v",
+      "ipa": "[fidʲæ istæmæk]"
+    },
+    {
+      "en": "to damage",
+      "tr": "zarar vermek",
+      "theme": "Breaking the law. Criminals. Part 1",
+      "pos": "v",
+      "ipa": "[zarar værmæk]"
+    },
+    {
+      "en": "escort",
+      "tr": "muhafız takımı",
+      "theme": "Police. Law. Part 1",
+      "pos": "phrase",
+      "ipa": "[muhafız takımı]"
+    },
+    {
+      "en": "accomplice",
+      "tr": "suç ortağı",
+      "theme": "Police. Law. Part 1",
+      "pos": "phrase",
+      "ipa": "[suʧ ortaı]"
+    },
+    {
+      "en": "case (lawsuit)",
+      "tr": "dava",
+      "theme": "Police. Law. Part 2",
+      "pos": "n",
+      "ipa": "[dava]"
+    },
+    {
+      "en": "to prove",
+      "tr": "ispat etmek",
+      "theme": "Police. Law. Part 2",
+      "pos": "v",
+      "ipa": "[ispat ætmæk]"
+    },
+    {
+      "en": "Indian Ocean",
+      "tr": "Hint Okyanusu",
+      "theme": "Seas' and Oceans' names",
+      "pos": "phrase",
+      "ipa": "[hint okjanusu]"
+    },
+    {
+      "en": "Pacific Ocean",
+      "tr": "Pasifik Okyanusu",
+      "theme": "Seas' and Oceans' names",
+      "pos": "phrase",
+      "ipa": "[pasifik okjanusu]"
+    },
+    {
+      "en": "Mont Blanc",
+      "tr": "Mont Blanc",
+      "theme": "Mountains names",
+      "pos": "phrase",
+      "ipa": "[mont blan]"
+    },
+    {
+      "en": "upstream",
+      "tr": "nehirden yukarı",
+      "theme": "Rivers",
+      "pos": "adv",
+      "ipa": "[næhirdæn jukarı]"
+    },
+    {
+      "en": "bud (on shrub, tree)",
+      "tr": "tomurcuk",
+      "theme": "Forest",
+      "pos": "n",
+      "ipa": "[tomurʤuk]",
+      "role": "place"
+    },
+    {
+      "en": "silence (quiet)",
+      "tr": "sessizlik",
+      "theme": "Noises. Sounds",
+      "pos": "n",
+      "ipa": "[sæssizlik]"
+    },
+    {
+      "en": "moose",
+      "tr": "Avrupa musu",
+      "theme": "Wild animals",
+      "pos": "phrase",
+      "ipa": "[avrupa musu]"
+    },
+    {
+      "en": "parrot",
+      "tr": "papağan",
+      "theme": "Birds",
+      "pos": "n",
+      "ipa": "[papa:n]",
+      "role": "animal"
+    },
+    {
+      "en": "monitor lizard",
+      "tr": "varan",
+      "theme": "Amphibians. Reptiles",
+      "pos": "n",
+      "ipa": "[varan]",
+      "role": "animal"
+    },
+    {
+      "en": "to bite",
+      "tr": "ısırmak",
+      "theme": "Actions of animals",
+      "pos": "v",
+      "ipa": "[ısırmak]"
+    },
+    {
+      "en": "to sniff",
+      "tr": "koklamak",
+      "theme": "Actions of animals",
+      "pos": "v",
+      "ipa": "[koklamak]"
+    },
+    {
+      "en": "pet store",
+      "tr": "evcil hayvan dükkanı",
+      "theme": "Animal care",
+      "pos": "phrase",
+      "ipa": "[ævʤiʎ hajvan dykkanı]"
+    },
+    {
+      "en": "oak",
+      "tr": "meşe",
+      "theme": "Trees",
+      "pos": "n",
+      "ipa": "[mæʃæ]"
+    },
+    {
+      "en": "linden tree",
+      "tr": "ıhlamur",
+      "theme": "Trees",
+      "pos": "n",
+      "ipa": "[ıhlamur]"
+    },
+    {
+      "en": "willow",
+      "tr": "söğüt",
+      "theme": "Trees",
+      "pos": "n",
+      "ipa": "[søjut]"
+    },
+    {
+      "en": "russula",
+      "tr": "çiğ yenen mantar",
+      "theme": "Mushrooms",
+      "pos": "phrase",
+      "ipa": "[ʧi: jænæn mantar]"
+    },
+    {
+      "en": "oats",
+      "tr": "yulaf",
+      "theme": "Cereals, grains",
+      "pos": "n",
+      "ipa": "[julaf]",
+      "role": "food"
+    },
+    {
+      "en": "Spanish",
+      "tr": "İspanyol",
+      "theme": "Western Europe",
+      "pos": "adj",
+      "ipa": "[ispaɲʲol]"
+    },
+    {
+      "en": "Bolivia",
+      "tr": "Bolivya",
+      "theme": "Central and South America",
+      "pos": "n",
+      "ipa": "[bolivja]"
+    },
+    {
+      "en": "Libya",
+      "tr": "Libya",
+      "theme": "Africa",
+      "pos": "n",
+      "ipa": "[libja]"
+    },
+    {
+      "en": "Brussels",
+      "tr": "Brüksel",
+      "theme": "Cities",
+      "pos": "n",
+      "ipa": "[bryksæʎ]",
+      "role": "place"
+    },
+    {
+      "en": "Saint Petersburg",
+      "tr": "Saint Petersburg",
+      "theme": "Cities",
+      "pos": "phrase",
+      "ipa": "[sant pætærburg]"
+    },
+    {
+      "en": "national anthem",
+      "tr": "milli marş",
+      "theme": "Politics. Government. Part 1",
+      "pos": "phrase",
+      "ipa": "[milli marʃ]"
+    },
+    {
+      "en": "democracy",
+      "tr": "demokrasi",
+      "theme": "Politics. Government. Part 1",
+      "pos": "n",
+      "ipa": "[dæmokrasi]"
+    },
+    {
+      "en": "voting",
+      "tr": "oy verme",
+      "theme": "Politics. Government. Part 1",
+      "pos": "phrase",
+      "ipa": "[oj værmæ]"
+    },
+    {
+      "en": "to vote",
+      "tr": "oy vermek",
+      "theme": "Politics. Government. Part 1",
+      "pos": "v",
+      "ipa": "[oj værmæk]"
+    },
+    {
+      "en": "committee",
+      "tr": "komite",
+      "theme": "Politics. Government. Part 2",
+      "pos": "n",
+      "ipa": "[komitæ], [kurul]",
+      "alts": [
+        "kurul"
+      ]
+    },
+    {
+      "en": "to exploit (workers)",
+      "tr": "sömürmek",
+      "theme": "Politics. Government. Part 2",
+      "pos": "v",
+      "ipa": "[sømyrmæk]"
+    },
+    {
+      "en": "Hindu",
+      "tr": "Hindu",
+      "theme": "Major religious groups. Confessions",
+      "pos": "n",
+      "ipa": "[hindu]"
+    },
+    {
+      "en": "progress",
+      "tr": "ilerleme",
+      "theme": "Various useful words",
+      "pos": "n",
+      "ipa": "[ilærlæmæ]"
+    },
+    {
+      "en": "incomprehensible",
+      "tr": "anlaşılmaz",
+      "theme": "Modifiers. Adjectives. Part 1",
+      "pos": "n",
+      "ipa": "[anlaʃılmaz]"
+    },
+    {
+      "en": "insignificant",
+      "tr": "önemsiz",
+      "theme": "Modifiers. Adjectives. Part 1",
+      "pos": "adj",
+      "ipa": "[ønæmsiz]"
+    },
+    {
+      "en": "public (open to all)",
+      "tr": "kamu",
+      "theme": "Modifiers. Adjectives. Part 2",
+      "pos": "n",
+      "ipa": "[kamu]"
+    },
+    {
+      "en": "risky",
+      "tr": "riskli",
+      "theme": "Modifiers. Adjectives. Part 2",
+      "pos": "adj",
+      "ipa": "[riskli]"
+    },
+    {
+      "en": "sad",
+      "tr": "kederli",
+      "theme": "Modifiers. Adjectives. Part 2",
+      "pos": "n",
+      "ipa": "[kædærli]"
+    },
+    {
+      "en": "to address (speak to)",
+      "tr": "hitap etmek",
+      "theme": "Verbs A-C",
+      "pos": "v",
+      "ipa": "[hitap ætmæk]"
+    },
+    {
+      "en": "to deprive",
+      "tr": "mahrum etmek",
+      "theme": "Verbs D-G",
+      "pos": "v",
+      "ipa": "[mahrum ætmæk]"
+    },
+    {
+      "en": "to doubt (have doubts)",
+      "tr": "tereddüt emek",
+      "theme": "Verbs D-G",
+      "pos": "v",
+      "ipa": "[tæræddyt ætmæk]"
+    },
+    {
+      "en": "to infect",
+      "tr": "bulaştırmak",
+      "theme": "Verbs H-M",
+      "pos": "v",
+      "ipa": "[bulaʃtırmak]"
+    },
+    {
+      "en": "to inspire",
+      "tr": "ilham vermek",
+      "theme": "Verbs H-M",
+      "pos": "v",
+      "ipa": "[iʎham værmæk]"
+    },
+    {
+      "en": "to predominate",
+      "tr": "üstün olmak",
+      "theme": "Verbs N-S",
+      "pos": "v",
+      "ipa": "[ustyn olmak]"
+    },
+    {
+      "en": "to shine (gleam)",
+      "tr": "parlamak",
+      "theme": "Verbs N-S",
+      "pos": "v",
+      "ipa": "[parlamak]"
+    }
+  ]
+}
