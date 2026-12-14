@@ -1,0 +1,8448 @@
+{
+  "name": "Ankara Universite TÖMER A1 all vocab frequency sorted",
+  "description": "All 1,318 lemmatized Turkish vocabulary words from Yeni Hitit 1 Ders Kitabi (pages 5-79, Ankara Üniversitesi TÖMER A1), strictly ordered from most used to least used in one continuous list.",
+  "cefr": "A1",
+  "content": [
+    {
+      "en": "one",
+      "tr": "bir",
+      "pos": "n",
+      "ipa": "[bir]"
+    },
+    {
+      "en": "question particle (is/do?)",
+      "tr": "mi",
+      "pos": "adv",
+      "ipa": "[mi]"
+    },
+    {
+      "en": "I, me",
+      "tr": "ben",
+      "pos": "n",
+      "ipa": "[bæn]"
+    },
+    {
+      "en": "very, much, many",
+      "tr": "çok",
+      "pos": "n",
+      "ipa": "[ʧok]"
+    },
+    {
+      "en": "and",
+      "tr": "ve",
+      "pos": "n",
+      "ipa": "[væ]"
+    },
+    {
+      "en": "he, she, it",
+      "tr": "o",
+      "pos": "n",
+      "ipa": "[o]"
+    },
+    {
+      "en": "there is, exists, have",
+      "tr": "var",
+      "pos": "adj",
+      "ipa": "[var]"
+    },
+    {
+      "en": "this",
+      "tr": "bu",
+      "pos": "pron",
+      "ipa": "[bu]"
+    },
+    {
+      "en": "to do",
+      "tr": "yapmak",
+      "pos": "v",
+      "ipa": "[japmak], [ætmæk]",
+      "alts": [
+        "etmek"
+      ]
+    },
+    {
+      "en": "also, too, as well",
+      "tr": "de",
+      "pos": "conj",
+      "ipa": "[dæ]"
+    },
+    {
+      "en": "what",
+      "tr": "ne",
+      "pos": "pron",
+      "ipa": "[næ]"
+    },
+    {
+      "en": "house",
+      "tr": "ev",
+      "pos": "n",
+      "ipa": "[æv]",
+      "role": "place"
+    },
+    {
+      "en": "to go",
+      "tr": "gitmek",
+      "pos": "v",
+      "ipa": "[gitmæk]"
+    },
+    {
+      "en": "food, meal",
+      "tr": "yemek",
+      "pos": "n",
+      "ipa": "[jæmæk]"
+    },
+    {
+      "en": "hour",
+      "tr": "saat",
+      "pos": "n",
+      "ipa": "[sa:t]",
+      "role": "object"
+    },
+    {
+      "en": "to be",
+      "tr": "olmak",
+      "pos": "v",
+      "ipa": "[olmak]"
+    },
+    {
+      "en": "you (to a group)",
+      "tr": "siz",
+      "pos": "n",
+      "ipa": "[siz]"
+    },
+    {
+      "en": "time",
+      "tr": "zaman",
+      "pos": "n",
+      "ipa": "[zaman], [vakit]",
+      "alts": [
+        "vakit"
+      ]
+    },
+    {
+      "en": "day",
+      "tr": "gün",
+      "pos": "n",
+      "ipa": "[gyn]"
+    },
+    {
+      "en": "to take, to buy",
+      "tr": "almak",
+      "pos": "v",
+      "ipa": "[almak]"
+    },
+    {
+      "en": "to do",
+      "tr": "etmek",
+      "pos": "v",
+      "ipa": "[japmak], [ætmæk]",
+      "alts": [
+        "etmek"
+      ]
+    },
+    {
+      "en": "you",
+      "tr": "sen",
+      "pos": "n",
+      "ipa": "[sæn]"
+    },
+    {
+      "en": "after, later",
+      "tr": "sonra",
+      "pos": "n",
+      "ipa": "[sonra]"
+    },
+    {
+      "en": "name",
+      "tr": "ad",
+      "pos": "n",
+      "ipa": "[ad], [isim]",
+      "alts": [
+        "isim"
+      ]
+    },
+    {
+      "en": "who",
+      "tr": "kim",
+      "pos": "pron",
+      "ipa": "[kim]"
+    },
+    {
+      "en": "here, this place",
+      "tr": "bura",
+      "pos": "pron",
+      "ipa": "[bura]"
+    },
+    {
+      "en": "to want",
+      "tr": "istemek",
+      "pos": "v",
+      "ipa": "[istæmæk]"
+    },
+    {
+      "en": "not (nominal negation)",
+      "tr": "değil",
+      "pos": "adv",
+      "ipa": "[dæːil]"
+    },
+    {
+      "en": "good",
+      "tr": "iyi",
+      "pos": "adj",
+      "ipa": "[ijı]"
+    },
+    {
+      "en": "to complete, to fill in",
+      "tr": "tamamlamak",
+      "pos": "v",
+      "ipa": "[tamamlamak]"
+    },
+    {
+      "en": "but, however",
+      "tr": "ama",
+      "pos": "conj",
+      "ipa": "[ama]"
+    },
+    {
+      "en": "to come",
+      "tr": "gelmek",
+      "pos": "v",
+      "ipa": "[gæʎmæk]"
+    },
+    {
+      "en": "student",
+      "tr": "öğrenci",
+      "pos": "n",
+      "ipa": "[øjrænʤi]",
+      "role": "person"
+    },
+    {
+      "en": "there is not, none",
+      "tr": "yok",
+      "pos": "n",
+      "ipa": "[jok]"
+    },
+    {
+      "en": "we",
+      "tr": "biz",
+      "pos": "n",
+      "ipa": "[biz]"
+    },
+    {
+      "en": "buddy",
+      "tr": "arkadaş",
+      "pos": "n",
+      "ipa": "[arkadaʃ]",
+      "role": "person"
+    },
+    {
+      "en": "classroom",
+      "tr": "sınıf",
+      "pos": "n",
+      "ipa": "[sınıf]",
+      "role": "place"
+    },
+    {
+      "en": "Where? (at, in)",
+      "tr": "nerede",
+      "pos": "n",
+      "ipa": "[nærædæ]"
+    },
+    {
+      "en": "addition, extra",
+      "tr": "ek",
+      "pos": "n",
+      "ipa": "[æk], [iʎavæ]",
+      "alts": [
+        "ilave"
+      ]
+    },
+    {
+      "en": "job",
+      "tr": "iş",
+      "pos": "n",
+      "ipa": "[iʃ]"
+    },
+    {
+      "en": "shopping",
+      "tr": "alışveriş",
+      "pos": "n",
+      "ipa": "[alıʃværiʃ]"
+    },
+    {
+      "en": "yes",
+      "tr": "evet",
+      "pos": "n",
+      "ipa": "[ævæt]"
+    },
+    {
+      "en": "every, each",
+      "tr": "her",
+      "pos": "adj",
+      "ipa": "[hær]"
+    },
+    {
+      "en": "city, town",
+      "tr": "şehir",
+      "pos": "n",
+      "ipa": "[kænt], [ʃæhir]",
+      "alts": [
+        "şehir"
+      ],
+      "role": "place"
+    },
+    {
+      "en": "most",
+      "tr": "en",
+      "pos": "n",
+      "ipa": "[æn], [gæniʃlik]",
+      "alts": [
+        "genişlik"
+      ]
+    },
+    {
+      "en": "human being",
+      "tr": "insan",
+      "pos": "n",
+      "ipa": "[insan]"
+    },
+    {
+      "en": "more, still, yet",
+      "tr": "daha",
+      "pos": "adv",
+      "ipa": "[daha]"
+    },
+    {
+      "en": "before (in time)",
+      "tr": "önce",
+      "pos": "n",
+      "ipa": "[ønʤæ]"
+    },
+    {
+      "en": "two",
+      "tr": "iki",
+      "pos": "n",
+      "ipa": "[iki]"
+    },
+    {
+      "en": "for",
+      "tr": "için",
+      "pos": "n",
+      "ipa": "[iʧin]"
+    },
+    {
+      "en": "school",
+      "tr": "okul",
+      "pos": "n",
+      "ipa": "[okul]",
+      "role": "place"
+    },
+    {
+      "en": "automobile, car",
+      "tr": "araba",
+      "pos": "n",
+      "ipa": "[araba]",
+      "role": "object"
+    },
+    {
+      "en": "child",
+      "tr": "çocuk",
+      "pos": "n",
+      "ipa": "[ʧoʤuk]",
+      "role": "person"
+    },
+    {
+      "en": "end",
+      "tr": "son",
+      "pos": "n",
+      "ipa": "[son]"
+    },
+    {
+      "en": "movie theater",
+      "tr": "sinema",
+      "pos": "n",
+      "ipa": "[sinæma]",
+      "role": "place"
+    },
+    {
+      "en": "street",
+      "tr": "sokak",
+      "pos": "n",
+      "ipa": "[sokak], [ʤaddæ]",
+      "alts": [
+        "cadde"
+      ],
+      "role": "place"
+    },
+    {
+      "en": "beautiful",
+      "tr": "güzel",
+      "pos": "adj",
+      "ipa": "[gyzæʎ]"
+    },
+    {
+      "en": "now",
+      "tr": "şimdi",
+      "pos": "adv",
+      "ipa": "[ʃimdi]"
+    },
+    {
+      "en": "How much?",
+      "tr": "kaç",
+      "pos": "phrase",
+      "ipa": "[kaʧ]"
+    },
+    {
+      "en": "to go out, to exit",
+      "tr": "çıkmak",
+      "pos": "v",
+      "ipa": "[ʧıkmak]"
+    },
+    {
+      "en": "no",
+      "tr": "hayır",
+      "pos": "phrase",
+      "ipa": "[hajɯr]"
+    },
+    {
+      "en": "How? (in what way)",
+      "tr": "nasıl",
+      "pos": "n",
+      "ipa": "[nasıl]"
+    },
+    {
+      "en": "photograph",
+      "tr": "fotoğraf",
+      "pos": "n",
+      "ipa": "[fotoːraf]"
+    },
+    {
+      "en": "to read",
+      "tr": "okumak",
+      "pos": "v",
+      "ipa": "[okumak]"
+    },
+    {
+      "en": "room",
+      "tr": "oda",
+      "pos": "n",
+      "ipa": "[oda]",
+      "role": "place"
+    },
+    {
+      "en": "yesterday",
+      "tr": "dün",
+      "pos": "adv",
+      "ipa": "[dyn]"
+    },
+    {
+      "en": "place, spot",
+      "tr": "yer",
+      "pos": "n",
+      "ipa": "[jær]",
+      "role": "place"
+    },
+    {
+      "en": "today",
+      "tr": "bugün",
+      "pos": "adv",
+      "ipa": "[bugyn]"
+    },
+    {
+      "en": "Istanbul",
+      "tr": "istanbul",
+      "pos": "n",
+      "ipa": "[istanbul]",
+      "role": "place"
+    },
+    {
+      "en": "to live",
+      "tr": "yaşamak",
+      "pos": "v",
+      "ipa": "[jaʃamak]"
+    },
+    {
+      "en": "book",
+      "tr": "kitap",
+      "pos": "n",
+      "ipa": "[kitap]",
+      "role": "object"
+    },
+    {
+      "en": "to work, to study",
+      "tr": "çalışmak",
+      "pos": "v",
+      "ipa": "[ʧalıʃmak]"
+    },
+    {
+      "en": "telephone",
+      "tr": "telefon",
+      "pos": "n",
+      "ipa": "[tælæfon]",
+      "role": "object"
+    },
+    {
+      "en": "to look at",
+      "tr": "bakmak",
+      "pos": "v",
+      "ipa": "[bakmak]"
+    },
+    {
+      "en": "TV set",
+      "tr": "televizyon",
+      "pos": "n",
+      "ipa": "[tælævizʲon]",
+      "role": "object"
+    },
+    {
+      "en": "movie",
+      "tr": "film",
+      "pos": "n",
+      "ipa": "[film]",
+      "role": "place"
+    },
+    {
+      "en": "university",
+      "tr": "üniversite",
+      "pos": "n",
+      "ipa": "[juniværsitæ]",
+      "role": "place"
+    },
+    {
+      "en": "to listen",
+      "tr": "dinlemek",
+      "pos": "v",
+      "ipa": "[dinle′mek]"
+    },
+    {
+      "en": "country",
+      "tr": "ülke",
+      "pos": "n",
+      "ipa": "[juʎkæ]"
+    },
+    {
+      "en": "Ankara",
+      "tr": "ankara",
+      "pos": "n",
+      "ipa": "[aŋkara]",
+      "role": "place"
+    },
+    {
+      "en": "example (illustration)",
+      "tr": "örnek",
+      "pos": "n",
+      "ipa": "[ørnæk]"
+    },
+    {
+      "en": "big",
+      "tr": "büyük",
+      "pos": "adj",
+      "ipa": "[byjuk]"
+    },
+    {
+      "en": "because",
+      "tr": "çünkü",
+      "pos": "n",
+      "ipa": "[ʧuŋkju]"
+    },
+    {
+      "en": "sports",
+      "tr": "spor",
+      "pos": "n",
+      "ipa": "[spor]"
+    },
+    {
+      "en": "What? (What kind of ?)",
+      "tr": "hangi",
+      "pos": "n",
+      "ipa": "[haŋi]"
+    },
+    {
+      "en": "to pass",
+      "tr": "geçmek",
+      "pos": "v",
+      "ipa": "[gæʧmæk]"
+    },
+    {
+      "en": "until, as much as",
+      "tr": "kadar",
+      "pos": "n",
+      "ipa": "[kadar]"
+    },
+    {
+      "en": "year",
+      "tr": "yıl",
+      "pos": "n",
+      "ipa": "[jıl], [sænæ]",
+      "alts": [
+        "sene"
+      ]
+    },
+    {
+      "en": "from where? (nationality/origin)",
+      "tr": "nereli",
+      "pos": "pron",
+      "ipa": "[næræli]"
+    },
+    {
+      "en": "floor, story",
+      "tr": "kat",
+      "pos": "n",
+      "ipa": "[kat]",
+      "role": "place"
+    },
+    {
+      "en": "teacher",
+      "tr": "öğretmen",
+      "pos": "n",
+      "ipa": "[øjrætmæn]",
+      "role": "person"
+    },
+    {
+      "en": "evening",
+      "tr": "akşam",
+      "pos": "n",
+      "ipa": "[akʃam]"
+    },
+    {
+      "en": "first",
+      "tr": "ilk",
+      "pos": "adj",
+      "ipa": "[ilk]"
+    },
+    {
+      "en": "to know",
+      "tr": "bilmek",
+      "pos": "v",
+      "ipa": "[biʎmæk]"
+    },
+    {
+      "en": "wife",
+      "tr": "hanım",
+      "pos": "n",
+      "ipa": "[hanım], [æʃ]",
+      "alts": [
+        "eş"
+      ],
+      "role": "person"
+    },
+    {
+      "en": "week",
+      "tr": "hafta",
+      "pos": "n",
+      "ipa": "[hafta]"
+    },
+    {
+      "en": "never, not at all, none",
+      "tr": "hiç",
+      "pos": "adv",
+      "ipa": "[hiʧ]"
+    },
+    {
+      "en": "with, and, by",
+      "tr": "ile",
+      "pos": "prep",
+      "ipa": "[ilæ]"
+    },
+    {
+      "en": "to speak",
+      "tr": "konuşmak",
+      "pos": "v",
+      "ipa": "[konuʃmak]"
+    },
+    {
+      "en": "life",
+      "tr": "hayat",
+      "pos": "n",
+      "ipa": "[hajat]"
+    },
+    {
+      "en": "Hello!",
+      "tr": "merhaba",
+      "pos": "n",
+      "ipa": "[mærhaba]"
+    },
+    {
+      "en": "to place (put, set)",
+      "tr": "yerleştirmek",
+      "pos": "v",
+      "ipa": "[jærlæʃtirmæk]"
+    },
+    {
+      "en": "air",
+      "tr": "hava",
+      "pos": "n",
+      "ipa": "[hava]",
+      "role": "place"
+    },
+    {
+      "en": "to mark (make a mark)",
+      "tr": "işaretlemek",
+      "pos": "v",
+      "ipa": "[iʃarætlæmæk]"
+    },
+    {
+      "en": "lesson",
+      "tr": "ders",
+      "pos": "n",
+      "ipa": "[dærs]",
+      "role": "place"
+    },
+    {
+      "en": "man",
+      "tr": "adam",
+      "pos": "n",
+      "ipa": "[adam]"
+    },
+    {
+      "en": "mother",
+      "tr": "anne",
+      "pos": "n",
+      "ipa": "[aŋæ]",
+      "role": "person"
+    },
+    {
+      "en": "ten",
+      "tr": "on",
+      "pos": "n",
+      "ipa": "[on]"
+    },
+    {
+      "en": "to sit, to live",
+      "tr": "oturmak",
+      "pos": "v",
+      "ipa": "[oturmak]"
+    },
+    {
+      "en": "Turkey",
+      "tr": "türkiye",
+      "pos": "n",
+      "ipa": "[tyrkijæ]"
+    },
+    {
+      "en": "there, that place",
+      "tr": "ora",
+      "pos": "pron",
+      "ipa": "[ora]"
+    },
+    {
+      "en": "to match, to pair",
+      "tr": "eşlemek",
+      "pos": "v",
+      "ipa": "[æʃlæmæk]"
+    },
+    {
+      "en": "date",
+      "tr": "tarih",
+      "pos": "n",
+      "ipa": "[tarih]"
+    },
+    {
+      "en": "morning",
+      "tr": "sabah",
+      "pos": "n",
+      "ipa": "[sabah]"
+    },
+    {
+      "en": "to love, to like",
+      "tr": "sevmek",
+      "pos": "v",
+      "ipa": "[sævmæk]"
+    },
+    {
+      "en": "family",
+      "tr": "aile",
+      "pos": "n",
+      "ipa": "[ailæ]"
+    },
+    {
+      "en": "postcard",
+      "tr": "kart",
+      "pos": "n",
+      "ipa": "[kart]",
+      "role": "object"
+    },
+    {
+      "en": "to write",
+      "tr": "yazmak",
+      "pos": "v",
+      "ipa": "[jazmak]"
+    },
+    {
+      "en": "three",
+      "tr": "üç",
+      "pos": "n",
+      "ipa": "[juʧ]"
+    },
+    {
+      "en": "garden",
+      "tr": "bahçe",
+      "pos": "n",
+      "ipa": "[bahʧæ]",
+      "role": "place"
+    },
+    {
+      "en": "young",
+      "tr": "genç",
+      "pos": "adj",
+      "ipa": "[gænʧ]"
+    },
+    {
+      "en": "month",
+      "tr": "ay",
+      "pos": "n",
+      "ipa": "[aj]"
+    },
+    {
+      "en": "water",
+      "tr": "su",
+      "pos": "n",
+      "ipa": "[su]",
+      "role": "food"
+    },
+    {
+      "en": "Turkish (language)",
+      "tr": "türkçe",
+      "pos": "n",
+      "ipa": "[tyrkʧæ]"
+    },
+    {
+      "en": "different",
+      "tr": "farklı",
+      "pos": "adj",
+      "ipa": "[farklı]"
+    },
+    {
+      "en": "flank",
+      "tr": "yan",
+      "pos": "n",
+      "ipa": "[jan]"
+    },
+    {
+      "en": "to begin",
+      "tr": "başlamak",
+      "pos": "v",
+      "ipa": "[baʃlamak]"
+    },
+    {
+      "en": "to tell",
+      "tr": "anlatmak",
+      "pos": "v",
+      "ipa": "[anlatmak]"
+    },
+    {
+      "en": "holiday, vacation",
+      "tr": "tatil",
+      "pos": "n",
+      "ipa": "[tatil]"
+    },
+    {
+      "en": "to give",
+      "tr": "vermek",
+      "pos": "v",
+      "ipa": "[værmæk]"
+    },
+    {
+      "en": "father",
+      "tr": "baba",
+      "pos": "n",
+      "ipa": "[baba]",
+      "role": "person"
+    },
+    {
+      "en": "one hundred",
+      "tr": "yüz",
+      "pos": "n",
+      "ipa": "[juz]"
+    },
+    {
+      "en": "thanks, gratitude",
+      "tr": "teşekkür",
+      "pos": "n",
+      "ipa": "[tæʃækkyr]"
+    },
+    {
+      "en": "few, little",
+      "tr": "biraz",
+      "pos": "adv",
+      "ipa": "[biraz]"
+    },
+    {
+      "en": "news",
+      "tr": "haber",
+      "pos": "n",
+      "ipa": "[habær]"
+    },
+    {
+      "en": "okay, well then, alright",
+      "tr": "peki",
+      "pos": "phrase",
+      "ipa": "[pæki]"
+    },
+    {
+      "en": "bank",
+      "tr": "banka",
+      "pos": "n",
+      "ipa": "[baŋka]",
+      "role": "place"
+    },
+    {
+      "en": "to drink",
+      "tr": "içmek",
+      "pos": "v",
+      "ipa": "[iʧmæk]"
+    },
+    {
+      "en": "to see",
+      "tr": "görmek",
+      "pos": "v",
+      "ipa": "[gørmæk]"
+    },
+    {
+      "en": "doctor",
+      "tr": "doktor",
+      "pos": "n",
+      "ipa": "[doktor]",
+      "role": "person"
+    },
+    {
+      "en": "crowded, crowd",
+      "tr": "kalabalık",
+      "pos": "adj",
+      "ipa": "[kalabalɯk]"
+    },
+    {
+      "en": "kitchen",
+      "tr": "mutfak",
+      "pos": "n",
+      "ipa": "[mutfak]",
+      "role": "place"
+    },
+    {
+      "en": "please",
+      "tr": "lütfen",
+      "pos": "adv",
+      "ipa": "[lytfæn]"
+    },
+    {
+      "en": "to learn",
+      "tr": "öğrenmek",
+      "pos": "v",
+      "ipa": "[øjrænmæk]"
+    },
+    {
+      "en": "to find",
+      "tr": "bulmak",
+      "pos": "v",
+      "ipa": "[bulmak]"
+    },
+    {
+      "en": "to answer, to reply",
+      "tr": "yanıtlamak",
+      "pos": "v",
+      "ipa": "[janɯtlamak]"
+    },
+    {
+      "en": "difficult, hard",
+      "tr": "zor",
+      "pos": "n",
+      "ipa": "[zor]"
+    },
+    {
+      "en": "thing",
+      "tr": "şey",
+      "pos": "n",
+      "ipa": "[ʃæj]"
+    },
+    {
+      "en": "woman",
+      "tr": "kadın",
+      "pos": "n",
+      "ipa": "[kadın]",
+      "role": "person"
+    },
+    {
+      "en": "Okay! (I agree)",
+      "tr": "tamam",
+      "pos": "n",
+      "ipa": "[tamam]"
+    },
+    {
+      "en": "past (recent)",
+      "tr": "geçen",
+      "pos": "n",
+      "ipa": "[gæʧæn]"
+    },
+    {
+      "en": "four",
+      "tr": "dört",
+      "pos": "n",
+      "ipa": "[dørt]"
+    },
+    {
+      "en": "to ask",
+      "tr": "sormak",
+      "pos": "v",
+      "ipa": "[sormak]"
+    },
+    {
+      "en": "to use",
+      "tr": "kullanmak",
+      "pos": "v",
+      "ipa": "[kullanmak]"
+    },
+    {
+      "en": "the Earth",
+      "tr": "dünya",
+      "pos": "n",
+      "ipa": "[dyɲja]"
+    },
+    {
+      "en": "to say, to mean",
+      "tr": "demek",
+      "pos": "v",
+      "ipa": "[dæmæk]"
+    },
+    {
+      "en": "five",
+      "tr": "beş",
+      "pos": "n",
+      "ipa": "[bæʃ]"
+    },
+    {
+      "en": "to say",
+      "tr": "söylemek",
+      "pos": "v",
+      "ipa": "[søjlæmæk]"
+    },
+    {
+      "en": "Turk",
+      "tr": "türk",
+      "pos": "n",
+      "ipa": "[tyrk]"
+    },
+    {
+      "en": "new",
+      "tr": "yeni",
+      "pos": "adj",
+      "ipa": "[jæni]"
+    },
+    {
+      "en": "client",
+      "tr": "müşteri",
+      "pos": "n",
+      "ipa": "[myʃtæri]",
+      "role": "person"
+    },
+    {
+      "en": "girl, daughter",
+      "tr": "kız",
+      "pos": "n",
+      "ipa": "[kız]"
+    },
+    {
+      "en": "maternal grandmother",
+      "tr": "anneanne",
+      "pos": "n",
+      "ipa": "[annæannæ]"
+    },
+    {
+      "en": "to look for, to call",
+      "tr": "aramak",
+      "pos": "v",
+      "ipa": "[aramak]"
+    },
+    {
+      "en": "payment",
+      "tr": "ödeme",
+      "pos": "n",
+      "ipa": "[ødæmæ]",
+      "role": "object"
+    },
+    {
+      "en": "one thousand",
+      "tr": "bin",
+      "pos": "n",
+      "ipa": "[bin]"
+    },
+    {
+      "en": "living room, hall",
+      "tr": "salon",
+      "pos": "n",
+      "ipa": "[salon]"
+    },
+    {
+      "en": "night",
+      "tr": "gece",
+      "pos": "n",
+      "ipa": "[gæʤæ]"
+    },
+    {
+      "en": "concert",
+      "tr": "konser",
+      "pos": "n",
+      "ipa": "[konsær]"
+    },
+    {
+      "en": "long",
+      "tr": "uzun",
+      "pos": "adj",
+      "ipa": "[uzun]"
+    },
+    {
+      "en": "to sleep",
+      "tr": "uyumak",
+      "pos": "v",
+      "ipa": "[ujumak]"
+    },
+    {
+      "en": "music",
+      "tr": "müzik",
+      "pos": "n",
+      "ipa": "[myzik]"
+    },
+    {
+      "en": "course, class",
+      "tr": "kurs",
+      "pos": "n",
+      "ipa": "[kurs]"
+    },
+    {
+      "en": "number",
+      "tr": "numara",
+      "pos": "n",
+      "ipa": "[numara]"
+    },
+    {
+      "en": "to stay",
+      "tr": "kalmak",
+      "pos": "v",
+      "ipa": "[kalmak]"
+    },
+    {
+      "en": "airplane",
+      "tr": "uçak",
+      "pos": "n",
+      "ipa": "[uʧak]",
+      "role": "object"
+    },
+    {
+      "en": "hobby",
+      "tr": "hobi",
+      "pos": "n",
+      "ipa": "[hobi]"
+    },
+    {
+      "en": "blue",
+      "tr": "mavi",
+      "pos": "adj",
+      "ipa": "[mavi]"
+    },
+    {
+      "en": "top, upper, above",
+      "tr": "üst",
+      "pos": "n",
+      "ipa": "[yst]"
+    },
+    {
+      "en": "important",
+      "tr": "önemli",
+      "pos": "adj",
+      "ipa": "[ønæmli]"
+    },
+    {
+      "en": "accused",
+      "tr": "sanık",
+      "pos": "n",
+      "ipa": "[sanık]"
+    },
+    {
+      "en": "glasses",
+      "tr": "gözlük",
+      "pos": "n",
+      "ipa": "[gøzlyk]",
+      "role": "object"
+    },
+    {
+      "en": "hardworking, diligent",
+      "tr": "çalışkan",
+      "pos": "adj",
+      "ipa": "[ʧalɯʃkan]"
+    },
+    {
+      "en": "language",
+      "tr": "dil",
+      "pos": "n",
+      "ipa": "[diʎ]"
+    },
+    {
+      "en": "restaurant",
+      "tr": "restoran",
+      "pos": "n",
+      "ipa": "[ræstoran]",
+      "role": "place"
+    },
+    {
+      "en": "tomorrow",
+      "tr": "yarın",
+      "pos": "adv",
+      "ipa": "[jarın]"
+    },
+    {
+      "en": "dance",
+      "tr": "dans",
+      "pos": "n",
+      "ipa": "[dans]"
+    },
+    {
+      "en": "to come in (enter)",
+      "tr": "girmek",
+      "pos": "v",
+      "ipa": "[girmæk]"
+    },
+    {
+      "en": "incorrect",
+      "tr": "yanlış",
+      "pos": "adj",
+      "ipa": "[janlıʃ]"
+    },
+    {
+      "en": "like, as",
+      "tr": "gibi",
+      "pos": "prep",
+      "ipa": "[gibi]"
+    },
+    {
+      "en": "old",
+      "tr": "eski",
+      "pos": "adj",
+      "ipa": "[æski]"
+    },
+    {
+      "en": "credit",
+      "tr": "kredi",
+      "pos": "n",
+      "ipa": "[krædi]"
+    },
+    {
+      "en": "pronoun",
+      "tr": "adıl",
+      "pos": "n",
+      "ipa": "[adɯl]"
+    },
+    {
+      "en": "address",
+      "tr": "adres",
+      "pos": "n",
+      "ipa": "[adræs]"
+    },
+    {
+      "en": "back, rear",
+      "tr": "arka",
+      "pos": "adj",
+      "ipa": "[arka]"
+    },
+    {
+      "en": "computer",
+      "tr": "bilgisayar",
+      "pos": "n",
+      "ipa": "[biʎgisajar]",
+      "role": "object"
+    },
+    {
+      "en": "table",
+      "tr": "masa",
+      "pos": "n",
+      "ipa": "[masa]",
+      "role": "object"
+    },
+    {
+      "en": "park",
+      "tr": "park",
+      "pos": "n",
+      "ipa": "[park]",
+      "role": "place"
+    },
+    {
+      "en": "Sunday",
+      "tr": "pazar",
+      "pos": "n",
+      "ipa": "[pazar]"
+    },
+    {
+      "en": "street",
+      "tr": "cadde",
+      "pos": "n",
+      "ipa": "[sokak], [ʤaddæ]",
+      "alts": [
+        "cadde"
+      ],
+      "role": "place"
+    },
+    {
+      "en": "hand",
+      "tr": "el",
+      "pos": "n",
+      "ipa": "[æʎ]"
+    },
+    {
+      "en": "tourist",
+      "tr": "turist",
+      "pos": "n",
+      "ipa": "[turist]",
+      "role": "place"
+    },
+    {
+      "en": "flower",
+      "tr": "çiçek",
+      "pos": "n",
+      "ipa": "[ʧiʧæk]"
+    },
+    {
+      "en": "grocery store, market",
+      "tr": "market",
+      "pos": "n",
+      "ipa": "[markæt]"
+    },
+    {
+      "en": "usually",
+      "tr": "genellikle",
+      "pos": "adv",
+      "ipa": "[gænælliklæ]"
+    },
+    {
+      "en": "drawing",
+      "tr": "resim",
+      "pos": "n",
+      "ipa": "[ræsim]"
+    },
+    {
+      "en": "soup",
+      "tr": "çorba",
+      "pos": "n",
+      "ipa": "[ʧorba]",
+      "role": "food"
+    },
+    {
+      "en": "to pull",
+      "tr": "çekmek",
+      "pos": "v",
+      "ipa": "[ʧækmæk]"
+    },
+    {
+      "en": "meat",
+      "tr": "et",
+      "pos": "n",
+      "ipa": "[æt]",
+      "role": "food"
+    },
+    {
+      "en": "break, gap, interval",
+      "tr": "ara",
+      "pos": "n",
+      "ipa": "[ara]"
+    },
+    {
+      "en": "invoice",
+      "tr": "fatura",
+      "pos": "n",
+      "ipa": "[fatura]"
+    },
+    {
+      "en": "store",
+      "tr": "mağaza",
+      "pos": "n",
+      "ipa": "[ma:za]",
+      "role": "place"
+    },
+    {
+      "en": "they",
+      "tr": "onlar",
+      "pos": "n",
+      "ipa": "[onlar]"
+    },
+    {
+      "en": "library",
+      "tr": "kütüphane",
+      "pos": "n",
+      "ipa": "[kytyphanæ]",
+      "role": "place"
+    },
+    {
+      "en": "ill, sick",
+      "tr": "hasta",
+      "pos": "adj",
+      "ipa": "[hasta]"
+    },
+    {
+      "en": "to discuss",
+      "tr": "görüşmek",
+      "pos": "v",
+      "ipa": "[gøryʃmæk]"
+    },
+    {
+      "en": "famous",
+      "tr": "ünlü",
+      "pos": "n",
+      "ipa": "[junly], [sæsli]",
+      "alts": [
+        "sesli"
+      ]
+    },
+    {
+      "en": "person, individual",
+      "tr": "kişi",
+      "pos": "n",
+      "ipa": "[kiʃi]"
+    },
+    {
+      "en": "dialog",
+      "tr": "diyalog",
+      "pos": "n",
+      "ipa": "[dialog]"
+    },
+    {
+      "en": "party",
+      "tr": "parti",
+      "pos": "n",
+      "ipa": "[parti]"
+    },
+    {
+      "en": "of course, naturally",
+      "tr": "tabii",
+      "pos": "adv",
+      "ipa": "[tabii]"
+    },
+    {
+      "en": "or, well, what about",
+      "tr": "ya",
+      "pos": "conj",
+      "ipa": "[ja]"
+    },
+    {
+      "en": "to get on",
+      "tr": "binmek",
+      "pos": "v",
+      "ipa": "[binmæk]"
+    },
+    {
+      "en": "entertainment, fun",
+      "tr": "eğlence",
+      "pos": "n",
+      "ipa": "[æːlænʤæ]"
+    },
+    {
+      "en": "all (everyone)",
+      "tr": "herkes",
+      "pos": "n",
+      "ipa": "[hæpsi], [hærkæz]",
+      "alts": [
+        "herkes"
+      ]
+    },
+    {
+      "en": "milk",
+      "tr": "süt",
+      "pos": "n",
+      "ipa": "[syt]",
+      "role": "food"
+    },
+    {
+      "en": "footwear",
+      "tr": "ayakkabı",
+      "pos": "n",
+      "ipa": "[ajakkabı]",
+      "role": "object"
+    },
+    {
+      "en": "together",
+      "tr": "birlikte",
+      "pos": "adv",
+      "ipa": "[birliktæ]"
+    },
+    {
+      "en": "correct, straight",
+      "tr": "doğru",
+      "pos": "n",
+      "ipa": "[do:ru]"
+    },
+    {
+      "en": "pack (of cigarettes, etc.)",
+      "tr": "paket",
+      "pos": "n",
+      "ipa": "[pakæt]",
+      "role": "object"
+    },
+    {
+      "en": "money",
+      "tr": "para",
+      "pos": "n",
+      "ipa": "[para]",
+      "role": "object"
+    },
+    {
+      "en": "tour, round, lap",
+      "tr": "tur",
+      "pos": "n",
+      "ipa": "[tur]"
+    },
+    {
+      "en": "tea",
+      "tr": "çay",
+      "pos": "n",
+      "ipa": "[ʧaj]",
+      "role": "food"
+    },
+    {
+      "en": "nearby",
+      "tr": "yakın",
+      "pos": "adj",
+      "ipa": "[jakın]"
+    },
+    {
+      "en": "period",
+      "tr": "süre",
+      "pos": "n",
+      "ipa": "[syræ]"
+    },
+    {
+      "en": "village",
+      "tr": "köy",
+      "pos": "n",
+      "ipa": "[køj]",
+      "role": "place"
+    },
+    {
+      "en": "hotel",
+      "tr": "otel",
+      "pos": "n",
+      "ipa": "[otæʎ]",
+      "role": "place"
+    },
+    {
+      "en": "cheese",
+      "tr": "peynir",
+      "pos": "n",
+      "ipa": "[pæjnir]",
+      "role": "food"
+    },
+    {
+      "en": "iron",
+      "tr": "ütü",
+      "pos": "n",
+      "ipa": "[juty]",
+      "role": "object"
+    },
+    {
+      "en": "act (circus ~)",
+      "tr": "oyun",
+      "pos": "n",
+      "ipa": "[ojun]"
+    },
+    {
+      "en": "photographer",
+      "tr": "fotoğrafçı",
+      "pos": "n",
+      "ipa": "[fotorafʧi]",
+      "role": "object"
+    },
+    {
+      "en": "someone, one of",
+      "tr": "biri",
+      "pos": "pron",
+      "ipa": "[biri]"
+    },
+    {
+      "en": "where, what place",
+      "tr": "nere",
+      "pos": "pron",
+      "ipa": "[næræ]"
+    },
+    {
+      "en": "museum",
+      "tr": "müze",
+      "pos": "n",
+      "ipa": "[myzæ]",
+      "role": "place"
+    },
+    {
+      "en": "in my opinion",
+      "tr": "bence",
+      "pos": "n",
+      "ipa": "[bænʤæ]"
+    },
+    {
+      "en": "age",
+      "tr": "yaş",
+      "pos": "n",
+      "ipa": "[jaʃ]"
+    },
+    {
+      "en": "that (nearby)",
+      "tr": "şu",
+      "pos": "pron",
+      "ipa": "[ʃu]"
+    },
+    {
+      "en": "surname, last name",
+      "tr": "soyad",
+      "pos": "n",
+      "ipa": "[sojad]"
+    },
+    {
+      "en": "waiter",
+      "tr": "garson",
+      "pos": "n",
+      "ipa": "[garson]",
+      "role": "person"
+    },
+    {
+      "en": "summer",
+      "tr": "yaz",
+      "pos": "n",
+      "ipa": "[jaz]"
+    },
+    {
+      "en": "fruit",
+      "tr": "meyve",
+      "pos": "n",
+      "ipa": "[mæjvæ]",
+      "role": "food"
+    },
+    {
+      "en": "some, certain",
+      "tr": "bazı",
+      "pos": "adj",
+      "ipa": "[bazɯ]"
+    },
+    {
+      "en": "situation, condition",
+      "tr": "durum",
+      "pos": "n",
+      "ipa": "[durum]"
+    },
+    {
+      "en": "radio",
+      "tr": "radyo",
+      "pos": "n",
+      "ipa": "[radʲo]",
+      "role": "object"
+    },
+    {
+      "en": "festival",
+      "tr": "festival",
+      "pos": "n",
+      "ipa": "[fæstival]"
+    },
+    {
+      "en": "other, another, different",
+      "tr": "başka",
+      "pos": "adj",
+      "ipa": "[baʃka]"
+    },
+    {
+      "en": "information (data)",
+      "tr": "bilgi",
+      "pos": "n",
+      "ipa": "[biʎgi]"
+    },
+    {
+      "en": "many, several",
+      "tr": "birçok",
+      "pos": "adj",
+      "ipa": "[birʧok]"
+    },
+    {
+      "en": "colorful",
+      "tr": "renkli",
+      "pos": "n",
+      "ipa": "[ræŋkli]"
+    },
+    {
+      "en": "taxi, cab",
+      "tr": "taksi",
+      "pos": "n",
+      "ipa": "[taksi]"
+    },
+    {
+      "en": "center",
+      "tr": "merkez",
+      "pos": "n",
+      "ipa": "[mærkæz]"
+    },
+    {
+      "en": "apartment building",
+      "tr": "apartman",
+      "pos": "n",
+      "ipa": "[apartman]"
+    },
+    {
+      "en": "police inspector, commissioner",
+      "tr": "komiser",
+      "pos": "n",
+      "ipa": "[komisær]"
+    },
+    {
+      "en": "manager, director",
+      "tr": "müdür",
+      "pos": "n",
+      "ipa": "[mydyr]",
+      "role": "person"
+    },
+    {
+      "en": "Really?",
+      "tr": "acaba",
+      "pos": "phrase",
+      "ipa": "[aʤaba]"
+    },
+    {
+      "en": "gentleman, sir",
+      "tr": "bey",
+      "pos": "n",
+      "ipa": "[bæj]"
+    },
+    {
+      "en": "nine",
+      "tr": "dokuz",
+      "pos": "n",
+      "ipa": "[dokuz]"
+    },
+    {
+      "en": "empty",
+      "tr": "boş",
+      "pos": "n",
+      "ipa": "[boʃ]"
+    },
+    {
+      "en": "cold",
+      "tr": "soğuk",
+      "pos": "adj",
+      "ipa": "[souk]"
+    },
+    {
+      "en": "front",
+      "tr": "ön",
+      "pos": "adj",
+      "ipa": "[øn]"
+    },
+    {
+      "en": "drugstore, pharmacy",
+      "tr": "eczane",
+      "pos": "n",
+      "ipa": "[æʤzanæ]",
+      "role": "place"
+    },
+    {
+      "en": "brother",
+      "tr": "kardeş",
+      "pos": "n",
+      "ipa": "[kardæʃ]",
+      "role": "person"
+    },
+    {
+      "en": "self, own",
+      "tr": "kendi",
+      "pos": "pron",
+      "ipa": "[kændi]"
+    },
+    {
+      "en": "winter",
+      "tr": "kış",
+      "pos": "n",
+      "ipa": "[kıʃ]"
+    },
+    {
+      "en": "very",
+      "tr": "pek",
+      "pos": "adv",
+      "ipa": "[pæk]"
+    },
+    {
+      "en": "police",
+      "tr": "polis",
+      "pos": "n",
+      "ipa": "[polis]",
+      "role": "person"
+    },
+    {
+      "en": "produce store",
+      "tr": "manav",
+      "pos": "n",
+      "ipa": "[manav]",
+      "role": "place"
+    },
+    {
+      "en": "often",
+      "tr": "sık",
+      "pos": "adv",
+      "ipa": "[sık]"
+    },
+    {
+      "en": "to play",
+      "tr": "oynamak",
+      "pos": "v",
+      "ipa": "[ojnamak]"
+    },
+    {
+      "en": "newspaper",
+      "tr": "gazete",
+      "pos": "n",
+      "ipa": "[gazætæ]"
+    },
+    {
+      "en": "row",
+      "tr": "sıra",
+      "pos": "n",
+      "ipa": "[sıra]",
+      "role": "place"
+    },
+    {
+      "en": "sometimes",
+      "tr": "bazen",
+      "pos": "adv",
+      "ipa": "[bazæn]"
+    },
+    {
+      "en": "culture",
+      "tr": "kültür",
+      "pos": "n",
+      "ipa": "[kyltyr]"
+    },
+    {
+      "en": "pasta",
+      "tr": "makarna",
+      "pos": "n",
+      "ipa": "[makarna]",
+      "role": "food"
+    },
+    {
+      "en": "to wake up",
+      "tr": "uyanmak",
+      "pos": "v",
+      "ipa": "[ujanmak]"
+    },
+    {
+      "en": "program",
+      "tr": "program",
+      "pos": "n",
+      "ipa": "[program]"
+    },
+    {
+      "en": "main (principal)",
+      "tr": "ana",
+      "pos": "n",
+      "ipa": "[ana], [baʃ]",
+      "alts": [
+        "baş"
+      ]
+    },
+    {
+      "en": "taxi driver",
+      "tr": "taksici",
+      "pos": "n",
+      "ipa": "[taksiʤi]"
+    },
+    {
+      "en": "high school",
+      "tr": "lise",
+      "pos": "n",
+      "ipa": "[lisæ]"
+    },
+    {
+      "en": "grandfather",
+      "tr": "dede",
+      "pos": "n",
+      "ipa": "[dædæ]"
+    },
+    {
+      "en": "to stop (for pause, etc.)",
+      "tr": "durmak",
+      "pos": "v",
+      "ipa": "[durmak]"
+    },
+    {
+      "en": "to wait",
+      "tr": "beklemek",
+      "pos": "v",
+      "ipa": "[bæklæmæk]"
+    },
+    {
+      "en": "traffic",
+      "tr": "trafik",
+      "pos": "n",
+      "ipa": "[trafik]",
+      "role": "place"
+    },
+    {
+      "en": "type, kind, sort",
+      "tr": "tür",
+      "pos": "n",
+      "ipa": "[tyr]"
+    },
+    {
+      "en": "to think",
+      "tr": "düşünmek",
+      "pos": "v",
+      "ipa": "[dyʃynmæk]"
+    },
+    {
+      "en": "theater",
+      "tr": "tiyatro",
+      "pos": "n",
+      "ipa": "[tijatro]",
+      "role": "place"
+    },
+    {
+      "en": "product",
+      "tr": "ürün",
+      "pos": "n",
+      "ipa": "[juryn]"
+    },
+    {
+      "en": "recipe, description, directions",
+      "tr": "tarif",
+      "pos": "n",
+      "ipa": "[tarif]"
+    },
+    {
+      "en": "wish",
+      "tr": "dilek",
+      "pos": "n",
+      "ipa": "[dilæk]"
+    },
+    {
+      "en": "check",
+      "tr": "hesap",
+      "pos": "n",
+      "ipa": "[hæsap]",
+      "role": "place"
+    },
+    {
+      "en": "contented",
+      "tr": "memnun",
+      "pos": "adj",
+      "ipa": "[mæmnun]"
+    },
+    {
+      "en": "there (nearby place)",
+      "tr": "şura",
+      "pos": "pron",
+      "ipa": "[ʃura]"
+    },
+    {
+      "en": "twenty",
+      "tr": "yirmi",
+      "pos": "n",
+      "ipa": "[jırmi]"
+    },
+    {
+      "en": "married",
+      "tr": "evli",
+      "pos": "adj",
+      "ipa": "[ævli]"
+    },
+    {
+      "en": "seven",
+      "tr": "yedi",
+      "pos": "n",
+      "ipa": "[jædi]"
+    },
+    {
+      "en": "weak",
+      "tr": "zayıf",
+      "pos": "adj",
+      "ipa": "[zajıf]"
+    },
+    {
+      "en": "moment",
+      "tr": "an",
+      "pos": "n",
+      "ipa": "[an]"
+    },
+    {
+      "en": "to please (go ahead / here you go)",
+      "tr": "buyurmak",
+      "pos": "v",
+      "ipa": "[bujurmak]"
+    },
+    {
+      "en": "pleasant, nice",
+      "tr": "hoş",
+      "pos": "n",
+      "ipa": "[hoʃ]"
+    },
+    {
+      "en": "Izmir (city)",
+      "tr": "izmir",
+      "pos": "n",
+      "ipa": "[izmir]"
+    },
+    {
+      "en": "grammatical mood, tense",
+      "tr": "kip",
+      "pos": "n",
+      "ipa": "[kip]"
+    },
+    {
+      "en": "expensive",
+      "tr": "pahalı",
+      "pos": "adj",
+      "ipa": "[pahalı]"
+    },
+    {
+      "en": "hot, warm",
+      "tr": "sıcak",
+      "pos": "adj",
+      "ipa": "[sıʤak]"
+    },
+    {
+      "en": "episode",
+      "tr": "bölüm",
+      "pos": "n",
+      "ipa": "[bølym], [kısım]",
+      "alts": [
+        "kısım"
+      ],
+      "role": "place"
+    },
+    {
+      "en": "easy (not difficult)",
+      "tr": "kolay",
+      "pos": "n",
+      "ipa": "[kolaj]"
+    },
+    {
+      "en": "small",
+      "tr": "küçük",
+      "pos": "adj",
+      "ipa": "[kyʧuk]"
+    },
+    {
+      "en": "season (summer, etc.)",
+      "tr": "mevsim",
+      "pos": "n",
+      "ipa": "[mævsim]"
+    },
+    {
+      "en": "bed",
+      "tr": "yatak",
+      "pos": "n",
+      "ipa": "[jatak]",
+      "role": "object"
+    },
+    {
+      "en": "to go (on foot)",
+      "tr": "yürümek",
+      "pos": "v",
+      "ipa": "[jurymæk], [gitmæk]",
+      "alts": [
+        "gitmek"
+      ]
+    },
+    {
+      "en": "to laugh",
+      "tr": "gülmek",
+      "pos": "v",
+      "ipa": "[gyʎmæk]"
+    },
+    {
+      "en": "kilogram",
+      "tr": "kilo",
+      "pos": "n",
+      "ipa": "[kilo]"
+    },
+    {
+      "en": "pub, bar",
+      "tr": "bar",
+      "pos": "n",
+      "ipa": "[bar]",
+      "role": "place"
+    },
+    {
+      "en": "tomato",
+      "tr": "domates",
+      "pos": "n",
+      "ipa": "[domatæs]",
+      "role": "food"
+    },
+    {
+      "en": "to play (music), to ring, to steal",
+      "tr": "çalmak",
+      "pos": "v",
+      "ipa": "[ʧalmak]"
+    },
+    {
+      "en": "white",
+      "tr": "beyaz",
+      "pos": "adj",
+      "ipa": "[bæjaz]"
+    },
+    {
+      "en": "verb, action",
+      "tr": "eylem",
+      "pos": "n",
+      "ipa": "[æjlæm]"
+    },
+    {
+      "en": "to walk, to stroll",
+      "tr": "gezmek",
+      "pos": "v",
+      "ipa": "[gæzmæk]"
+    },
+    {
+      "en": "late",
+      "tr": "geç",
+      "pos": "n",
+      "ipa": "[gæʧ]"
+    },
+    {
+      "en": "profession (occupation)",
+      "tr": "meslek",
+      "pos": "n",
+      "ipa": "[mæslæk]"
+    },
+    {
+      "en": "why",
+      "tr": "neden",
+      "pos": "phrase",
+      "ipa": "[nædæn]"
+    },
+    {
+      "en": "passenger",
+      "tr": "yolcu",
+      "pos": "n",
+      "ipa": "[jolʤu]"
+    },
+    {
+      "en": "wife",
+      "tr": "eş",
+      "pos": "n",
+      "ipa": "[hanım], [æʃ]",
+      "alts": [
+        "eş"
+      ],
+      "role": "person"
+    },
+    {
+      "en": "to spend (time), to pass",
+      "tr": "geçirmek",
+      "pos": "v",
+      "ipa": "[gæʧirmæk]"
+    },
+    {
+      "en": "to track (a criminal)",
+      "tr": "izlemek",
+      "pos": "v",
+      "ipa": "[izlæmæk]"
+    },
+    {
+      "en": "to participate",
+      "tr": "katılmak",
+      "pos": "v",
+      "ipa": "[katılmak]"
+    },
+    {
+      "en": "palace",
+      "tr": "saray",
+      "pos": "n",
+      "ipa": "[saraj]",
+      "role": "place"
+    },
+    {
+      "en": "right",
+      "tr": "sağ",
+      "pos": "adj",
+      "ipa": "[sa:]"
+    },
+    {
+      "en": "complaint",
+      "tr": "şikayet",
+      "pos": "n",
+      "ipa": "[ʃikajæt]"
+    },
+    {
+      "en": "work, study, exercise",
+      "tr": "çalışma",
+      "pos": "n",
+      "ipa": "[ʧalɯʃma]"
+    },
+    {
+      "en": "opposite, against, across",
+      "tr": "karşı",
+      "pos": "prep",
+      "ipa": "[karʃɯ]"
+    },
+    {
+      "en": "taxi driving (profession)",
+      "tr": "taksicilik",
+      "pos": "n",
+      "ipa": "[taksiʤilik]"
+    },
+    {
+      "en": "pizza",
+      "tr": "pizza",
+      "pos": "n",
+      "ipa": "[pizza]",
+      "role": "food"
+    },
+    {
+      "en": "price",
+      "tr": "fiyat",
+      "pos": "n",
+      "ipa": "[fijat]"
+    },
+    {
+      "en": "salad",
+      "tr": "salata",
+      "pos": "n",
+      "ipa": "[salata]",
+      "role": "food"
+    },
+    {
+      "en": "six",
+      "tr": "altı",
+      "pos": "n",
+      "ipa": "[altı]"
+    },
+    {
+      "en": "eight",
+      "tr": "sekiz",
+      "pos": "n",
+      "ipa": "[sækiz]"
+    },
+    {
+      "en": "door",
+      "tr": "kapı",
+      "pos": "n",
+      "ipa": "[kapı]",
+      "role": "object"
+    },
+    {
+      "en": "clean (free from dirt)",
+      "tr": "temiz",
+      "pos": "n",
+      "ipa": "[tæmiz]"
+    },
+    {
+      "en": "stop",
+      "tr": "durak",
+      "pos": "n",
+      "ipa": "[durak]"
+    },
+    {
+      "en": "the past",
+      "tr": "geçmiş",
+      "pos": "n",
+      "ipa": "[gæʧmiʃ]"
+    },
+    {
+      "en": "Kazakh",
+      "tr": "kazak",
+      "pos": "n",
+      "ipa": "[kazak]"
+    },
+    {
+      "en": "question",
+      "tr": "soru",
+      "pos": "n",
+      "ipa": "[soru]"
+    },
+    {
+      "en": "to meet (someone)",
+      "tr": "tanışmak",
+      "pos": "v",
+      "ipa": "[tanıʃmak]"
+    },
+    {
+      "en": "to get up",
+      "tr": "kalkmak",
+      "pos": "v",
+      "ipa": "[kalkmak]"
+    },
+    {
+      "en": "Tokyo",
+      "tr": "tokyo",
+      "pos": "n",
+      "ipa": "[tokʲo]",
+      "role": "place"
+    },
+    {
+      "en": "fast",
+      "tr": "hızlı",
+      "pos": "adj",
+      "ipa": "[hızlı]"
+    },
+    {
+      "en": "pocket",
+      "tr": "cep",
+      "pos": "n",
+      "ipa": "[ʤæp]"
+    },
+    {
+      "en": "serve",
+      "tr": "servis",
+      "pos": "n",
+      "ipa": "[særvis]"
+    },
+    {
+      "en": "to drive, to last",
+      "tr": "sürmek",
+      "pos": "v",
+      "ipa": "[syrmæk]"
+    },
+    {
+      "en": "sister",
+      "tr": "abla",
+      "pos": "n",
+      "ipa": "[abla]",
+      "role": "person"
+    },
+    {
+      "en": "airport",
+      "tr": "havaalanı",
+      "pos": "n",
+      "ipa": "[hava:lanı]"
+    },
+    {
+      "en": "page",
+      "tr": "sayfa",
+      "pos": "n",
+      "ipa": "[sajfa]"
+    },
+    {
+      "en": "fish",
+      "tr": "balık",
+      "pos": "n",
+      "ipa": "[balık]",
+      "role": "food"
+    },
+    {
+      "en": "minute",
+      "tr": "dakika",
+      "pos": "n",
+      "ipa": "[dakika]"
+    },
+    {
+      "en": "delivery, labor",
+      "tr": "doğum",
+      "pos": "n",
+      "ipa": "[doum]"
+    },
+    {
+      "en": "hospital",
+      "tr": "hastane",
+      "pos": "n",
+      "ipa": "[hastanæ]",
+      "role": "place"
+    },
+    {
+      "en": "red",
+      "tr": "kırmızı",
+      "pos": "adj",
+      "ipa": "[kırmızı]"
+    },
+    {
+      "en": "middle",
+      "tr": "orta",
+      "pos": "n",
+      "ipa": "[orta]"
+    },
+    {
+      "en": "hairstyle",
+      "tr": "saç",
+      "pos": "n",
+      "ipa": "[saʧ]"
+    },
+    {
+      "en": "according to",
+      "tr": "göre",
+      "pos": "prep",
+      "ipa": "[gøræ]"
+    },
+    {
+      "en": "coffee",
+      "tr": "kahve",
+      "pos": "n",
+      "ipa": "[kahvæ]",
+      "role": "food"
+    },
+    {
+      "en": "to forget",
+      "tr": "unutmak",
+      "pos": "v",
+      "ipa": "[unutmak]"
+    },
+    {
+      "en": "intact",
+      "tr": "sağlam",
+      "pos": "adj",
+      "ipa": "[sa:lam]"
+    },
+    {
+      "en": "road",
+      "tr": "yol",
+      "pos": "n",
+      "ipa": "[jol]"
+    },
+    {
+      "en": "to pay",
+      "tr": "ödemek",
+      "pos": "v",
+      "ipa": "[ødæmæk]"
+    },
+    {
+      "en": "tasty",
+      "tr": "tatlı",
+      "pos": "adj",
+      "ipa": "[tatlı], [læzzætlı]",
+      "alts": [
+        "lezzetli"
+      ]
+    },
+    {
+      "en": "discount",
+      "tr": "indirim",
+      "pos": "n",
+      "ipa": "[indirim]"
+    },
+    {
+      "en": "single, unmarried",
+      "tr": "bekar",
+      "pos": "adj",
+      "ipa": "[bækar]"
+    },
+    {
+      "en": "Hello!",
+      "tr": "alo",
+      "pos": "phrase",
+      "ipa": "[alø]"
+    },
+    {
+      "en": "old",
+      "tr": "yaşlı",
+      "pos": "adj",
+      "ipa": "[jaʃlı]"
+    },
+    {
+      "en": "to open",
+      "tr": "açmak",
+      "pos": "v",
+      "ipa": "[aʧmak]"
+    },
+    {
+      "en": "sea",
+      "tr": "deniz",
+      "pos": "n",
+      "ipa": "[dæniz]",
+      "role": "place"
+    },
+    {
+      "en": "electricity",
+      "tr": "elektrik",
+      "pos": "n",
+      "ipa": "[ælæktrik]"
+    },
+    {
+      "en": "left",
+      "tr": "sol",
+      "pos": "adj",
+      "ipa": "[sol]"
+    },
+    {
+      "en": "grape",
+      "tr": "üzüm",
+      "pos": "n",
+      "ipa": "[juzym]",
+      "role": "food"
+    },
+    {
+      "en": "company",
+      "tr": "şirket",
+      "pos": "n",
+      "ipa": "[ʃirkæt]"
+    },
+    {
+      "en": "bookcase",
+      "tr": "kitaplık",
+      "pos": "n",
+      "ipa": "[kitaplık]",
+      "role": "object"
+    },
+    {
+      "en": "Moscow",
+      "tr": "moskova",
+      "pos": "n",
+      "ipa": "[moskova]",
+      "role": "place"
+    },
+    {
+      "en": "closed",
+      "tr": "kapalı",
+      "pos": "n",
+      "ipa": "[kapalı]"
+    },
+    {
+      "en": "bag (handbag)",
+      "tr": "çanta",
+      "pos": "n",
+      "ipa": "[ʧanta]",
+      "role": "object"
+    },
+    {
+      "en": "to get married",
+      "tr": "evlenmek",
+      "pos": "v",
+      "ipa": "[ævlænmæk]"
+    },
+    {
+      "en": "present (current)",
+      "tr": "şimdiki",
+      "pos": "n",
+      "ipa": "[ʃimdiki]"
+    },
+    {
+      "en": "newsletter",
+      "tr": "bülten",
+      "pos": "n",
+      "ipa": "[byltæn]"
+    },
+    {
+      "en": "group",
+      "tr": "grup",
+      "pos": "n",
+      "ipa": "[grup]"
+    },
+    {
+      "en": "pillow",
+      "tr": "yastık",
+      "pos": "n",
+      "ipa": "[jastık]"
+    },
+    {
+      "en": "to prepare",
+      "tr": "hazırlamak",
+      "pos": "v",
+      "ipa": "[hazırlamak]"
+    },
+    {
+      "en": "possible",
+      "tr": "mümkün",
+      "pos": "adj",
+      "ipa": "[mymkyn]"
+    },
+    {
+      "en": "map",
+      "tr": "plan",
+      "pos": "n",
+      "ipa": "[pʎan]",
+      "role": "place"
+    },
+    {
+      "en": "wine",
+      "tr": "şarap",
+      "pos": "n",
+      "ipa": "[ʃarap]",
+      "role": "food"
+    },
+    {
+      "en": "market",
+      "tr": "çarşı",
+      "pos": "n",
+      "ipa": "[ʧarʃı]",
+      "role": "place"
+    },
+    {
+      "en": "file",
+      "tr": "dosya",
+      "pos": "n",
+      "ipa": "[dosja]",
+      "role": "object"
+    },
+    {
+      "en": "filling (for cake, pie)",
+      "tr": "iç",
+      "pos": "n",
+      "ipa": "[iʧ]",
+      "role": "food"
+    },
+    {
+      "en": "parking lot",
+      "tr": "otopark",
+      "pos": "n",
+      "ipa": "[otopark]"
+    },
+    {
+      "en": "egg",
+      "tr": "yumurta",
+      "pos": "n",
+      "ipa": "[jumurta]",
+      "role": "food"
+    },
+    {
+      "en": "America",
+      "tr": "amerika",
+      "pos": "n",
+      "ipa": "[amærika]"
+    },
+    {
+      "en": "war",
+      "tr": "savaş",
+      "pos": "n",
+      "ipa": "[savaʃ]"
+    },
+    {
+      "en": "too much, extra",
+      "tr": "fazla",
+      "pos": "n",
+      "ipa": "[fazla]"
+    },
+    {
+      "en": "interesting",
+      "tr": "ilginç",
+      "pos": "adj",
+      "ipa": "[iʎginʧ]"
+    },
+    {
+      "en": "tall",
+      "tr": "yüksek",
+      "pos": "adj",
+      "ipa": "[juksæk]"
+    },
+    {
+      "en": "prize (in game)",
+      "tr": "ödül",
+      "pos": "n",
+      "ipa": "[ødyʎ]"
+    },
+    {
+      "en": "list (of names, etc.)",
+      "tr": "liste",
+      "pos": "n",
+      "ipa": "[listæ]"
+    },
+    {
+      "en": "to catch",
+      "tr": "tutmak",
+      "pos": "v",
+      "ipa": "[tutmak]"
+    },
+    {
+      "en": "car accident",
+      "tr": "kaza",
+      "pos": "n",
+      "ipa": "[kaza]"
+    },
+    {
+      "en": "delivery man",
+      "tr": "kurye",
+      "pos": "n",
+      "ipa": "[kurʲæ]",
+      "role": "person"
+    },
+    {
+      "en": "presenter, host",
+      "tr": "sunucu",
+      "pos": "n",
+      "ipa": "[sunuʤu]"
+    },
+    {
+      "en": "employee",
+      "tr": "eleman",
+      "pos": "n",
+      "ipa": "[ælæman], [gørævli]",
+      "alts": [
+        "görevli"
+      ],
+      "role": "place"
+    },
+    {
+      "en": "million",
+      "tr": "milyon",
+      "pos": "n",
+      "ipa": "[bir miʎʲon]"
+    },
+    {
+      "en": "post office",
+      "tr": "postane",
+      "pos": "n",
+      "ipa": "[postanæ]",
+      "role": "place"
+    },
+    {
+      "en": "Good morning!",
+      "tr": "günaydın",
+      "pos": "phrase",
+      "ipa": "[gynajdın]"
+    },
+    {
+      "en": "Italian",
+      "tr": "italyan",
+      "pos": "n",
+      "ipa": "[itaʎjan]"
+    },
+    {
+      "en": "tasty",
+      "tr": "lezzetli",
+      "pos": "adj",
+      "ipa": "[tatlı], [læzzætlı]",
+      "alts": [
+        "lezzetli"
+      ]
+    },
+    {
+      "en": "to sort",
+      "tr": "sıralamak",
+      "pos": "v",
+      "ipa": "[sıralamak]"
+    },
+    {
+      "en": "again",
+      "tr": "tekrar",
+      "pos": "adv",
+      "ipa": "[tækrar]"
+    },
+    {
+      "en": "temperature",
+      "tr": "ateş",
+      "pos": "n",
+      "ipa": "[atæʃ]"
+    },
+    {
+      "en": "hungry",
+      "tr": "aç",
+      "pos": "adj",
+      "ipa": "[aʧ]"
+    },
+    {
+      "en": "bathtub",
+      "tr": "banyo",
+      "pos": "n",
+      "ipa": "[baɲʲo]",
+      "role": "place"
+    },
+    {
+      "en": "ice",
+      "tr": "buz",
+      "pos": "n",
+      "ipa": "[buz]",
+      "role": "food"
+    },
+    {
+      "en": "Saturday",
+      "tr": "cumartesi",
+      "pos": "n",
+      "ipa": "[ʤumartæsi]"
+    },
+    {
+      "en": "to turn, to return",
+      "tr": "dönmek",
+      "pos": "v",
+      "ipa": "[dønmæk]"
+    },
+    {
+      "en": "sun",
+      "tr": "güneş",
+      "pos": "n",
+      "ipa": "[gynæʃ]"
+    },
+    {
+      "en": "bus",
+      "tr": "otobüs",
+      "pos": "n",
+      "ipa": "[otobys]",
+      "role": "object"
+    },
+    {
+      "en": "exam",
+      "tr": "sınav",
+      "pos": "n",
+      "ipa": "[sınaf]",
+      "role": "place"
+    },
+    {
+      "en": "cheap",
+      "tr": "ucuz",
+      "pos": "adj",
+      "ipa": "[uʤuz]"
+    },
+    {
+      "en": "green",
+      "tr": "yeşil",
+      "pos": "adj",
+      "ipa": "[jæʃiʎ]"
+    },
+    {
+      "en": "chair",
+      "tr": "sandalye",
+      "pos": "n",
+      "ipa": "[sandaʎʲæ]",
+      "role": "object"
+    },
+    {
+      "en": "glass (tumbler)",
+      "tr": "bardak",
+      "pos": "n",
+      "ipa": "[bardak]",
+      "role": "object"
+    },
+    {
+      "en": "early (in the morning)",
+      "tr": "erken",
+      "pos": "n",
+      "ipa": "[ærkæn]"
+    },
+    {
+      "en": "to like (I like )",
+      "tr": "hoşlanmak",
+      "pos": "v",
+      "ipa": "[hoʃlanmak]"
+    },
+    {
+      "en": "breakfast",
+      "tr": "kahvaltı",
+      "pos": "n",
+      "ipa": "[kahvaltı]"
+    },
+    {
+      "en": "letter",
+      "tr": "mektup",
+      "pos": "n",
+      "ipa": "[mæktup]"
+    },
+    {
+      "en": "to cook (dinner)",
+      "tr": "pişirmek",
+      "pos": "v",
+      "ipa": "[piʃirmæk]"
+    },
+    {
+      "en": "main (principal)",
+      "tr": "baş",
+      "pos": "n",
+      "ipa": "[ana], [baʃ]",
+      "alts": [
+        "baş"
+      ]
+    },
+    {
+      "en": "capital city",
+      "tr": "başkent",
+      "pos": "n",
+      "ipa": "[baʃkænt]",
+      "role": "place"
+    },
+    {
+      "en": "building",
+      "tr": "bina",
+      "pos": "n",
+      "ipa": "[bina]",
+      "role": "place"
+    },
+    {
+      "en": "glass",
+      "tr": "cam",
+      "pos": "n",
+      "ipa": "[ʤam]"
+    },
+    {
+      "en": "to have fun",
+      "tr": "eğlenmek",
+      "pos": "v",
+      "ipa": "[æ:lænmæk]"
+    },
+    {
+      "en": "miracle",
+      "tr": "harika",
+      "pos": "n",
+      "ipa": "[harika]"
+    },
+    {
+      "en": "medicine, drug",
+      "tr": "ilaç",
+      "pos": "n",
+      "ipa": "[ilaʧ]"
+    },
+    {
+      "en": "vegetables",
+      "tr": "sebze",
+      "pos": "n",
+      "ipa": "[sæbzæ]",
+      "role": "food"
+    },
+    {
+      "en": "noon, midday",
+      "tr": "öğle",
+      "pos": "n",
+      "ipa": "[øjlæ], [gyn ortası]",
+      "alts": [
+        "gün ortası"
+      ]
+    },
+    {
+      "en": "to end, to finish",
+      "tr": "bitmek",
+      "pos": "v",
+      "ipa": "[bitmæk]"
+    },
+    {
+      "en": "tennis",
+      "tr": "tenis",
+      "pos": "n",
+      "ipa": "[tænis]"
+    },
+    {
+      "en": "native (of country)",
+      "tr": "yerli",
+      "pos": "n",
+      "ipa": "[jærli]"
+    },
+    {
+      "en": "mountain",
+      "tr": "dağ",
+      "pos": "n",
+      "ipa": "[da:]",
+      "role": "place"
+    },
+    {
+      "en": "London",
+      "tr": "londra",
+      "pos": "n",
+      "ipa": "[londra]",
+      "role": "place"
+    },
+    {
+      "en": "office (of firm)",
+      "tr": "ofis",
+      "pos": "n",
+      "ipa": "[ofis]",
+      "role": "place"
+    },
+    {
+      "en": "future",
+      "tr": "gelecek",
+      "pos": "adj",
+      "ipa": "[gælæʤæk]"
+    },
+    {
+      "en": "thief",
+      "tr": "hırsız",
+      "pos": "n",
+      "ipa": "[hırsız]"
+    },
+    {
+      "en": "fairy tale",
+      "tr": "masal",
+      "pos": "n",
+      "ipa": "[masal]"
+    },
+    {
+      "en": "happy",
+      "tr": "mutlu",
+      "pos": "adj",
+      "ipa": "[mutlu]"
+    },
+    {
+      "en": "distant (in space)",
+      "tr": "uzak",
+      "pos": "n",
+      "ipa": "[uzak]"
+    },
+    {
+      "en": "to cross out",
+      "tr": "çizmek",
+      "pos": "v",
+      "ipa": "[ʧizmæk]"
+    },
+    {
+      "en": "bridge",
+      "tr": "köprü",
+      "pos": "n",
+      "ipa": "[køpry]",
+      "role": "place"
+    },
+    {
+      "en": "subway",
+      "tr": "metro",
+      "pos": "n",
+      "ipa": "[mætro]",
+      "role": "place"
+    },
+    {
+      "en": "to be born",
+      "tr": "doğmak",
+      "pos": "v",
+      "ipa": "[do:mak]"
+    },
+    {
+      "en": "entrance",
+      "tr": "giriş",
+      "pos": "n",
+      "ipa": "[giriʃ]"
+    },
+    {
+      "en": "fortress",
+      "tr": "kale",
+      "pos": "n",
+      "ipa": "[kalæ]",
+      "role": "place"
+    },
+    {
+      "en": "potato",
+      "tr": "patates",
+      "pos": "n",
+      "ipa": "[patatæs]",
+      "role": "food"
+    },
+    {
+      "en": "to be needed",
+      "tr": "gerekmek",
+      "pos": "v",
+      "ipa": "[gærækmæk]"
+    },
+    {
+      "en": "passport",
+      "tr": "pasaport",
+      "pos": "n",
+      "ipa": "[pasaport]"
+    },
+    {
+      "en": "foreign",
+      "tr": "yabancı",
+      "pos": "adj",
+      "ipa": "[jabanʤı]"
+    },
+    {
+      "en": "journalist",
+      "tr": "gazeteci",
+      "pos": "n",
+      "ipa": "[gazætæʤi]"
+    },
+    {
+      "en": "Internet",
+      "tr": "internet",
+      "pos": "n",
+      "ipa": "[intærnæt]"
+    },
+    {
+      "en": "topic (theme)",
+      "tr": "konu",
+      "pos": "n",
+      "ipa": "[konu]"
+    },
+    {
+      "en": "event, incident",
+      "tr": "olay",
+      "pos": "n",
+      "ipa": "[olaj], [durum]",
+      "alts": [
+        "durum"
+      ]
+    },
+    {
+      "en": "about (talking ~ )",
+      "tr": "hakkında",
+      "pos": "n",
+      "ipa": "[hakkında]"
+    },
+    {
+      "en": "checking",
+      "tr": "kontrol",
+      "pos": "n",
+      "ipa": "[kontroʎ], [dænæmæ]",
+      "alts": [
+        "deneme"
+      ],
+      "role": "object"
+    },
+    {
+      "en": "cigarette",
+      "tr": "sigara",
+      "pos": "n",
+      "ipa": "[sigara]"
+    },
+    {
+      "en": "to wash (one's hands, etc.)",
+      "tr": "yıkamak",
+      "pos": "v",
+      "ipa": "[jıkamak]"
+    },
+    {
+      "en": "kind (sort, type)",
+      "tr": "çeşit",
+      "pos": "n",
+      "ipa": "[ʧæʃit]"
+    },
+    {
+      "en": "menu",
+      "tr": "menü",
+      "pos": "n",
+      "ipa": "[mæny]",
+      "role": "place"
+    },
+    {
+      "en": "order (to place an ~)",
+      "tr": "sipariş",
+      "pos": "n",
+      "ipa": "[sipariʃ]"
+    },
+    {
+      "en": "short",
+      "tr": "kısa",
+      "pos": "adj",
+      "ipa": "[kısa]"
+    },
+    {
+      "en": "air-conditioner",
+      "tr": "klima",
+      "pos": "n",
+      "ipa": "[klima]",
+      "role": "place"
+    },
+    {
+      "en": "ID card, identity",
+      "tr": "kimlik",
+      "pos": "n",
+      "ipa": "[kimlik]"
+    },
+    {
+      "en": "respected",
+      "tr": "sayın",
+      "pos": "adj",
+      "ipa": "[sajın]"
+    },
+    {
+      "en": "man (adult male)",
+      "tr": "erkek",
+      "pos": "n",
+      "ipa": "[ærkæk]"
+    },
+    {
+      "en": "first",
+      "tr": "birinci",
+      "pos": "adj",
+      "ipa": "[birinʤi]"
+    },
+    {
+      "en": "here",
+      "tr": "burada",
+      "pos": "adv",
+      "ipa": "[burada]"
+    },
+    {
+      "en": "Which?",
+      "tr": "kaçıncı",
+      "pos": "phrase",
+      "ipa": "[kaʧınʤı]"
+    },
+    {
+      "en": "nationality",
+      "tr": "milliyet",
+      "pos": "n",
+      "ipa": "[millijæt]"
+    },
+    {
+      "en": "dictionary",
+      "tr": "sözlük",
+      "pos": "n",
+      "ipa": "[søzlyk]"
+    },
+    {
+      "en": "French",
+      "tr": "fransız",
+      "pos": "adj",
+      "ipa": "[fransız]"
+    },
+    {
+      "en": "Japanese",
+      "tr": "japon",
+      "pos": "n",
+      "ipa": "[ʒapon]"
+    },
+    {
+      "en": "Russian",
+      "tr": "rus",
+      "pos": "n",
+      "ipa": "[rus]"
+    },
+    {
+      "en": "calm",
+      "tr": "sakin",
+      "pos": "adj",
+      "ipa": "[sakin]"
+    },
+    {
+      "en": "word",
+      "tr": "sözcük",
+      "pos": "n",
+      "ipa": "[søzʤyk]"
+    },
+    {
+      "en": "lawyer, attorney",
+      "tr": "avukat",
+      "pos": "n",
+      "ipa": "[avukat]",
+      "role": "person"
+    },
+    {
+      "en": "people (a lot of ~)",
+      "tr": "halk",
+      "pos": "n",
+      "ipa": "[halk], [insanlar]",
+      "alts": [
+        "insanlar"
+      ]
+    },
+    {
+      "en": "armchair",
+      "tr": "koltuk",
+      "pos": "n",
+      "ipa": "[koltuk]",
+      "role": "object"
+    },
+    {
+      "en": "April",
+      "tr": "nisan",
+      "pos": "n",
+      "ipa": "[nisan]"
+    },
+    {
+      "en": "reading (activity)",
+      "tr": "okuma",
+      "pos": "n",
+      "ipa": "[okuma]",
+      "role": "object"
+    },
+    {
+      "en": "Paris",
+      "tr": "paris",
+      "pos": "n",
+      "ipa": "[paris]",
+      "role": "place"
+    },
+    {
+      "en": "nervous",
+      "tr": "sinirli",
+      "pos": "adj",
+      "ipa": "[sinirli]"
+    },
+    {
+      "en": "adjective",
+      "tr": "sıfat",
+      "pos": "n",
+      "ipa": "[sıfat]"
+    },
+    {
+      "en": "to present (sb to sb)",
+      "tr": "tanıtmak",
+      "pos": "v",
+      "ipa": "[tanıtmak]"
+    },
+    {
+      "en": "help",
+      "tr": "yardım",
+      "pos": "n",
+      "ipa": "[jardım]"
+    },
+    {
+      "en": "baby (infant)",
+      "tr": "bebek",
+      "pos": "n",
+      "ipa": "[bæbæk]",
+      "role": "person"
+    },
+    {
+      "en": "wall",
+      "tr": "duvar",
+      "pos": "n",
+      "ipa": "[duvar]",
+      "role": "place"
+    },
+    {
+      "en": "lake",
+      "tr": "göl",
+      "pos": "n",
+      "ipa": "[gøʎ]",
+      "role": "place"
+    },
+    {
+      "en": "to run",
+      "tr": "koşmak",
+      "pos": "v",
+      "ipa": "[koʃmak]"
+    },
+    {
+      "en": "hatred, hate",
+      "tr": "nefret",
+      "pos": "n",
+      "ipa": "[næfræt]"
+    },
+    {
+      "en": "throat",
+      "tr": "boğaz",
+      "pos": "n",
+      "ipa": "[boaz]"
+    },
+    {
+      "en": "to correct (an error)",
+      "tr": "düzeltmek",
+      "pos": "v",
+      "ipa": "[dyzæʎtmæk]"
+    },
+    {
+      "en": "thing (object, item)",
+      "tr": "eşya",
+      "pos": "n",
+      "ipa": "[æʃja]"
+    },
+    {
+      "en": "to choose (select)",
+      "tr": "seçmek",
+      "pos": "v",
+      "ipa": "[sæʧmæk]"
+    },
+    {
+      "en": "picture (painting)",
+      "tr": "tablo",
+      "pos": "n",
+      "ipa": "[tablo], [ræsim]",
+      "alts": [
+        "resim"
+      ]
+    },
+    {
+      "en": "half",
+      "tr": "yarım",
+      "pos": "n",
+      "ipa": "[jarım]"
+    },
+    {
+      "en": "driver",
+      "tr": "şoför",
+      "pos": "n",
+      "ipa": "[ʃofør]",
+      "role": "person"
+    },
+    {
+      "en": "older brother",
+      "tr": "ağabey",
+      "pos": "n",
+      "ipa": "[aːabæj]"
+    },
+    {
+      "en": "shower",
+      "tr": "duş",
+      "pos": "n",
+      "ipa": "[duʃ]",
+      "role": "place"
+    },
+    {
+      "en": "uncle",
+      "tr": "amca",
+      "pos": "n",
+      "ipa": "[amʤa], [dai:]",
+      "alts": [
+        "dayı"
+      ],
+      "role": "person"
+    },
+    {
+      "en": "dentist",
+      "tr": "dişçi",
+      "pos": "n",
+      "ipa": "[diʃʧi]",
+      "role": "person"
+    },
+    {
+      "en": "preposition",
+      "tr": "ilgeç",
+      "pos": "n",
+      "ipa": "[ædat], [ilgæʧ]",
+      "alts": [
+        "ilgeç"
+      ]
+    },
+    {
+      "en": "the same, equal",
+      "tr": "aynı",
+      "pos": "adj",
+      "ipa": "[ajnı]"
+    },
+    {
+      "en": "wood",
+      "tr": "ağaç",
+      "pos": "n",
+      "ipa": "[a:ʧ]"
+    },
+    {
+      "en": "retiree",
+      "tr": "emekli",
+      "pos": "n",
+      "ipa": "[æmækli]"
+    },
+    {
+      "en": "noise",
+      "tr": "gürültü",
+      "pos": "n",
+      "ipa": "[gyrylty]"
+    },
+    {
+      "en": "aunt",
+      "tr": "hala",
+      "pos": "n",
+      "ipa": "[tæjzæ], [hala]",
+      "alts": [
+        "hala"
+      ],
+      "role": "person"
+    },
+    {
+      "en": "corner",
+      "tr": "köşe",
+      "pos": "n",
+      "ipa": "[køʃæ]",
+      "role": "place"
+    },
+    {
+      "en": "gold",
+      "tr": "altın",
+      "pos": "n",
+      "ipa": "[altın]"
+    },
+    {
+      "en": "whole (entire, complete)",
+      "tr": "bütün",
+      "pos": "n",
+      "ipa": "[tym], [bytyn]",
+      "alts": [
+        "bütün"
+      ]
+    },
+    {
+      "en": "tooth",
+      "tr": "diş",
+      "pos": "n",
+      "ipa": "[diʃ]"
+    },
+    {
+      "en": "neighbor",
+      "tr": "komşu",
+      "pos": "n",
+      "ipa": "[komʃu]",
+      "role": "person"
+    },
+    {
+      "en": "color",
+      "tr": "renk",
+      "pos": "n",
+      "ipa": "[ræŋk]"
+    },
+    {
+      "en": "next",
+      "tr": "sonraki",
+      "pos": "n",
+      "ipa": "[sonraki]"
+    },
+    {
+      "en": "mathematics",
+      "tr": "matematik",
+      "pos": "n",
+      "ipa": "[matæmatik]"
+    },
+    {
+      "en": "farm",
+      "tr": "çiftlik",
+      "pos": "n",
+      "ipa": "[ʧiftlik]",
+      "role": "place"
+    },
+    {
+      "en": "east",
+      "tr": "doğu",
+      "pos": "n",
+      "ipa": "[dou]"
+    },
+    {
+      "en": "exterior",
+      "tr": "dış",
+      "pos": "adj",
+      "ipa": "[dıʃ]"
+    },
+    {
+      "en": "to lose (not win)",
+      "tr": "kaybetmek",
+      "pos": "v",
+      "ipa": "[kajbætmæk]"
+    },
+    {
+      "en": "continent (mainland)",
+      "tr": "kıta",
+      "pos": "n",
+      "ipa": "[kıta]",
+      "role": "place"
+    },
+    {
+      "en": "candy store",
+      "tr": "pastane",
+      "pos": "n",
+      "ipa": "[pastanæ]",
+      "role": "place"
+    },
+    {
+      "en": "travel",
+      "tr": "turizm",
+      "pos": "n",
+      "ipa": "[turizm]"
+    },
+    {
+      "en": "station",
+      "tr": "istasyon",
+      "pos": "n",
+      "ipa": "[istasʲon]",
+      "role": "place"
+    },
+    {
+      "en": "city, town",
+      "tr": "kent",
+      "pos": "n",
+      "ipa": "[kænt], [ʃæhir]",
+      "alts": [
+        "şehir"
+      ],
+      "role": "place"
+    },
+    {
+      "en": "hairdresser",
+      "tr": "kuaför",
+      "pos": "n",
+      "ipa": "[kuafør]",
+      "role": "person"
+    },
+    {
+      "en": "supermarket",
+      "tr": "süpermarket",
+      "pos": "n",
+      "ipa": "[sypærmarkæt]",
+      "role": "place"
+    },
+    {
+      "en": "discussion (of report, etc.)",
+      "tr": "görüşme",
+      "pos": "n",
+      "ipa": "[gøryʃmæ]"
+    },
+    {
+      "en": "immediately, right away",
+      "tr": "hemen",
+      "pos": "adv",
+      "ipa": "[hæmæn]"
+    },
+    {
+      "en": "to get off",
+      "tr": "inmek",
+      "pos": "v",
+      "ipa": "[inmæk]"
+    },
+    {
+      "en": "to escape",
+      "tr": "kaçmak",
+      "pos": "v",
+      "ipa": "[kaʧmak]"
+    },
+    {
+      "en": "orange",
+      "tr": "portakal",
+      "pos": "n",
+      "ipa": "[portakal]",
+      "role": "food"
+    },
+    {
+      "en": "especially",
+      "tr": "özellikle",
+      "pos": "adv",
+      "ipa": "[øzæʎiklæ]"
+    },
+    {
+      "en": "reaction",
+      "tr": "tepki",
+      "pos": "n",
+      "ipa": "[tæpki]"
+    },
+    {
+      "en": "bad",
+      "tr": "kötü",
+      "pos": "adj",
+      "ipa": "[køty]"
+    },
+    {
+      "en": "difficulty",
+      "tr": "zorluk",
+      "pos": "n",
+      "ipa": "[zorluk]"
+    },
+    {
+      "en": "to finish",
+      "tr": "bitirmek",
+      "pos": "v",
+      "ipa": "[bitirmæk]"
+    },
+    {
+      "en": "to recall",
+      "tr": "hatırlamak",
+      "pos": "v",
+      "ipa": "[hatırlamak]"
+    },
+    {
+      "en": "to put, to place",
+      "tr": "koymak",
+      "pos": "v",
+      "ipa": "[kojmak]"
+    },
+    {
+      "en": "coal",
+      "tr": "kömür",
+      "pos": "n",
+      "ipa": "[kømyr]"
+    },
+    {
+      "en": "anew (over again)",
+      "tr": "yeniden",
+      "pos": "n",
+      "ipa": "[jænidæn]"
+    },
+    {
+      "en": "a few",
+      "tr": "birkaç",
+      "pos": "n",
+      "ipa": "[birkaʧ]"
+    },
+    {
+      "en": "ATTENTION!",
+      "tr": "dikkat",
+      "pos": "phrase",
+      "ipa": "[dikkat]"
+    },
+    {
+      "en": "word",
+      "tr": "söz",
+      "pos": "n",
+      "ipa": "[søz]"
+    },
+    {
+      "en": "exact, complete, just",
+      "tr": "tam",
+      "pos": "adv",
+      "ipa": "[tam]"
+    },
+    {
+      "en": "meeting",
+      "tr": "toplantı",
+      "pos": "n",
+      "ipa": "[toplantı]"
+    },
+    {
+      "en": "song",
+      "tr": "şarkı",
+      "pos": "n",
+      "ipa": "[ʃarkı]"
+    },
+    {
+      "en": "chocolate",
+      "tr": "çikolata",
+      "pos": "n",
+      "ipa": "[ʧikolata]",
+      "role": "food"
+    },
+    {
+      "en": "carrot",
+      "tr": "havuç",
+      "pos": "n",
+      "ipa": "[havuʧ]",
+      "role": "food"
+    },
+    {
+      "en": "parsley",
+      "tr": "maydanoz",
+      "pos": "n",
+      "ipa": "[majdanoz]",
+      "role": "food"
+    },
+    {
+      "en": "brass",
+      "tr": "pirinç",
+      "pos": "n",
+      "ipa": "[pirinʧ]"
+    },
+    {
+      "en": "pepper",
+      "tr": "biber",
+      "pos": "n",
+      "ipa": "[bibær]",
+      "role": "food"
+    },
+    {
+      "en": "salesman",
+      "tr": "satıcı",
+      "pos": "n",
+      "ipa": "[satıʤı]"
+    },
+    {
+      "en": "SOS",
+      "tr": "sos",
+      "pos": "n",
+      "ipa": "[æs o æs]"
+    },
+    {
+      "en": "fatty (food)",
+      "tr": "yağlı",
+      "pos": "n",
+      "ipa": "[ja:lı]"
+    },
+    {
+      "en": "kebab",
+      "tr": "kebap",
+      "pos": "n",
+      "ipa": "[kæbap]"
+    },
+    {
+      "en": "bouquet (of flowers)",
+      "tr": "demet",
+      "pos": "n",
+      "ipa": "[dæmæt]"
+    },
+    {
+      "en": "lard",
+      "tr": "yağ",
+      "pos": "n",
+      "ipa": "[ja:]",
+      "role": "food"
+    },
+    {
+      "en": "mushroom",
+      "tr": "mantar",
+      "pos": "n",
+      "ipa": "[mantar]",
+      "role": "food"
+    },
+    {
+      "en": "olives",
+      "tr": "zeytin",
+      "pos": "n",
+      "ipa": "[zæjtin]",
+      "role": "food"
+    },
+    {
+      "en": "custom (tradition)",
+      "tr": "adet",
+      "pos": "n",
+      "ipa": "[adæt], [gælænæk]",
+      "alts": [
+        "gelenek"
+      ]
+    },
+    {
+      "en": "health",
+      "tr": "sağlık",
+      "pos": "n",
+      "ipa": "[sa:lık]"
+    },
+    {
+      "en": "subscriber",
+      "tr": "abone",
+      "pos": "n",
+      "ipa": "[abonæ]",
+      "role": "object"
+    },
+    {
+      "en": "debt",
+      "tr": "borç",
+      "pos": "n",
+      "ipa": "[borʧ]",
+      "role": "object"
+    },
+    {
+      "en": "ZIP code",
+      "tr": "endeks",
+      "pos": "n",
+      "ipa": "[ændæks], [indæks]",
+      "alts": [
+        "indeks"
+      ]
+    },
+    {
+      "en": "to multiply",
+      "tr": "çarpmak",
+      "pos": "v",
+      "ipa": "[ʧarpmak]"
+    },
+    {
+      "en": "résumé",
+      "tr": "özet",
+      "pos": "n",
+      "ipa": "[øzæt]"
+    },
+    {
+      "en": "ticket",
+      "tr": "bilet",
+      "pos": "n",
+      "ipa": "[bilæt]",
+      "role": "object"
+    },
+    {
+      "en": "to wish",
+      "tr": "dilemek",
+      "pos": "v",
+      "ipa": "[dilæmæk]"
+    },
+    {
+      "en": "match",
+      "tr": "maç",
+      "pos": "n",
+      "ipa": "[maʧ]"
+    },
+    {
+      "en": "circle",
+      "tr": "daire",
+      "pos": "n",
+      "ipa": "[dairæ]"
+    },
+    {
+      "en": "sixth",
+      "tr": "altıncı",
+      "pos": "adj",
+      "ipa": "[altınʤı]"
+    },
+    {
+      "en": "breakdown",
+      "tr": "arıza",
+      "pos": "n",
+      "ipa": "[arıza]"
+    },
+    {
+      "en": "ninety",
+      "tr": "doksan",
+      "pos": "n",
+      "ipa": "[doksan]"
+    },
+    {
+      "en": "bird",
+      "tr": "kuş",
+      "pos": "n",
+      "ipa": "[kuʃ]",
+      "role": "animal"
+    },
+    {
+      "en": "fifty",
+      "tr": "elli",
+      "pos": "n",
+      "ipa": "[ælli]"
+    },
+    {
+      "en": "cage",
+      "tr": "kafes",
+      "pos": "n",
+      "ipa": "[kafæs]"
+    },
+    {
+      "en": "thirty",
+      "tr": "otuz",
+      "pos": "n",
+      "ipa": "[otuz]"
+    },
+    {
+      "en": "hello, hi",
+      "tr": "selam",
+      "pos": "n",
+      "ipa": "[sæʎam]"
+    },
+    {
+      "en": "to forgive",
+      "tr": "affetmek",
+      "pos": "v",
+      "ipa": "[afætmæk]"
+    },
+    {
+      "en": "ambulance",
+      "tr": "ambulans",
+      "pos": "n",
+      "ipa": "[ambulans]",
+      "role": "object"
+    },
+    {
+      "en": "light",
+      "tr": "açık",
+      "pos": "adj",
+      "ipa": "[aʧık]"
+    },
+    {
+      "en": "to fill out",
+      "tr": "doldurmak",
+      "pos": "v",
+      "ipa": "[doldurmak]"
+    },
+    {
+      "en": "clothes",
+      "tr": "elbise",
+      "pos": "n",
+      "ipa": "[æʎbisæ], [kıjafæt]",
+      "alts": [
+        "kıyafet"
+      ],
+      "role": "object"
+    },
+    {
+      "en": "second",
+      "tr": "ikinci",
+      "pos": "adj",
+      "ipa": "[ikinʤi]"
+    },
+    {
+      "en": "spring",
+      "tr": "ilkbahar",
+      "pos": "n",
+      "ipa": "[iʎkbahar]"
+    },
+    {
+      "en": "Japan",
+      "tr": "japonya",
+      "pos": "n",
+      "ipa": "[ʒapoɲja]"
+    },
+    {
+      "en": "dog",
+      "tr": "köpek",
+      "pos": "n",
+      "ipa": "[køpæk]",
+      "role": "animal"
+    },
+    {
+      "en": "forty",
+      "tr": "kırk",
+      "pos": "n",
+      "ipa": "[kırk]"
+    },
+    {
+      "en": "January",
+      "tr": "ocak",
+      "pos": "n",
+      "ipa": "[oʤak]"
+    },
+    {
+      "en": "voice",
+      "tr": "ses",
+      "pos": "n",
+      "ipa": "[sæs]"
+    },
+    {
+      "en": "to die",
+      "tr": "ölmek",
+      "pos": "v",
+      "ipa": "[øʎmæk]"
+    },
+    {
+      "en": "sweet cherry",
+      "tr": "kiraz",
+      "pos": "n",
+      "ipa": "[kiraz]",
+      "role": "food"
+    },
+    {
+      "en": "coffee table",
+      "tr": "sehpa",
+      "pos": "n",
+      "ipa": "[sæhpa]",
+      "role": "object"
+    },
+    {
+      "en": "to be bored",
+      "tr": "sıkılmak",
+      "pos": "v",
+      "ipa": "[sıkılmak]"
+    },
+    {
+      "en": "to swim",
+      "tr": "yüzmek",
+      "pos": "v",
+      "ipa": "[juzmæk]"
+    },
+    {
+      "en": "ball",
+      "tr": "top",
+      "pos": "n",
+      "ipa": "[top]"
+    },
+    {
+      "en": "mirror",
+      "tr": "ayna",
+      "pos": "n",
+      "ipa": "[ajna]",
+      "role": "object"
+    },
+    {
+      "en": "banker",
+      "tr": "bankacı",
+      "pos": "n",
+      "ipa": "[baŋkaʤı]",
+      "role": "person"
+    },
+    {
+      "en": "to take a rest",
+      "tr": "dinlenmek",
+      "pos": "v",
+      "ipa": "[dinlæmæk]"
+    },
+    {
+      "en": "apple",
+      "tr": "elma",
+      "pos": "n",
+      "ipa": "[æʎma]",
+      "role": "food"
+    },
+    {
+      "en": "It's a pity!",
+      "tr": "maalesef",
+      "pos": "phrase",
+      "ipa": "[ma:læsæf]"
+    },
+    {
+      "en": "cloud",
+      "tr": "bulut",
+      "pos": "n",
+      "ipa": "[bulut]"
+    },
+    {
+      "en": "canal",
+      "tr": "kanal",
+      "pos": "n",
+      "ipa": "[kanal]",
+      "role": "place"
+    },
+    {
+      "en": "line",
+      "tr": "çizgi",
+      "pos": "n",
+      "ipa": "[ʧizgi]"
+    },
+    {
+      "en": "other, the other",
+      "tr": "diğer",
+      "pos": "adj",
+      "ipa": "[diːær]"
+    },
+    {
+      "en": "sheet (of paper)",
+      "tr": "kağıt",
+      "pos": "n",
+      "ipa": "[kʲaıt]",
+      "role": "place"
+    },
+    {
+      "en": "engineer (designer)",
+      "tr": "mühendis",
+      "pos": "n",
+      "ipa": "[myhændis]",
+      "role": "person"
+    },
+    {
+      "en": "to be lying down",
+      "tr": "yatmak",
+      "pos": "v",
+      "ipa": "[jatmak]"
+    },
+    {
+      "en": "mouth",
+      "tr": "ağız",
+      "pos": "n",
+      "ipa": "[aız]"
+    },
+    {
+      "en": "basketball",
+      "tr": "basketbol",
+      "pos": "n",
+      "ipa": "[baskætbol]"
+    },
+    {
+      "en": "gas, gasoline",
+      "tr": "benzin",
+      "pos": "n",
+      "ipa": "[bænzin]"
+    },
+    {
+      "en": "together",
+      "tr": "beraber",
+      "pos": "adv",
+      "ipa": "[bærabær]"
+    },
+    {
+      "en": "eye",
+      "tr": "göz",
+      "pos": "n",
+      "ipa": "[gøz]"
+    },
+    {
+      "en": "to get ready",
+      "tr": "hazırlanmak",
+      "pos": "v",
+      "ipa": "[hazɯrlanmak]"
+    },
+    {
+      "en": "city block",
+      "tr": "mahalle",
+      "pos": "n",
+      "ipa": "[mahalæ]",
+      "role": "place"
+    },
+    {
+      "en": "report",
+      "tr": "rapor",
+      "pos": "n",
+      "ipa": "[rapor]"
+    },
+    {
+      "en": "stage",
+      "tr": "sahne",
+      "pos": "n",
+      "ipa": "[sahnæ]",
+      "role": "place"
+    },
+    {
+      "en": "art",
+      "tr": "sanat",
+      "pos": "n",
+      "ipa": "[sanat]"
+    },
+    {
+      "en": "performing artist",
+      "tr": "sanatçı",
+      "pos": "n",
+      "ipa": "[sanaʧı]",
+      "role": "person"
+    },
+    {
+      "en": "program",
+      "tr": "yayın",
+      "pos": "n",
+      "ipa": "[jajın]"
+    },
+    {
+      "en": "yogurt",
+      "tr": "yoğurt",
+      "pos": "n",
+      "ipa": "[jourt]",
+      "role": "food"
+    },
+    {
+      "en": "special",
+      "tr": "özel",
+      "pos": "adj",
+      "ipa": "[øzæʎ]"
+    },
+    {
+      "en": "mosque",
+      "tr": "cami",
+      "pos": "n",
+      "ipa": "[ʤami]",
+      "role": "place"
+    },
+    {
+      "en": "earthquake",
+      "tr": "deprem",
+      "pos": "n",
+      "ipa": "[dæpræm]"
+    },
+    {
+      "en": "tower",
+      "tr": "kule",
+      "pos": "n",
+      "ipa": "[kulæ]",
+      "role": "place"
+    },
+    {
+      "en": "mug",
+      "tr": "kupa",
+      "pos": "n",
+      "ipa": "[kupa]",
+      "role": "object"
+    },
+    {
+      "en": "Europe",
+      "tr": "avrupa",
+      "pos": "n",
+      "ipa": "[avrupa]"
+    },
+    {
+      "en": "boulevard",
+      "tr": "bulvar",
+      "pos": "n",
+      "ipa": "[buʎvar]",
+      "role": "place"
+    },
+    {
+      "en": "Black Sea",
+      "tr": "karadeniz",
+      "pos": "n",
+      "ipa": "[karadæniz]"
+    },
+    {
+      "en": "side (of triangle)",
+      "tr": "kenar",
+      "pos": "n",
+      "ipa": "[kænar]"
+    },
+    {
+      "en": "well-known",
+      "tr": "meşhur",
+      "pos": "adj",
+      "ipa": "[mæʃhur]"
+    },
+    {
+      "en": "team",
+      "tr": "takım",
+      "pos": "n",
+      "ipa": "[takım]"
+    },
+    {
+      "en": "field",
+      "tr": "tarla",
+      "pos": "n",
+      "ipa": "[tarla]",
+      "role": "place"
+    },
+    {
+      "en": "fresh",
+      "tr": "taze",
+      "pos": "n",
+      "ipa": "[tazæ]"
+    },
+    {
+      "en": "besides",
+      "tr": "ayrıca",
+      "pos": "n",
+      "ipa": "[ajrıʤa]"
+    },
+    {
+      "en": "to bread",
+      "tr": "ekmek",
+      "pos": "v",
+      "ipa": "[ækmæk]"
+    },
+    {
+      "en": "but",
+      "tr": "fakat",
+      "pos": "n",
+      "ipa": "[fakat]"
+    },
+    {
+      "en": "to send",
+      "tr": "göndermek",
+      "pos": "v",
+      "ipa": "[gøndærmæk]"
+    },
+    {
+      "en": "to win",
+      "tr": "kazanmak",
+      "pos": "v",
+      "ipa": "[kazanmak]"
+    },
+    {
+      "en": "sheep",
+      "tr": "koyun",
+      "pos": "n",
+      "ipa": "[kojun]",
+      "role": "animal"
+    },
+    {
+      "en": "state (country)",
+      "tr": "devlet",
+      "pos": "n",
+      "ipa": "[dævlæt]"
+    },
+    {
+      "en": "to hear",
+      "tr": "duymak",
+      "pos": "v",
+      "ipa": "[dujmak]"
+    },
+    {
+      "en": "negative",
+      "tr": "olumsuz",
+      "pos": "n",
+      "ipa": "[olumsuz]"
+    },
+    {
+      "en": "pants",
+      "tr": "pantolon",
+      "pos": "n",
+      "ipa": "[pantolon]",
+      "role": "object"
+    },
+    {
+      "en": "to be at war",
+      "tr": "savaşmak",
+      "pos": "v",
+      "ipa": "[savaʃmak]"
+    },
+    {
+      "en": "talk (conversation)",
+      "tr": "sohbet",
+      "pos": "n",
+      "ipa": "[sohbæt]"
+    },
+    {
+      "en": "technology",
+      "tr": "teknoloji",
+      "pos": "n",
+      "ipa": "[tæknoloʒi]"
+    },
+    {
+      "en": "time",
+      "tr": "vakit",
+      "pos": "n",
+      "ipa": "[zaman], [vakit]",
+      "alts": [
+        "vakit"
+      ]
+    },
+    {
+      "en": "tired",
+      "tr": "yorgun",
+      "pos": "adj",
+      "ipa": "[jorgun]"
+    },
+    {
+      "en": "bedclothes",
+      "tr": "çamaşır",
+      "pos": "n",
+      "ipa": "[ʧamaʃır]",
+      "role": "object"
+    },
+    {
+      "en": "childhood",
+      "tr": "çocukluk",
+      "pos": "n",
+      "ipa": "[ʧoʤukluk]",
+      "role": "person"
+    },
+    {
+      "en": "to be surprised",
+      "tr": "şaşırmak",
+      "pos": "v",
+      "ipa": "[ʃaʃırmak]"
+    },
+    {
+      "en": "pain",
+      "tr": "acı",
+      "pos": "n",
+      "ipa": "[aʤı]"
+    },
+    {
+      "en": "to show",
+      "tr": "göstermek",
+      "pos": "v",
+      "ipa": "[gøstærmæk]"
+    },
+    {
+      "en": "happiness",
+      "tr": "mutluluk",
+      "pos": "n",
+      "ipa": "[mutluluk]"
+    },
+    {
+      "en": "to call (for help)",
+      "tr": "çağırmak",
+      "pos": "v",
+      "ipa": "[ʧaırmak]"
+    },
+    {
+      "en": "reason",
+      "tr": "akıl",
+      "pos": "n",
+      "ipa": "[akıl]"
+    },
+    {
+      "en": "to understand",
+      "tr": "anlamak",
+      "pos": "v",
+      "ipa": "[anlamak]"
+    },
+    {
+      "en": "thermometer",
+      "tr": "derece",
+      "pos": "n",
+      "ipa": "[dæræʤæ]"
+    },
+    {
+      "en": "idea (inspiration)",
+      "tr": "fikir",
+      "pos": "n",
+      "ipa": "[fikir]"
+    },
+    {
+      "en": "funny (odd)",
+      "tr": "komik",
+      "pos": "n",
+      "ipa": "[komik]"
+    },
+    {
+      "en": "box",
+      "tr": "kutu",
+      "pos": "n",
+      "ipa": "[kutu]",
+      "role": "object"
+    },
+    {
+      "en": "cheerful",
+      "tr": "neşeli",
+      "pos": "adj",
+      "ipa": "[næʃæli]"
+    },
+    {
+      "en": "piece (of cake, pie)",
+      "tr": "parça",
+      "pos": "n",
+      "ipa": "[parʧa]"
+    },
+    {
+      "en": "to burn",
+      "tr": "yanmak",
+      "pos": "v",
+      "ipa": "[janmak]"
+    },
+    {
+      "en": "annual",
+      "tr": "yıllık",
+      "pos": "adj",
+      "ipa": "[jıllık]"
+    },
+    {
+      "en": "cereal grain (wheat, etc.)",
+      "tr": "tane",
+      "pos": "n",
+      "ipa": "[tanæ]",
+      "role": "food"
+    },
+    {
+      "en": "height",
+      "tr": "boy",
+      "pos": "n",
+      "ipa": "[boj]"
+    },
+    {
+      "en": "sugar",
+      "tr": "şeker",
+      "pos": "n",
+      "ipa": "[ʃækær]",
+      "role": "food"
+    },
+    {
+      "en": "material",
+      "tr": "malzeme",
+      "pos": "n",
+      "ipa": "[malzæmæ]"
+    },
+    {
+      "en": "sausage (salami, etc.)",
+      "tr": "sucuk",
+      "pos": "n",
+      "ipa": "[suʤuk], [sosis]",
+      "alts": [
+        "sosis"
+      ],
+      "role": "food"
+    },
+    {
+      "en": "China",
+      "tr": "çin",
+      "pos": "n",
+      "ipa": "[ʧin]"
+    },
+    {
+      "en": "violet",
+      "tr": "menekşe",
+      "pos": "n",
+      "ipa": "[mænækʃæ]"
+    },
+    {
+      "en": "soy",
+      "tr": "soya",
+      "pos": "n",
+      "ipa": "[soja]",
+      "role": "food"
+    },
+    {
+      "en": "dangerous",
+      "tr": "tehlikeli",
+      "pos": "adj",
+      "ipa": "[tæhlikæli]"
+    },
+    {
+      "en": "Arab",
+      "tr": "arap",
+      "pos": "n",
+      "ipa": "[arap]"
+    },
+    {
+      "en": "salt",
+      "tr": "tuz",
+      "pos": "n",
+      "ipa": "[tuz]",
+      "role": "food"
+    },
+    {
+      "en": "to try (attempt)",
+      "tr": "denemek",
+      "pos": "v",
+      "ipa": "[dænæmæk]"
+    },
+    {
+      "en": "cutlet (croquette)",
+      "tr": "köfte",
+      "pos": "n",
+      "ipa": "[køftæ]",
+      "role": "food"
+    },
+    {
+      "en": "spoon",
+      "tr": "kaşık",
+      "pos": "n",
+      "ipa": "[kaʃık]",
+      "role": "object"
+    },
+    {
+      "en": "Mediterranean Sea",
+      "tr": "akdeniz",
+      "pos": "n",
+      "ipa": "[akdæniz]"
+    },
+    {
+      "en": "yogurt drink",
+      "tr": "ayran",
+      "pos": "n",
+      "ipa": "[ajran]"
+    },
+    {
+      "en": "advice (counsel)",
+      "tr": "tavsiye",
+      "pos": "n",
+      "ipa": "[tavsijæ]"
+    },
+    {
+      "en": "need",
+      "tr": "ihtiyaç",
+      "pos": "n",
+      "ipa": "[ihtijaʧ]"
+    },
+    {
+      "en": "kidney bean",
+      "tr": "fasulye",
+      "pos": "n",
+      "ipa": "[fasuʎʲæ]",
+      "role": "food"
+    },
+    {
+      "en": "press (printed media)",
+      "tr": "basın",
+      "pos": "n",
+      "ipa": "[basin]"
+    },
+    {
+      "en": "smoke, fumes",
+      "tr": "duman",
+      "pos": "n",
+      "ipa": "[duman]"
+    },
+    {
+      "en": "exercise (physical)",
+      "tr": "egzersiz",
+      "pos": "n",
+      "ipa": "[ægzærsiz]"
+    },
+    {
+      "en": "task",
+      "tr": "görev",
+      "pos": "n",
+      "ipa": "[gøræv]"
+    },
+    {
+      "en": "organizer's office",
+      "tr": "müdürlük",
+      "pos": "n",
+      "ipa": "[mydyrlyk]"
+    },
+    {
+      "en": "owner",
+      "tr": "sahip",
+      "pos": "n",
+      "ipa": "[sahip]",
+      "role": "person"
+    },
+    {
+      "en": "curiosity",
+      "tr": "merak",
+      "pos": "n",
+      "ipa": "[mærak]"
+    },
+    {
+      "en": "date",
+      "tr": "randevu",
+      "pos": "n",
+      "ipa": "[randævu]"
+    },
+    {
+      "en": "brave",
+      "tr": "cesur",
+      "pos": "adj",
+      "ipa": "[ʤæsur]"
+    },
+    {
+      "en": "novel",
+      "tr": "roman",
+      "pos": "n",
+      "ipa": "[roman]"
+    },
+    {
+      "en": "German",
+      "tr": "alman",
+      "pos": "n",
+      "ipa": "[alman]"
+    },
+    {
+      "en": "Argentinian",
+      "tr": "arjantinli",
+      "pos": "n",
+      "ipa": "[arʒantinli]"
+    },
+    {
+      "en": "Belgian",
+      "tr": "belçikalı",
+      "pos": "n",
+      "ipa": "[bæʎʧikalı]"
+    },
+    {
+      "en": "Friday",
+      "tr": "cuma",
+      "pos": "n",
+      "ipa": "[ʤuma]"
+    },
+    {
+      "en": "letter",
+      "tr": "harf",
+      "pos": "n",
+      "ipa": "[harf]"
+    },
+    {
+      "en": "ahead (look ~)",
+      "tr": "ileri",
+      "pos": "n",
+      "ipa": "[ilæri]"
+    },
+    {
+      "en": "British",
+      "tr": "ingiliz",
+      "pos": "n",
+      "ipa": "[iŋiliz]"
+    },
+    {
+      "en": "Irishman",
+      "tr": "irlandalı",
+      "pos": "n",
+      "ipa": "[irlandalı]"
+    },
+    {
+      "en": "there",
+      "tr": "orada",
+      "pos": "adv",
+      "ipa": "[orada]"
+    },
+    {
+      "en": "demand (request)",
+      "tr": "rica",
+      "pos": "n",
+      "ipa": "[riʤa], [istæk]",
+      "alts": [
+        "istek"
+      ]
+    },
+    {
+      "en": "number",
+      "tr": "sayı",
+      "pos": "n",
+      "ipa": "[sajı]"
+    },
+    {
+      "en": "eighty",
+      "tr": "seksen",
+      "pos": "n",
+      "ipa": "[sæksæn]"
+    },
+    {
+      "en": "urgent",
+      "tr": "acil",
+      "pos": "adj",
+      "ipa": "[aʤiʎ]"
+    },
+    {
+      "en": "appetite (afiyet olsun = enjoy your meal)",
+      "tr": "afiyet",
+      "pos": "n",
+      "ipa": "[afijæt]"
+    },
+    {
+      "en": "Germany",
+      "tr": "almanya",
+      "pos": "n",
+      "ipa": "[almaɲja]"
+    },
+    {
+      "en": "sixty",
+      "tr": "altmış",
+      "pos": "n",
+      "ipa": "[altmıʃ]"
+    },
+    {
+      "en": "December",
+      "tr": "aralık",
+      "pos": "n",
+      "ipa": "[aralık]"
+    },
+    {
+      "en": "school notebook",
+      "tr": "defter",
+      "pos": "n",
+      "ipa": "[dæftær]",
+      "role": "object"
+    },
+    {
+      "en": "diplomat",
+      "tr": "diplomat",
+      "pos": "n",
+      "ipa": "[diplomat]"
+    },
+    {
+      "en": "France",
+      "tr": "fransa",
+      "pos": "n",
+      "ipa": "[fransa]"
+    },
+    {
+      "en": "employee",
+      "tr": "görevli",
+      "pos": "n",
+      "ipa": "[ælæman], [gørævli]",
+      "alts": [
+        "görevli"
+      ],
+      "role": "place"
+    },
+    {
+      "en": "nurse",
+      "tr": "hemşire",
+      "pos": "n",
+      "ipa": "[hæmʃiræ]",
+      "role": "person"
+    },
+    {
+      "en": "England",
+      "tr": "ingiltere",
+      "pos": "n",
+      "ipa": "[iŋiʎtæræ]"
+    },
+    {
+      "en": "Iran",
+      "tr": "iran",
+      "pos": "n",
+      "ipa": "[iran]"
+    },
+    {
+      "en": "November",
+      "tr": "kasım",
+      "pos": "n",
+      "ipa": "[kasım]"
+    },
+    {
+      "en": "cat",
+      "tr": "kedi",
+      "pos": "n",
+      "ipa": "[kædi]",
+      "role": "animal"
+    },
+    {
+      "en": "billion",
+      "tr": "milyar",
+      "pos": "n",
+      "ipa": "[bir miʎjar]"
+    },
+    {
+      "en": "Monday",
+      "tr": "pazartesi",
+      "pos": "n",
+      "ipa": "[pazartæsi]"
+    },
+    {
+      "en": "window",
+      "tr": "pencere",
+      "pos": "n",
+      "ipa": "[pænʤæræ]",
+      "role": "object"
+    },
+    {
+      "en": "Russia",
+      "tr": "rusya",
+      "pos": "n",
+      "ipa": "[rusja]"
+    },
+    {
+      "en": "Tuesday",
+      "tr": "salı",
+      "pos": "n",
+      "ipa": "[salı]"
+    },
+    {
+      "en": "July",
+      "tr": "temmuz",
+      "pos": "n",
+      "ipa": "[tæmmuz]"
+    },
+    {
+      "en": "flour",
+      "tr": "un",
+      "pos": "n",
+      "ipa": "[un]",
+      "role": "food"
+    },
+    {
+      "en": "seventh",
+      "tr": "yedinci",
+      "pos": "adj",
+      "ipa": "[jædinʤi]"
+    },
+    {
+      "en": "way (direction)",
+      "tr": "yön",
+      "pos": "n",
+      "ipa": "[jon]"
+    },
+    {
+      "en": "Chinese",
+      "tr": "çinli",
+      "pos": "n",
+      "ipa": "[ʧinli]"
+    },
+    {
+      "en": "sad",
+      "tr": "üzgün",
+      "pos": "adj",
+      "ipa": "[juzgyn]"
+    },
+    {
+      "en": "February",
+      "tr": "şubat",
+      "pos": "n",
+      "ipa": "[ʃubat]"
+    },
+    {
+      "en": "Brazil",
+      "tr": "brezilya",
+      "pos": "n",
+      "ipa": "[bræziʎja]"
+    },
+    {
+      "en": "guitar",
+      "tr": "gitar",
+      "pos": "n",
+      "ipa": "[gitar]"
+    },
+    {
+      "en": "to be afraid",
+      "tr": "korkmak",
+      "pos": "v",
+      "ipa": "[korkmak]"
+    },
+    {
+      "en": "banana",
+      "tr": "muz",
+      "pos": "n",
+      "ipa": "[muz]",
+      "role": "food"
+    },
+    {
+      "en": "ice skates",
+      "tr": "paten",
+      "pos": "n",
+      "ipa": "[patæn]"
+    },
+    {
+      "en": "key",
+      "tr": "anahtar",
+      "pos": "n",
+      "ipa": "[anahtar]",
+      "role": "object"
+    },
+    {
+      "en": "wallet",
+      "tr": "cüzdan",
+      "pos": "n",
+      "ipa": "[ʤyzdan]",
+      "role": "object"
+    },
+    {
+      "en": "to smile",
+      "tr": "gülümsemek",
+      "pos": "v",
+      "ipa": "[gylymsæmæk]"
+    },
+    {
+      "en": "daily",
+      "tr": "günlük",
+      "pos": "adj",
+      "ipa": "[gynlyk]"
+    },
+    {
+      "en": "English (language)",
+      "tr": "ingilizce",
+      "pos": "n",
+      "ipa": "[ingilizʤæ]"
+    },
+    {
+      "en": "snow",
+      "tr": "kar",
+      "pos": "n",
+      "ipa": "[kar]"
+    },
+    {
+      "en": "cassette",
+      "tr": "kaset",
+      "pos": "n",
+      "ipa": "[kasæt]"
+    },
+    {
+      "en": "modern",
+      "tr": "modern",
+      "pos": "adj",
+      "ipa": "[modærn]"
+    },
+    {
+      "en": "picnic",
+      "tr": "piknik",
+      "pos": "n",
+      "ipa": "[piknik]"
+    },
+    {
+      "en": "bank (of river)",
+      "tr": "sahil",
+      "pos": "n",
+      "ipa": "[sahiʎ]",
+      "role": "place"
+    },
+    {
+      "en": "plate (dinner ~)",
+      "tr": "tabak",
+      "pos": "n",
+      "ipa": "[tabak]",
+      "role": "object"
+    },
+    {
+      "en": "comb",
+      "tr": "tarak",
+      "pos": "n",
+      "ipa": "[tarak]",
+      "role": "object"
+    },
+    {
+      "en": "steamship",
+      "tr": "vapur",
+      "pos": "n",
+      "ipa": "[vapur]"
+    },
+    {
+      "en": "rain",
+      "tr": "yağmur",
+      "pos": "n",
+      "ipa": "[ja:mur]"
+    },
+    {
+      "en": "to get tired",
+      "tr": "yorulmak",
+      "pos": "v",
+      "ipa": "[jorulmak]"
+    },
+    {
+      "en": "training",
+      "tr": "antrenman",
+      "pos": "n",
+      "ipa": "[idman], [antrænman]"
+    },
+    {
+      "en": "paternal grandmother",
+      "tr": "babaanne",
+      "pos": "n",
+      "ipa": "[babaannæ]"
+    },
+    {
+      "en": "alpinism",
+      "tr": "dağcılık",
+      "pos": "n",
+      "ipa": "[da:ʤılık]"
+    },
+    {
+      "en": "infection",
+      "tr": "enfeksiyon",
+      "pos": "n",
+      "ipa": "[ænfæksijon]"
+    },
+    {
+      "en": "collection",
+      "tr": "koleksiyon",
+      "pos": "n",
+      "ipa": "[kolæksʲon]"
+    },
+    {
+      "en": "sand",
+      "tr": "kum",
+      "pos": "n",
+      "ipa": "[kum]"
+    },
+    {
+      "en": "cloth, fabric",
+      "tr": "kumaş",
+      "pos": "n",
+      "ipa": "[kumaʃ]"
+    },
+    {
+      "en": "architect",
+      "tr": "mimar",
+      "pos": "n",
+      "ipa": "[mimar]"
+    },
+    {
+      "en": "grandmother",
+      "tr": "nine",
+      "pos": "n",
+      "ipa": "[ninæ]"
+    },
+    {
+      "en": "Beijing",
+      "tr": "pekin",
+      "pos": "n",
+      "ipa": "[pækin]",
+      "role": "place"
+    },
+    {
+      "en": "ceramic",
+      "tr": "seramik",
+      "pos": "adj",
+      "ipa": "[særamik]"
+    },
+    {
+      "en": "drake",
+      "tr": "suna",
+      "pos": "n",
+      "ipa": "[suna]",
+      "role": "animal"
+    },
+    {
+      "en": "aunt",
+      "tr": "teyze",
+      "pos": "n",
+      "ipa": "[tæjzæ], [hala]",
+      "alts": [
+        "hala"
+      ],
+      "role": "person"
+    },
+    {
+      "en": "territory",
+      "tr": "toprak",
+      "pos": "n",
+      "ipa": "[toprak]"
+    },
+    {
+      "en": "Asia",
+      "tr": "asya",
+      "pos": "n",
+      "ipa": "[asja]"
+    },
+    {
+      "en": "science",
+      "tr": "bilim",
+      "pos": "n",
+      "ipa": "[bilim]"
+    },
+    {
+      "en": "plant",
+      "tr": "bitki",
+      "pos": "n",
+      "ipa": "[bitki]"
+    },
+    {
+      "en": "alpinist",
+      "tr": "dağcı",
+      "pos": "n",
+      "ipa": "[da:ʤı], [alpinist]",
+      "alts": [
+        "alpinist"
+      ]
+    },
+    {
+      "en": "energy",
+      "tr": "enerji",
+      "pos": "n",
+      "ipa": "[ænærʒi]"
+    },
+    {
+      "en": "to be visible",
+      "tr": "görünmek",
+      "pos": "v",
+      "ipa": "[gørynmæk]"
+    },
+    {
+      "en": "sculpture",
+      "tr": "heykel",
+      "pos": "n",
+      "ipa": "[hæjkæʎ]"
+    },
+    {
+      "en": "name",
+      "tr": "isim",
+      "pos": "n",
+      "ipa": "[ad], [isim]",
+      "alts": [
+        "isim"
+      ]
+    },
+    {
+      "en": "good",
+      "tr": "iyilik",
+      "pos": "n",
+      "ipa": "[ijılik]"
+    },
+    {
+      "en": "stomach",
+      "tr": "karın",
+      "pos": "n",
+      "ipa": "[karın]"
+    },
+    {
+      "en": "cousin",
+      "tr": "kuzen",
+      "pos": "n",
+      "ipa": "[kuzæn]"
+    },
+    {
+      "en": "artist's model",
+      "tr": "model",
+      "pos": "n",
+      "ipa": "[modæʎ]"
+    },
+    {
+      "en": "problem",
+      "tr": "problem",
+      "pos": "n",
+      "ipa": "[problæm]"
+    },
+    {
+      "en": "recess",
+      "tr": "teneffüs",
+      "pos": "n",
+      "ipa": "[tænæffys]",
+      "role": "place"
+    },
+    {
+      "en": "light",
+      "tr": "ışık",
+      "pos": "n",
+      "ipa": "[ıʃık]"
+    },
+    {
+      "en": "island",
+      "tr": "ada",
+      "pos": "n",
+      "ipa": "[ada]",
+      "role": "place"
+    },
+    {
+      "en": "atmosphere",
+      "tr": "atmosfer",
+      "pos": "n",
+      "ipa": "[atmosfær]"
+    },
+    {
+      "en": "to set",
+      "tr": "batmak",
+      "pos": "v",
+      "ipa": "[batmak]"
+    },
+    {
+      "en": "celebration, holiday",
+      "tr": "bayram",
+      "pos": "n",
+      "ipa": "[bajram]"
+    },
+    {
+      "en": "to lace",
+      "tr": "bağlamak",
+      "pos": "v",
+      "ipa": "[ba:lamak]"
+    },
+    {
+      "en": "to feed",
+      "tr": "beslemek",
+      "pos": "v",
+      "ipa": "[bæslæmæk]"
+    },
+    {
+      "en": "billiards",
+      "tr": "bilardo",
+      "pos": "n",
+      "ipa": "[biʎardo]"
+    },
+    {
+      "en": "republic",
+      "tr": "cumhuriyet",
+      "pos": "n",
+      "ipa": "[ʤumhurijæt]"
+    },
+    {
+      "en": "religion",
+      "tr": "din",
+      "pos": "n",
+      "ipa": "[din]"
+    },
+    {
+      "en": "Indonesia",
+      "tr": "endonezya",
+      "pos": "n",
+      "ipa": "[ændonæzja]"
+    },
+    {
+      "en": "soccer",
+      "tr": "futbol",
+      "pos": "n",
+      "ipa": "[futbol]"
+    },
+    {
+      "en": "swimming pool",
+      "tr": "havuz",
+      "pos": "n",
+      "ipa": "[havuz]",
+      "role": "place"
+    },
+    {
+      "en": "snowdrop",
+      "tr": "kardelen",
+      "pos": "n",
+      "ipa": "[kardælæn]"
+    },
+    {
+      "en": "to discover (new land, etc.)",
+      "tr": "keşfetmek",
+      "pos": "v",
+      "ipa": "[kæʃfætmæk]"
+    },
+    {
+      "en": "graduate",
+      "tr": "mezun",
+      "pos": "n",
+      "ipa": "[mæzun]",
+      "role": "place"
+    },
+    {
+      "en": "river",
+      "tr": "nehir",
+      "pos": "n",
+      "ipa": "[næhir], [ırmak]",
+      "alts": [
+        "ırmak"
+      ],
+      "role": "place"
+    },
+    {
+      "en": "population",
+      "tr": "nüfus",
+      "pos": "n",
+      "ipa": "[nyfus]"
+    },
+    {
+      "en": "nuclear",
+      "tr": "nükleer",
+      "pos": "adj",
+      "ipa": "[nyklæjær]"
+    },
+    {
+      "en": "artist (painter)",
+      "tr": "ressam",
+      "pos": "n",
+      "ipa": "[ræssam]",
+      "role": "person"
+    },
+    {
+      "en": "to sell",
+      "tr": "satmak",
+      "pos": "v",
+      "ipa": "[satmak]"
+    },
+    {
+      "en": "butter",
+      "tr": "tereyağı",
+      "pos": "n",
+      "ipa": "[tæræjaı]",
+      "role": "food"
+    },
+    {
+      "en": "Uruguay",
+      "tr": "uruguay",
+      "pos": "n",
+      "ipa": "[urugvaj]"
+    },
+    {
+      "en": "to breed",
+      "tr": "yetiştirmek",
+      "pos": "v",
+      "ipa": "[jætiʃtirmæk]"
+    },
+    {
+      "en": "swimming",
+      "tr": "yüzme",
+      "pos": "n",
+      "ipa": "[juzmæ]"
+    },
+    {
+      "en": "various",
+      "tr": "çeşitli",
+      "pos": "adj",
+      "ipa": "[ʧæʃitli]"
+    },
+    {
+      "en": "to unite",
+      "tr": "birleştirmek",
+      "pos": "v",
+      "ipa": "[birlæʃtirmæk]"
+    },
+    {
+      "en": "region",
+      "tr": "bölge",
+      "pos": "n",
+      "ipa": "[bøʎgæ]"
+    },
+    {
+      "en": "to bring",
+      "tr": "getirmek",
+      "pos": "v",
+      "ipa": "[gætirmæk]"
+    },
+    {
+      "en": "animal",
+      "tr": "hayvan",
+      "pos": "n",
+      "ipa": "[hajvan]",
+      "role": "animal"
+    },
+    {
+      "en": "Madrid",
+      "tr": "madrid",
+      "pos": "n",
+      "ipa": "[madrid]",
+      "role": "place"
+    },
+    {
+      "en": "stress",
+      "tr": "stres",
+      "pos": "n",
+      "ipa": "[stræs]"
+    },
+    {
+      "en": "hen (chicken)",
+      "tr": "tavuk",
+      "pos": "n",
+      "ipa": "[tavuk]",
+      "role": "food"
+    },
+    {
+      "en": "to add up",
+      "tr": "toplamak",
+      "pos": "v",
+      "ipa": "[toplamak]"
+    },
+    {
+      "en": "refrigerator",
+      "tr": "buzdolabı",
+      "pos": "n",
+      "ipa": "[buzdolabı]",
+      "role": "place"
+    },
+    {
+      "en": "gender, sex",
+      "tr": "cinsiyet",
+      "pos": "n",
+      "ipa": "[ʤinsijæt]"
+    },
+    {
+      "en": "wedding",
+      "tr": "düğün",
+      "pos": "n",
+      "ipa": "[dyjun]"
+    },
+    {
+      "en": "form",
+      "tr": "form",
+      "pos": "n",
+      "ipa": "[form]"
+    },
+    {
+      "en": "sunny (day)",
+      "tr": "güneşli",
+      "pos": "n",
+      "ipa": "[gynæʃli]"
+    },
+    {
+      "en": "sickness",
+      "tr": "hastalık",
+      "pos": "n",
+      "ipa": "[hastalık]"
+    },
+    {
+      "en": "to be interested in",
+      "tr": "ilgilenmek",
+      "pos": "v",
+      "ipa": "[iʎgilænmæk]"
+    },
+    {
+      "en": "takeoff",
+      "tr": "kalkış",
+      "pos": "n",
+      "ipa": "[kalkıʃ]"
+    },
+    {
+      "en": "conversation",
+      "tr": "konuşma",
+      "pos": "n",
+      "ipa": "[konuʃma]"
+    },
+    {
+      "en": "text",
+      "tr": "metin",
+      "pos": "n",
+      "ipa": "[mætin]"
+    },
+    {
+      "en": "player",
+      "tr": "oyuncu",
+      "pos": "n",
+      "ipa": "[ojunʤu]"
+    },
+    {
+      "en": "professional",
+      "tr": "profesyonel",
+      "pos": "adj",
+      "ipa": "[profæsʲonæʎ]"
+    },
+    {
+      "en": "black-and-white",
+      "tr": "siyah-beyaz",
+      "pos": "adj",
+      "ipa": "[sijahbæjaz]"
+    },
+    {
+      "en": "stove (wood-fired ~)",
+      "tr": "soba",
+      "pos": "n",
+      "ipa": "[soba]",
+      "role": "place"
+    },
+    {
+      "en": "cub",
+      "tr": "yavru",
+      "pos": "n",
+      "ipa": "[javru]",
+      "role": "animal"
+    },
+    {
+      "en": "only (exclusively)",
+      "tr": "ancak",
+      "pos": "n",
+      "ipa": "[anʤak]"
+    },
+    {
+      "en": "elevator",
+      "tr": "asansör",
+      "pos": "n",
+      "ipa": "[asansør]"
+    },
+    {
+      "en": "foot",
+      "tr": "ayak",
+      "pos": "n",
+      "ipa": "[ajak]"
+    },
+    {
+      "en": "ladies'",
+      "tr": "bayan",
+      "pos": "adj",
+      "ipa": "[bajan]"
+    },
+    {
+      "en": "thought",
+      "tr": "düşünce",
+      "pos": "n",
+      "ipa": "[dyʃynʤæ]"
+    },
+    {
+      "en": "shirt",
+      "tr": "gömlek",
+      "pos": "n",
+      "ipa": "[gømlæk]",
+      "role": "object"
+    },
+    {
+      "en": "always, all",
+      "tr": "hep",
+      "pos": "adv",
+      "ipa": "[hæp]"
+    },
+    {
+      "en": "cancellation",
+      "tr": "iptal",
+      "pos": "n",
+      "ipa": "[iptaʎ]"
+    },
+    {
+      "en": "to compare",
+      "tr": "karşılaştırmak",
+      "pos": "v",
+      "ipa": "[karʃılaʃtırmak]"
+    },
+    {
+      "en": "to create",
+      "tr": "oluşturmak",
+      "pos": "v",
+      "ipa": "[oluʃturmak]"
+    },
+    {
+      "en": "to know",
+      "tr": "tanımak",
+      "pos": "v",
+      "ipa": "[tanımak]"
+    },
+    {
+      "en": "condition (term)",
+      "tr": "şart",
+      "pos": "n",
+      "ipa": "[ʃart]"
+    },
+    {
+      "en": "quickly",
+      "tr": "çabuk",
+      "pos": "adv",
+      "ipa": "[ʧabuk]"
+    },
+    {
+      "en": "urgently (quickly)",
+      "tr": "acele",
+      "pos": "n",
+      "ipa": "[aʤælæ]"
+    },
+    {
+      "en": "to touch (one's arm, etc.)",
+      "tr": "dokunmak",
+      "pos": "v",
+      "ipa": "[dokunmak]"
+    },
+    {
+      "en": "economical",
+      "tr": "ekonomik",
+      "pos": "adj",
+      "ipa": "[ækonomik]"
+    },
+    {
+      "en": "healthy",
+      "tr": "sağlıklı",
+      "pos": "adj",
+      "ipa": "[sa:lıklı]"
+    },
+    {
+      "en": "comparison",
+      "tr": "karşılaştırma",
+      "pos": "n",
+      "ipa": "[karʃılaʃtırma]"
+    },
+    {
+      "en": "to divide",
+      "tr": "bölmek",
+      "pos": "v",
+      "ipa": "[bøʎmæk]"
+    },
+    {
+      "en": "metal",
+      "tr": "maden",
+      "pos": "n",
+      "ipa": "[madæn]"
+    },
+    {
+      "en": "black",
+      "tr": "siyah",
+      "pos": "adj",
+      "ipa": "[sijah]"
+    },
+    {
+      "en": "separately",
+      "tr": "ayrı",
+      "pos": "adv",
+      "ipa": "[ajrı]"
+    },
+    {
+      "en": "with milk",
+      "tr": "sütlü",
+      "pos": "adj",
+      "ipa": "[sytly]"
+    },
+    {
+      "en": "heart",
+      "tr": "kalp",
+      "pos": "n",
+      "ipa": "[kaʎp]"
+    },
+    {
+      "en": "slow",
+      "tr": "yavaş",
+      "pos": "adj",
+      "ipa": "[javaʃ]"
+    },
+    {
+      "en": "pizzeria",
+      "tr": "pizzacı",
+      "pos": "n",
+      "ipa": "[pizaʤı]",
+      "role": "place"
+    },
+    {
+      "en": "taste, flavor",
+      "tr": "tat",
+      "pos": "n",
+      "ipa": "[tat]"
+    },
+    {
+      "en": "poison",
+      "tr": "zehir",
+      "pos": "n",
+      "ipa": "[zæhir]"
+    },
+    {
+      "en": "hill",
+      "tr": "tepe",
+      "pos": "n",
+      "ipa": "[tæpæ]",
+      "role": "place"
+    },
+    {
+      "en": "beer",
+      "tr": "bira",
+      "pos": "n",
+      "ipa": "[bira]",
+      "role": "food"
+    },
+    {
+      "en": "order",
+      "tr": "emir",
+      "pos": "n",
+      "ipa": "[æmir]"
+    },
+    {
+      "en": "slice (of lemon, ham)",
+      "tr": "dilim",
+      "pos": "n",
+      "ipa": "[dilim]"
+    },
+    {
+      "en": "gram",
+      "tr": "gram",
+      "pos": "n",
+      "ipa": "[gram]"
+    },
+    {
+      "en": "wineglass",
+      "tr": "kadeh",
+      "pos": "n",
+      "ipa": "[kadæ]",
+      "role": "object"
+    },
+    {
+      "en": "smell (odor)",
+      "tr": "koku",
+      "pos": "n",
+      "ipa": "[koku]"
+    },
+    {
+      "en": "weekly",
+      "tr": "haftalık",
+      "pos": "adj",
+      "ipa": "[haftalık]"
+    },
+    {
+      "en": "to faint",
+      "tr": "bayılmak",
+      "pos": "v",
+      "ipa": "[bajılmak]"
+    },
+    {
+      "en": "pea",
+      "tr": "bezelye",
+      "pos": "n",
+      "ipa": "[bæzæʎʲæ]",
+      "role": "food"
+    },
+    {
+      "en": "flight",
+      "tr": "sefer",
+      "pos": "n",
+      "ipa": "[uʧuʃ], [sæfær]",
+      "alts": [
+        "sefer"
+      ],
+      "role": "place"
+    },
+    {
+      "en": "to fit",
+      "tr": "uymak",
+      "pos": "v",
+      "ipa": "[ujmak]"
+    },
+    {
+      "en": "vitamin",
+      "tr": "vitamin",
+      "pos": "n",
+      "ipa": "[vitamin]"
+    },
+    {
+      "en": "to translate",
+      "tr": "çevirmek",
+      "pos": "v",
+      "ipa": "[ʧævirmæk]"
+    },
+    {
+      "en": "original",
+      "tr": "orijinal",
+      "pos": "n",
+      "ipa": "[asıl], [oriʒinal]",
+      "alts": [
+        "orijinal"
+      ],
+      "role": "object"
+    },
+    {
+      "en": "specialist",
+      "tr": "uzman",
+      "pos": "n",
+      "ipa": "[uzman]",
+      "role": "person"
+    },
+    {
+      "en": "hawk",
+      "tr": "atmaca",
+      "pos": "n",
+      "ipa": "[atmaʤa]",
+      "role": "animal"
+    },
+    {
+      "en": "to press, to print",
+      "tr": "basmak",
+      "pos": "v",
+      "ipa": "[basmak]"
+    },
+    {
+      "en": "immunity",
+      "tr": "bağışıklık",
+      "pos": "n",
+      "ipa": "[baıʃıklık]"
+    },
+    {
+      "en": "to be present",
+      "tr": "bulunmak",
+      "pos": "v",
+      "ipa": "[bulunmak]"
+    },
+    {
+      "en": "brake",
+      "tr": "fren",
+      "pos": "n",
+      "ipa": "[fræn]"
+    },
+    {
+      "en": "garage",
+      "tr": "garaj",
+      "pos": "n",
+      "ipa": "[garaʒ]",
+      "role": "place"
+    },
+    {
+      "en": "truck",
+      "tr": "kamyon",
+      "pos": "n",
+      "ipa": "[kamʲon]"
+    },
+    {
+      "en": "automatic",
+      "tr": "otomatik",
+      "pos": "adj",
+      "ipa": "[otomatik]"
+    },
+    {
+      "en": "personnel",
+      "tr": "personel",
+      "pos": "n",
+      "ipa": "[pærsonæʎ]"
+    },
+    {
+      "en": "fuse",
+      "tr": "sigorta",
+      "pos": "n",
+      "ipa": "[sigorta]"
+    },
+    {
+      "en": "system",
+      "tr": "sistem",
+      "pos": "n",
+      "ipa": "[sistæm]"
+    },
+    {
+      "en": "criminal (person)",
+      "tr": "suçlu",
+      "pos": "n",
+      "ipa": "[suʧlu]"
+    },
+    {
+      "en": "salt shaker",
+      "tr": "tuzluk",
+      "pos": "n",
+      "ipa": "[tuzluk]",
+      "role": "place"
+    },
+    {
+      "en": "to have (a beard, etc.)",
+      "tr": "uzatmak",
+      "pos": "v",
+      "ipa": "[uzatmak], [bırakmak]",
+      "alts": [
+        "bırakmak"
+      ]
+    },
+    {
+      "en": "passenger car",
+      "tr": "vagon",
+      "pos": "n",
+      "ipa": "[vagon]"
+    },
+    {
+      "en": "trash",
+      "tr": "çöp",
+      "pos": "n",
+      "ipa": "[ʧop]",
+      "role": "place"
+    },
+    {
+      "en": "to subtract",
+      "tr": "çıkarmak",
+      "pos": "v",
+      "ipa": "[ʧıkarmak]"
+    },
+    {
+      "en": "hat",
+      "tr": "şapka",
+      "pos": "n",
+      "ipa": "[ʃapka]",
+      "role": "object"
+    },
+    {
+      "en": "somber, gloomy",
+      "tr": "karanlık",
+      "pos": "adj",
+      "ipa": "[karanlık]"
+    },
+    {
+      "en": "to miss",
+      "tr": "kaçırmak",
+      "pos": "v",
+      "ipa": "[kaʧirmak]"
+    },
+    {
+      "en": "quantity",
+      "tr": "miktar",
+      "pos": "n",
+      "ipa": "[miktar]"
+    },
+    {
+      "en": "poll, elections",
+      "tr": "seçim",
+      "pos": "n",
+      "ipa": "[sæʧim]"
+    },
+    {
+      "en": "apology",
+      "tr": "özür",
+      "pos": "n",
+      "ipa": "[øzyr]"
+    },
+    {
+      "en": "apparatus",
+      "tr": "alet",
+      "pos": "n",
+      "ipa": "[alæt]"
+    },
+    {
+      "en": "storm",
+      "tr": "fırtına",
+      "pos": "n",
+      "ipa": "[fırtına]"
+    },
+    {
+      "en": "mistake, error",
+      "tr": "hata",
+      "pos": "n",
+      "ipa": "[hata]",
+      "role": "place"
+    },
+    {
+      "en": "to celebrate",
+      "tr": "kutlamak",
+      "pos": "v",
+      "ipa": "[kutlamak]"
+    },
+    {
+      "en": "project",
+      "tr": "proje",
+      "pos": "n",
+      "ipa": "[proʒæ]"
+    },
+    {
+      "en": "advertising",
+      "tr": "reklam",
+      "pos": "n",
+      "ipa": "[ræklam]"
+    },
+    {
+      "en": "sportsman",
+      "tr": "sporcu",
+      "pos": "n",
+      "ipa": "[sporʤu]",
+      "role": "person"
+    },
+    {
+      "en": "contest (competition)",
+      "tr": "yarışma",
+      "pos": "n",
+      "ipa": "[jarıʃma]"
+    },
+    {
+      "en": "envelope",
+      "tr": "zarf",
+      "pos": "n",
+      "ipa": "[zarf]"
+    },
+    {
+      "en": "couple",
+      "tr": "çift",
+      "pos": "n",
+      "ipa": "[ʧift]"
+    },
+    {
+      "en": "shah",
+      "tr": "şah",
+      "pos": "n",
+      "ipa": "[ʃah]"
+    },
+    {
+      "en": "Afghanistan",
+      "tr": "afganistan",
+      "pos": "n",
+      "ipa": "[afganistan]"
+    },
+    {
+      "en": "alphabet",
+      "tr": "alfabe",
+      "pos": "n",
+      "ipa": "[aʎfabæ]",
+      "role": "place"
+    },
+    {
+      "en": "American",
+      "tr": "amerikalı",
+      "pos": "n",
+      "ipa": "[amærikalı]"
+    },
+    {
+      "en": "American",
+      "tr": "amerikan",
+      "pos": "adj",
+      "ipa": "[amærikan]"
+    },
+    {
+      "en": "Argentina",
+      "tr": "arjantin",
+      "pos": "n",
+      "ipa": "[arʒantin]"
+    },
+    {
+      "en": "to hang (curtains, etc.)",
+      "tr": "asmak",
+      "pos": "v",
+      "ipa": "[asmak]"
+    },
+    {
+      "en": "August",
+      "tr": "ağustos",
+      "pos": "n",
+      "ipa": "[a:ustos]"
+    },
+    {
+      "en": "Belgium",
+      "tr": "belçika",
+      "pos": "n",
+      "ipa": "[bæʎʧika]"
+    },
+    {
+      "en": "Bulgarian",
+      "tr": "bulgar",
+      "pos": "n",
+      "ipa": "[bulgar]"
+    },
+    {
+      "en": "Bulgaria",
+      "tr": "bulgaristan",
+      "pos": "n",
+      "ipa": "[bulgaristan]"
+    },
+    {
+      "en": "ninth",
+      "tr": "dokuzuncu",
+      "pos": "adj",
+      "ipa": "[dokuzunʤu]"
+    },
+    {
+      "en": "fourth",
+      "tr": "dördüncü",
+      "pos": "adj",
+      "ipa": "[dørdynʤy]"
+    },
+    {
+      "en": "October",
+      "tr": "ekim",
+      "pos": "n",
+      "ipa": "[ækim]"
+    },
+    {
+      "en": "September",
+      "tr": "eylül",
+      "pos": "n",
+      "ipa": "[æjlyʎ]"
+    },
+    {
+      "en": "map",
+      "tr": "harita",
+      "pos": "n",
+      "ipa": "[harita]"
+    },
+    {
+      "en": "June",
+      "tr": "haziran",
+      "pos": "n",
+      "ipa": "[haziran]"
+    },
+    {
+      "en": "India",
+      "tr": "hindistan",
+      "pos": "n",
+      "ipa": "[hindistan]"
+    },
+    {
+      "en": "Indian",
+      "tr": "hintli",
+      "pos": "n",
+      "ipa": "[hintli]"
+    },
+    {
+      "en": "thin (line, etc.)",
+      "tr": "ince",
+      "pos": "n",
+      "ipa": "[inʤæ]"
+    },
+    {
+      "en": "Spain",
+      "tr": "ispanya",
+      "pos": "n",
+      "ipa": "[ispaɲja]"
+    },
+    {
+      "en": "Spanish",
+      "tr": "ispanyol",
+      "pos": "adj",
+      "ipa": "[ispaɲʲol]"
+    },
+    {
+      "en": "Swiss",
+      "tr": "isviçre",
+      "pos": "adj",
+      "ipa": "[isviʧræ]"
+    },
+    {
+      "en": "Italy",
+      "tr": "italya",
+      "pos": "n",
+      "ipa": "[itaʎja]"
+    },
+    {
+      "en": "fire department",
+      "tr": "itfaiye",
+      "pos": "n",
+      "ipa": "[itfajæ]"
+    },
+    {
+      "en": "fat",
+      "tr": "kalın",
+      "pos": "adj",
+      "ipa": "[kalın]"
+    },
+    {
+      "en": "Canada",
+      "tr": "kanada",
+      "pos": "n",
+      "ipa": "[kanada]"
+    },
+    {
+      "en": "Canadian",
+      "tr": "kanadalı",
+      "pos": "n",
+      "ipa": "[kanadalı]"
+    },
+    {
+      "en": "Kazakhstan",
+      "tr": "kazakistan",
+      "pos": "n",
+      "ipa": "[kazakistan]"
+    },
+    {
+      "en": "Kirghiz",
+      "tr": "kırgız",
+      "pos": "n",
+      "ipa": "[kırgız]"
+    },
+    {
+      "en": "Kirghizia",
+      "tr": "kırgızistan",
+      "pos": "n",
+      "ipa": "[kırgızistan]"
+    },
+    {
+      "en": "Pole",
+      "tr": "leh",
+      "pos": "n",
+      "ipa": "[læh]"
+    },
+    {
+      "en": "Hungarian",
+      "tr": "macar",
+      "pos": "n",
+      "ipa": "[maʤar]"
+    },
+    {
+      "en": "Hungary",
+      "tr": "macaristan",
+      "pos": "n",
+      "ipa": "[maʤaristan]"
+    },
+    {
+      "en": "March",
+      "tr": "mart",
+      "pos": "n",
+      "ipa": "[mart]"
+    },
+    {
+      "en": "May",
+      "tr": "mayıs",
+      "pos": "n",
+      "ipa": "[majıs]"
+    },
+    {
+      "en": "meter",
+      "tr": "metre",
+      "pos": "n",
+      "ipa": "[mætræ]"
+    },
+    {
+      "en": "Mongolian",
+      "tr": "moğol",
+      "pos": "n",
+      "ipa": "[mo:l]"
+    },
+    {
+      "en": "Mongolia",
+      "tr": "moğolistan",
+      "pos": "n",
+      "ipa": "[mo:listan]"
+    },
+    {
+      "en": "Pakistan",
+      "tr": "pakistan",
+      "pos": "n",
+      "ipa": "[pakistan]"
+    },
+    {
+      "en": "Pakistani",
+      "tr": "pakistanlı",
+      "pos": "n",
+      "ipa": "[pakistanlı]"
+    },
+    {
+      "en": "Peru",
+      "tr": "peru",
+      "pos": "n",
+      "ipa": "[pæru]"
+    },
+    {
+      "en": "Thursday",
+      "tr": "perşembe",
+      "pos": "n",
+      "ipa": "[pærʃæmbæ]"
+    },
+    {
+      "en": "Poland",
+      "tr": "polonya",
+      "pos": "n",
+      "ipa": "[poloɲja]"
+    },
+    {
+      "en": "Portugal",
+      "tr": "portekiz",
+      "pos": "n",
+      "ipa": "[portækiz]"
+    },
+    {
+      "en": "Portuguese",
+      "tr": "portekizli",
+      "pos": "n",
+      "ipa": "[portækizli]"
+    },
+    {
+      "en": "digit, figure",
+      "tr": "rakam",
+      "pos": "n",
+      "ipa": "[rakam]"
+    },
+    {
+      "en": "Romanian",
+      "tr": "romanyalı",
+      "pos": "n",
+      "ipa": "[romaɲjalı]"
+    },
+    {
+      "en": "fall",
+      "tr": "sonbahar",
+      "pos": "n",
+      "ipa": "[sonbahar]"
+    },
+    {
+      "en": "to be flat",
+      "tr": "sönmek",
+      "pos": "v",
+      "ipa": "[sønmæk]"
+    },
+    {
+      "en": "zero",
+      "tr": "sıfır",
+      "pos": "n",
+      "ipa": "[sıfır]"
+    },
+    {
+      "en": "Serbia",
+      "tr": "sırbistan",
+      "pos": "n",
+      "ipa": "[sırbistan]"
+    },
+    {
+      "en": "Serbian",
+      "tr": "sırp",
+      "pos": "n",
+      "ipa": "[sırp]"
+    },
+    {
+      "en": "scoreboard",
+      "tr": "tabela",
+      "pos": "n",
+      "ipa": "[tabæʎa]"
+    },
+    {
+      "en": "lazy",
+      "tr": "tembel",
+      "pos": "adj",
+      "ipa": "[tæmbæʎ]"
+    },
+    {
+      "en": "deserted (beach)",
+      "tr": "tenha",
+      "pos": "n",
+      "ipa": "[tænha]",
+      "role": "place"
+    },
+    {
+      "en": "nation (people)",
+      "tr": "ulus",
+      "pos": "n",
+      "ipa": "[millæt], [ulus]",
+      "alts": [
+        "ulus"
+      ]
+    },
+    {
+      "en": "seventy",
+      "tr": "yetmiş",
+      "pos": "n",
+      "ipa": "[jætmiʃ]"
+    },
+    {
+      "en": "soft",
+      "tr": "yumuşak",
+      "pos": "adj",
+      "ipa": "[jumuʃak]"
+    },
+    {
+      "en": "Greek",
+      "tr": "yunan",
+      "pos": "n",
+      "ipa": "[junan]"
+    },
+    {
+      "en": "Greece",
+      "tr": "yunanistan",
+      "pos": "n",
+      "ipa": "[junanistan]"
+    },
+    {
+      "en": "Wednesday",
+      "tr": "çarşamba",
+      "pos": "n",
+      "ipa": "[ʧarʃamba]"
+    },
+    {
+      "en": "to kiss",
+      "tr": "öpüşmek",
+      "pos": "v",
+      "ipa": "[øpyʃmæk]"
+    },
+    {
+      "en": "fame",
+      "tr": "ün",
+      "pos": "n",
+      "ipa": "[jun], [nam]",
+      "alts": [
+        "nam"
+      ]
+    },
+    {
+      "en": "consonant",
+      "tr": "ünsüz",
+      "pos": "n",
+      "ipa": "[junsyz], [sæssiz]",
+      "alts": [
+        "sessiz"
+      ]
+    },
+    {
+      "en": "warm (moderately hot)",
+      "tr": "ılık",
+      "pos": "n",
+      "ipa": "[ılık]"
+    },
+    {
+      "en": "Iraq",
+      "tr": "ırak",
+      "pos": "n",
+      "ipa": "[ırak]"
+    },
+    {
+      "en": "cook",
+      "tr": "aşçı",
+      "pos": "n",
+      "ipa": "[aʃʧı]",
+      "role": "person"
+    },
+    {
+      "en": "tip",
+      "tr": "bahşiş",
+      "pos": "n",
+      "ipa": "[bahʃiʃ]",
+      "role": "place"
+    },
+    {
+      "en": "to deal",
+      "tr": "dağıtmak",
+      "pos": "v",
+      "ipa": "[daıtmak]"
+    },
+    {
+      "en": "fiction",
+      "tr": "edebiyat",
+      "pos": "n",
+      "ipa": "[ædæbijat]"
+    },
+    {
+      "en": "carpet",
+      "tr": "halı",
+      "pos": "n",
+      "ipa": "[halı]",
+      "role": "object"
+    },
+    {
+      "en": "towel",
+      "tr": "havlu",
+      "pos": "n",
+      "ipa": "[havlu]",
+      "role": "place"
+    },
+    {
+      "en": "to lower",
+      "tr": "indirmek",
+      "pos": "v",
+      "ipa": "[indirmæk]"
+    },
+    {
+      "en": "skis",
+      "tr": "kayak",
+      "pos": "n",
+      "ipa": "[kajak]"
+    },
+    {
+      "en": "tulip",
+      "tr": "lale",
+      "pos": "n",
+      "ipa": "[ʎalæ]"
+    },
+    {
+      "en": "lira (currency)",
+      "tr": "lira",
+      "pos": "n",
+      "ipa": "[lira]"
+    },
+    {
+      "en": "handkerchief",
+      "tr": "mendil",
+      "pos": "n",
+      "ipa": "[mændiʎ]",
+      "role": "object"
+    },
+    {
+      "en": "perfume (bottled)",
+      "tr": "parfüm",
+      "pos": "n",
+      "ipa": "[parfym]",
+      "role": "object"
+    },
+    {
+      "en": "pilot",
+      "tr": "pilot",
+      "pos": "n",
+      "ipa": "[pilot]",
+      "role": "person"
+    },
+    {
+      "en": "piano",
+      "tr": "piyano",
+      "pos": "n",
+      "ipa": "[pijano]"
+    },
+    {
+      "en": "mailman",
+      "tr": "postacı",
+      "pos": "n",
+      "ipa": "[postaʤı]"
+    },
+    {
+      "en": "chess",
+      "tr": "satranç",
+      "pos": "n",
+      "ipa": "[satranʧ]"
+    },
+    {
+      "en": "beloved",
+      "tr": "sevgili",
+      "pos": "n",
+      "ipa": "[sævgili]"
+    },
+    {
+      "en": "to delete",
+      "tr": "silmek",
+      "pos": "v",
+      "ipa": "[siʎmæk]"
+    },
+    {
+      "en": "sesame bread ring",
+      "tr": "simit",
+      "pos": "n",
+      "ipa": "[simit]"
+    },
+    {
+      "en": "vase",
+      "tr": "vazo",
+      "pos": "n",
+      "ipa": "[vazo]",
+      "role": "object"
+    },
+    {
+      "en": "vegetarian",
+      "tr": "vejetaryen",
+      "pos": "adj",
+      "ipa": "[væʤætariæn]"
+    },
+    {
+      "en": "ring",
+      "tr": "yüzük",
+      "pos": "n",
+      "ipa": "[juzyk]",
+      "role": "object"
+    },
+    {
+      "en": "to teach",
+      "tr": "öğretmek",
+      "pos": "v",
+      "ipa": "[øjrætmæk]"
+    },
+    {
+      "en": "poster",
+      "tr": "afiş",
+      "pos": "n",
+      "ipa": "[postær], [afiʃ]",
+      "alts": [
+        "afiş"
+      ]
+    },
+    {
+      "en": "Africa",
+      "tr": "afrika",
+      "pos": "n",
+      "ipa": "[afrika]"
+    },
+    {
+      "en": "relative",
+      "tr": "akraba",
+      "pos": "n",
+      "ipa": "[akraba]",
+      "role": "person"
+    },
+    {
+      "en": "operation, surgery",
+      "tr": "ameliyat",
+      "pos": "n",
+      "ipa": "[amælijat]"
+    },
+    {
+      "en": "antiquities",
+      "tr": "antika",
+      "pos": "n",
+      "ipa": "[antika]"
+    },
+    {
+      "en": "bee",
+      "tr": "arı",
+      "pos": "n",
+      "ipa": "[arı]",
+      "role": "animal"
+    },
+    {
+      "en": "cobbler",
+      "tr": "ayakkabıcı",
+      "pos": "n",
+      "ipa": "[ajakkabıʤı]",
+      "role": "object"
+    },
+    {
+      "en": "hunger",
+      "tr": "açlık",
+      "pos": "n",
+      "ipa": "[aʧlık]"
+    },
+    {
+      "en": "honey",
+      "tr": "bal",
+      "pos": "n",
+      "ipa": "[bal]",
+      "role": "food"
+    },
+    {
+      "en": "MEN",
+      "tr": "bay",
+      "pos": "n",
+      "ipa": "[baj]"
+    },
+    {
+      "en": "bracelet",
+      "tr": "bilezik",
+      "pos": "n",
+      "ipa": "[bilæzik]",
+      "role": "object"
+    },
+    {
+      "en": "neck",
+      "tr": "boyun",
+      "pos": "n",
+      "ipa": "[bojun]"
+    },
+    {
+      "en": "crossword puzzle",
+      "tr": "bulmaca",
+      "pos": "n",
+      "ipa": "[bulmaʤa]"
+    },
+    {
+      "en": "wheat",
+      "tr": "buğday",
+      "pos": "n",
+      "ipa": "[bu:daj]",
+      "role": "food"
+    },
+    {
+      "en": "paradise",
+      "tr": "cennet",
+      "pos": "n",
+      "ipa": "[ʤæŋæt]"
+    },
+    {
+      "en": "uncle",
+      "tr": "dayı",
+      "pos": "n",
+      "ipa": "[amʤa], [dai:]",
+      "alts": [
+        "dayı"
+      ],
+      "role": "person"
+    },
+    {
+      "en": "Delhi",
+      "tr": "delhi",
+      "pos": "n",
+      "ipa": "[dælhi]",
+      "role": "place"
+    },
+    {
+      "en": "magazine",
+      "tr": "dergi",
+      "pos": "n",
+      "ipa": "[dærgi]"
+    },
+    {
+      "en": "period",
+      "tr": "devre",
+      "pos": "n",
+      "ipa": "[dævræ]"
+    },
+    {
+      "en": "friend",
+      "tr": "dost",
+      "pos": "n",
+      "ipa": "[dost], [arkadaʃ]",
+      "alts": [
+        "arkadaş"
+      ],
+      "role": "person"
+    },
+    {
+      "en": "nature",
+      "tr": "doğa",
+      "pos": "n",
+      "ipa": "[doa]"
+    },
+    {
+      "en": "Dublin",
+      "tr": "dublin",
+      "pos": "n",
+      "ipa": "[dublin]",
+      "role": "place"
+    },
+    {
+      "en": "franc",
+      "tr": "frank",
+      "pos": "n",
+      "ipa": "[fraŋk]",
+      "role": "object"
+    },
+    {
+      "en": "sin",
+      "tr": "günah",
+      "pos": "n",
+      "ipa": "[gynah]"
+    },
+    {
+      "en": "stroke",
+      "tr": "hat",
+      "pos": "n",
+      "ipa": "[hat]"
+    },
+    {
+      "en": "gift, present",
+      "tr": "hediye",
+      "pos": "n",
+      "ipa": "[hædijæ]"
+    },
+    {
+      "en": "camp",
+      "tr": "kamp",
+      "pos": "n",
+      "ipa": "[kamp]"
+    },
+    {
+      "en": "mood (humor)",
+      "tr": "keyif",
+      "pos": "n",
+      "ipa": "[kæjıf]"
+    },
+    {
+      "en": "king",
+      "tr": "kral",
+      "pos": "n",
+      "ipa": "[kral]"
+    },
+    {
+      "en": "rubber",
+      "tr": "lastik",
+      "pos": "n",
+      "ipa": "[lastik]"
+    },
+    {
+      "en": "for example",
+      "tr": "mesela",
+      "pos": "adv",
+      "ipa": "[mæsæʎa]"
+    },
+    {
+      "en": "stomach (organ)",
+      "tr": "mide",
+      "pos": "n",
+      "ipa": "[midæ]"
+    },
+    {
+      "en": "motorcycle, bike",
+      "tr": "motosiklet",
+      "pos": "n",
+      "ipa": "[motosiklæt]",
+      "role": "object"
+    },
+    {
+      "en": "terrible (storm, heat)",
+      "tr": "müthiş",
+      "pos": "n",
+      "ipa": "[mythiʃ]"
+    },
+    {
+      "en": "Where (to)?",
+      "tr": "nereye",
+      "pos": "phrase",
+      "ipa": "[næræjæ]"
+    },
+    {
+      "en": "toy",
+      "tr": "oyuncak",
+      "pos": "n",
+      "ipa": "[ojunʤak]",
+      "role": "person"
+    },
+    {
+      "en": "son",
+      "tr": "oğul",
+      "pos": "n",
+      "ipa": "[øul]",
+      "role": "person"
+    },
+    {
+      "en": "parachute",
+      "tr": "paraşüt",
+      "pos": "n",
+      "ipa": "[paraʃyt]"
+    },
+    {
+      "en": "oil (petroleum)",
+      "tr": "petrol",
+      "pos": "n",
+      "ipa": "[pætrol]"
+    },
+    {
+      "en": "signal",
+      "tr": "sinyal",
+      "pos": "n",
+      "ipa": "[siɲjaʎ]"
+    },
+    {
+      "en": "fog (mist)",
+      "tr": "sis",
+      "pos": "n",
+      "ipa": "[sis], [duman]",
+      "alts": [
+        "duman"
+      ]
+    },
+    {
+      "en": "agreement",
+      "tr": "sözleşme",
+      "pos": "n",
+      "ipa": "[søzlæʃmæ]"
+    },
+    {
+      "en": "row (garden bed ~s)",
+      "tr": "tahta",
+      "pos": "n",
+      "ipa": "[tahta]",
+      "role": "place"
+    },
+    {
+      "en": "barrette",
+      "tr": "toka",
+      "pos": "n",
+      "ipa": "[toka]",
+      "role": "object"
+    },
+    {
+      "en": "to fly",
+      "tr": "uçmak",
+      "pos": "v",
+      "ipa": "[uʧmak]"
+    },
+    {
+      "en": "tiring",
+      "tr": "yorucu",
+      "pos": "adj",
+      "ipa": "[joruʤu]"
+    },
+    {
+      "en": "environs (suburbs)",
+      "tr": "çevre",
+      "pos": "n",
+      "ipa": "[ʧævræ]",
+      "role": "place"
+    },
+    {
+      "en": "death",
+      "tr": "ölüm",
+      "pos": "n",
+      "ipa": "[ølym]"
+    },
+    {
+      "en": "agent",
+      "tr": "acente",
+      "pos": "n",
+      "ipa": "[aʤæntæ], [aʒan]",
+      "alts": [
+        "ajan"
+      ],
+      "role": "person"
+    },
+    {
+      "en": "grave",
+      "tr": "ağır",
+      "pos": "n",
+      "ipa": "[aır]"
+    },
+    {
+      "en": "trunk",
+      "tr": "bagaj",
+      "pos": "n",
+      "ipa": "[bagaʒ]"
+    },
+    {
+      "en": "fisherman",
+      "tr": "balıkçı",
+      "pos": "n",
+      "ipa": "[balıkʧı]"
+    },
+    {
+      "en": "west",
+      "tr": "batı",
+      "pos": "n",
+      "ipa": "[batı]"
+    },
+    {
+      "en": "stock exchange",
+      "tr": "borsa",
+      "pos": "n",
+      "ipa": "[borsa]"
+    },
+    {
+      "en": "to organize",
+      "tr": "düzenlemek",
+      "pos": "v",
+      "ipa": "[dyzænlæmæk]"
+    },
+    {
+      "en": "equator",
+      "tr": "ekvator",
+      "pos": "n",
+      "ipa": "[ækvator]",
+      "role": "place"
+    },
+    {
+      "en": "disaster",
+      "tr": "felaket",
+      "pos": "n",
+      "ipa": "[fæʎakæt]"
+    },
+    {
+      "en": "cup (of coffee, etc.)",
+      "tr": "fincan",
+      "pos": "n",
+      "ipa": "[finʤan]",
+      "role": "object"
+    },
+    {
+      "en": "excursion, guided",
+      "tr": "gezi",
+      "pos": "n",
+      "ipa": "[gæzi]",
+      "role": "place"
+    },
+    {
+      "en": "wrestling",
+      "tr": "güreş",
+      "pos": "n",
+      "ipa": "[gyræʃ]"
+    },
+    {
+      "en": "noisy",
+      "tr": "gürültülü",
+      "pos": "adj",
+      "ipa": "[gyryltyly]"
+    },
+    {
+      "en": "cow",
+      "tr": "inek",
+      "pos": "n",
+      "ipa": "[inæk]",
+      "role": "animal"
+    },
+    {
+      "en": "Cairo",
+      "tr": "kahire",
+      "pos": "n",
+      "ipa": "[kahiræ]",
+      "role": "place"
+    },
+    {
+      "en": "church",
+      "tr": "kilise",
+      "pos": "n",
+      "ipa": "[kilisæ]",
+      "role": "place"
+    },
+    {
+      "en": "fracture",
+      "tr": "kırık",
+      "pos": "n",
+      "ipa": "[kirik], [fraktyr]",
+      "alts": [
+        "fraktür"
+      ]
+    },
+    {
+      "en": "labyrinth",
+      "tr": "labirent",
+      "pos": "n",
+      "ipa": "[labirænt]"
+    },
+    {
+      "en": "stairs (stairway)",
+      "tr": "merdiven",
+      "pos": "n",
+      "ipa": "[mærdivæn]"
+    },
+    {
+      "en": "fashion",
+      "tr": "moda",
+      "pos": "n",
+      "ipa": "[moda]"
+    },
+    {
+      "en": "musician",
+      "tr": "müzisyen",
+      "pos": "n",
+      "ipa": "[myzisʲæn]",
+      "role": "person"
+    },
+    {
+      "en": "to burst (vi, ab. tube)",
+      "tr": "patlamak",
+      "pos": "v",
+      "ipa": "[patlamak]"
+    },
+    {
+      "en": "popular",
+      "tr": "popüler",
+      "pos": "adj",
+      "ipa": "[popylær]"
+    },
+    {
+      "en": "district, neighborhood",
+      "tr": "semt",
+      "pos": "n",
+      "ipa": "[sæmt]"
+    },
+    {
+      "en": "year",
+      "tr": "sene",
+      "pos": "n",
+      "ipa": "[jıl], [sænæ]",
+      "alts": [
+        "sene"
+      ]
+    },
+    {
+      "en": "synagogue",
+      "tr": "sinagog",
+      "pos": "n",
+      "ipa": "[sinagog]",
+      "role": "place"
+    },
+    {
+      "en": "Singapore",
+      "tr": "singapur",
+      "pos": "n",
+      "ipa": "[siŋapur]",
+      "role": "place"
+    },
+    {
+      "en": "trade",
+      "tr": "ticaret",
+      "pos": "n",
+      "ipa": "[satıʃ], [tiʤaræt]",
+      "alts": [
+        "ticaret"
+      ]
+    },
+    {
+      "en": "tractor",
+      "tr": "traktör",
+      "pos": "n",
+      "ipa": "[traktør]",
+      "role": "place"
+    },
+    {
+      "en": "train",
+      "tr": "tren",
+      "pos": "n",
+      "ipa": "[træn]",
+      "role": "object"
+    },
+    {
+      "en": "tsunami",
+      "tr": "tsunami",
+      "pos": "n",
+      "ipa": "[ʦunami]",
+      "role": "place"
+    },
+    {
+      "en": "bobsled",
+      "tr": "yarış",
+      "pos": "n",
+      "ipa": "[bobslæj], [jarıʃ kızaı]",
+      "alts": [
+        "yarış"
+      ]
+    },
+    {
+      "en": "peak",
+      "tr": "zirve",
+      "pos": "n",
+      "ipa": "[doruk], [zirvæ]",
+      "alts": [
+        "zirve"
+      ],
+      "role": "place"
+    },
+    {
+      "en": "stockings (thigh highs)",
+      "tr": "çorap",
+      "pos": "n",
+      "ipa": "[ʧorap]",
+      "role": "object"
+    },
+    {
+      "en": "German (language)",
+      "tr": "almanca",
+      "pos": "n",
+      "ipa": "[almanʤa]"
+    },
+    {
+      "en": "lover",
+      "tr": "aşık",
+      "pos": "n",
+      "ipa": "[aʃık]"
+    },
+    {
+      "en": "ballet",
+      "tr": "bale",
+      "pos": "n",
+      "ipa": "[balæ]",
+      "role": "place"
+    },
+    {
+      "en": "simple (easy)",
+      "tr": "basit",
+      "pos": "n",
+      "ipa": "[basit]"
+    },
+    {
+      "en": "lucky",
+      "tr": "başarılı",
+      "pos": "n",
+      "ipa": "[baʃarılı]"
+    },
+    {
+      "en": "fifth",
+      "tr": "beşinci",
+      "pos": "adj",
+      "ipa": "[bæʃinʤi]"
+    },
+    {
+      "en": "scholarship",
+      "tr": "burs",
+      "pos": "n",
+      "ipa": "[burs]",
+      "role": "place"
+    },
+    {
+      "en": "lecture hall, room",
+      "tr": "dersane",
+      "pos": "n",
+      "ipa": "[dærsanæ]",
+      "role": "place"
+    },
+    {
+      "en": "firm",
+      "tr": "firma",
+      "pos": "n",
+      "ipa": "[firma]"
+    },
+    {
+      "en": "anecdote",
+      "tr": "fıkra",
+      "pos": "n",
+      "ipa": "[fıkra]"
+    },
+    {
+      "en": "secret",
+      "tr": "gizli",
+      "pos": "adj",
+      "ipa": "[gizli]"
+    },
+    {
+      "en": "to get sick",
+      "tr": "hastalanmak",
+      "pos": "v",
+      "ipa": "[hastalanmak]"
+    },
+    {
+      "en": "to found",
+      "tr": "kurmak",
+      "pos": "v",
+      "ipa": "[kurmak]"
+    },
+    {
+      "en": "interview",
+      "tr": "mülakat",
+      "pos": "n",
+      "ipa": "[myʎakat]"
+    },
+    {
+      "en": "camera lens",
+      "tr": "objektif",
+      "pos": "n",
+      "ipa": "[obʒæktif]",
+      "role": "object"
+    },
+    {
+      "en": "log (firewood)",
+      "tr": "odun",
+      "pos": "n",
+      "ipa": "[odun]",
+      "role": "place"
+    },
+    {
+      "en": "role (part)",
+      "tr": "rol",
+      "pos": "n",
+      "ipa": "[roʎ]",
+      "role": "place"
+    },
+    {
+      "en": "trip, voyage",
+      "tr": "seyahat",
+      "pos": "n",
+      "ipa": "[sæjahat]"
+    },
+    {
+      "en": "magic",
+      "tr": "sihirli",
+      "pos": "adj",
+      "ipa": "[sihirli]"
+    },
+    {
+      "en": "broom",
+      "tr": "süpürge",
+      "pos": "n",
+      "ipa": "[sypyrgæ]"
+    },
+    {
+      "en": "to move (to new premises)",
+      "tr": "taşınmak",
+      "pos": "v",
+      "ipa": "[taʃınmak]"
+    },
+    {
+      "en": "supply",
+      "tr": "teklif",
+      "pos": "n",
+      "ipa": "[tæklif]"
+    },
+    {
+      "en": "cable, wire (electric ~)",
+      "tr": "tel",
+      "pos": "n",
+      "ipa": "[tæʎ]"
+    },
+    {
+      "en": "flight",
+      "tr": "uçuş",
+      "pos": "n",
+      "ipa": "[uʧuʃ], [sæfær]",
+      "alts": [
+        "sefer"
+      ],
+      "role": "place"
+    },
+    {
+      "en": "to arrive",
+      "tr": "varmak",
+      "pos": "v",
+      "ipa": "[varmak]"
+    },
+    {
+      "en": "notice (written text)",
+      "tr": "yazı",
+      "pos": "n",
+      "ipa": "[jazı]"
+    },
+    {
+      "en": "manager (director)",
+      "tr": "yönetici",
+      "pos": "n",
+      "ipa": "[jonætiʤi]"
+    },
+    {
+      "en": "century",
+      "tr": "yüzyıl",
+      "pos": "n",
+      "ipa": "[juz jıl]"
+    },
+    {
+      "en": "visit",
+      "tr": "ziyaret",
+      "pos": "n",
+      "ipa": "[zijaræt]"
+    },
+    {
+      "en": "fork",
+      "tr": "çatal",
+      "pos": "n",
+      "ipa": "[ʧatal]",
+      "role": "object"
+    },
+    {
+      "en": "lucky (fortunate)",
+      "tr": "şanslı",
+      "pos": "n",
+      "ipa": "[ʃanslı]"
+    },
+    {
+      "en": "demand (request)",
+      "tr": "istek",
+      "pos": "n",
+      "ipa": "[riʤa], [istæk]",
+      "alts": [
+        "istek"
+      ]
+    },
+    {
+      "en": "to be furious",
+      "tr": "kızmak",
+      "pos": "v",
+      "ipa": "[kızmak]"
+    },
+    {
+      "en": "umbrella",
+      "tr": "şemsiye",
+      "pos": "n",
+      "ipa": "[ʃæmsijæ]",
+      "role": "object"
+    },
+    {
+      "en": "palm",
+      "tr": "avuç",
+      "pos": "n",
+      "ipa": "[avuʧ]"
+    },
+    {
+      "en": "kilogram",
+      "tr": "kilogram",
+      "pos": "n",
+      "ipa": "[kilogram]"
+    },
+    {
+      "en": "liter",
+      "tr": "litre",
+      "pos": "n",
+      "ipa": "[litræ]"
+    },
+    {
+      "en": "sour cherry",
+      "tr": "vişne",
+      "pos": "n",
+      "ipa": "[viʃnæ]",
+      "role": "food"
+    },
+    {
+      "en": "ice-cream",
+      "tr": "dondurma",
+      "pos": "n",
+      "ipa": "[dondurma]",
+      "role": "food"
+    },
+    {
+      "en": "hazelnut",
+      "tr": "fındık",
+      "pos": "n",
+      "ipa": "[fındık]",
+      "role": "food"
+    },
+    {
+      "en": "beefsteak",
+      "tr": "biftek",
+      "pos": "n",
+      "ipa": "[biftæk]",
+      "role": "food"
+    },
+    {
+      "en": "to meet",
+      "tr": "karşılaşmak",
+      "pos": "v",
+      "ipa": "[karʃılaʃmak]"
+    },
+    {
+      "en": "warning (caution)",
+      "tr": "uyarı",
+      "pos": "n",
+      "ipa": "[ujarı]"
+    },
+    {
+      "en": "or",
+      "tr": "veya",
+      "pos": "n",
+      "ipa": "[væja]"
+    },
+    {
+      "en": "caring",
+      "tr": "dikkatli",
+      "pos": "n",
+      "ipa": "[dikkatli]"
+    },
+    {
+      "en": "reliable",
+      "tr": "güvenilir",
+      "pos": "n",
+      "ipa": "[gyvænilir]"
+    },
+    {
+      "en": "to boil",
+      "tr": "kaynatmak",
+      "pos": "v",
+      "ipa": "[kajnatmak]"
+    },
+    {
+      "en": "to grate",
+      "tr": "rendelemek",
+      "pos": "v",
+      "ipa": "[rændælæmæk]"
+    },
+    {
+      "en": "to shuffle (cards)",
+      "tr": "karıştırmak",
+      "pos": "v",
+      "ipa": "[karıʃtırmak]"
+    },
+    {
+      "en": "to fry",
+      "tr": "kızartmak",
+      "pos": "v",
+      "ipa": "[kızartmak]"
+    },
+    {
+      "en": "diet",
+      "tr": "diyet",
+      "pos": "n",
+      "ipa": "[ræʒim], [dijæt]",
+      "alts": [
+        "diyet"
+      ]
+    },
+    {
+      "en": "colander",
+      "tr": "süzgeç",
+      "pos": "n",
+      "ipa": "[syzgæʧ]",
+      "role": "place"
+    },
+    {
+      "en": "sandwich (bread)",
+      "tr": "sandviç",
+      "pos": "n",
+      "ipa": "[sandviʧ]",
+      "role": "food"
+    },
+    {
+      "en": "period, half",
+      "tr": "yarı",
+      "pos": "n",
+      "ipa": "[jarı]"
+    },
+    {
+      "en": "cake",
+      "tr": "kek",
+      "pos": "n",
+      "ipa": "[kæk], [pasta]",
+      "alts": [
+        "pasta"
+      ],
+      "role": "food"
+    },
+    {
+      "en": "liquid (fluid)",
+      "tr": "sıvı",
+      "pos": "n",
+      "ipa": "[sıvı]"
+    },
+    {
+      "en": "decision",
+      "tr": "karar",
+      "pos": "n",
+      "ipa": "[karar]"
+    },
+    {
+      "en": "nominal case",
+      "tr": "hal",
+      "pos": "n",
+      "ipa": "[haʎ]"
+    },
+    {
+      "en": "with ice",
+      "tr": "buzlu",
+      "pos": "n",
+      "ipa": "[buzlu]",
+      "role": "food"
+    },
+    {
+      "en": "to lentil",
+      "tr": "mercimek",
+      "pos": "v",
+      "ipa": "[mærʤimæk]"
+    },
+    {
+      "en": "cucumber",
+      "tr": "salatalık",
+      "pos": "n",
+      "ipa": "[salatalık]",
+      "role": "food"
+    },
+    {
+      "en": "herdsman",
+      "tr": "çoban",
+      "pos": "n",
+      "ipa": "[ʧoban]",
+      "role": "place"
+    },
+    {
+      "en": "onion",
+      "tr": "soğan",
+      "pos": "n",
+      "ipa": "[soan]",
+      "role": "food"
+    },
+    {
+      "en": "radish",
+      "tr": "turp",
+      "pos": "n",
+      "ipa": "[turp]",
+      "role": "food"
+    },
+    {
+      "en": "partner",
+      "tr": "ortak",
+      "pos": "n",
+      "ipa": "[ortak]",
+      "role": "person"
+    },
+    {
+      "en": "leaf",
+      "tr": "yaprak",
+      "pos": "n",
+      "ipa": "[japrak]"
+    },
+    {
+      "en": "sideburns",
+      "tr": "favori",
+      "pos": "n",
+      "ipa": "[favori]"
+    },
+    {
+      "en": "paint",
+      "tr": "boya",
+      "pos": "n",
+      "ipa": "[boja]"
+    },
+    {
+      "en": "non-alcoholic",
+      "tr": "alkolsüz",
+      "pos": "adj",
+      "ipa": "[alkoʎsyz]"
+    },
+    {
+      "en": "balance (of situation)",
+      "tr": "denge",
+      "pos": "n",
+      "ipa": "[dæŋæ]"
+    },
+    {
+      "en": "opposite",
+      "tr": "zıt",
+      "pos": "adj",
+      "ipa": "[zıt]"
+    },
+    {
+      "en": "homeless, bum",
+      "tr": "evsiz",
+      "pos": "n",
+      "ipa": "[ævsiz]",
+      "role": "place"
+    },
+    {
+      "en": "cloudy",
+      "tr": "bulutlu",
+      "pos": "adj",
+      "ipa": "[bulutlu]"
+    },
+    {
+      "en": "cloudless (sky)",
+      "tr": "bulutsuz",
+      "pos": "n",
+      "ipa": "[buluʦuz]"
+    },
+    {
+      "en": "dirty (not clean)",
+      "tr": "kirli",
+      "pos": "n",
+      "ipa": "[kirli]"
+    },
+    {
+      "en": "terrace (patio)",
+      "tr": "teras",
+      "pos": "n",
+      "ipa": "[tæras]",
+      "role": "place"
+    },
+    {
+      "en": "check out, cash desk",
+      "tr": "kasa",
+      "pos": "n",
+      "ipa": "[kasa]"
+    },
+    {
+      "en": "to change (one's clothes)",
+      "tr": "değişmek",
+      "pos": "v",
+      "ipa": "[dæiʃmæk]"
+    },
+    {
+      "en": "furniture",
+      "tr": "mobilya",
+      "pos": "n",
+      "ipa": "[mobiʎja]",
+      "role": "object"
+    },
+    {
+      "en": "practice",
+      "tr": "pratik",
+      "pos": "n",
+      "ipa": "[pratik]"
+    },
+    {
+      "en": "catalog",
+      "tr": "katalog",
+      "pos": "n",
+      "ipa": "[katalog]",
+      "role": "place"
+    },
+    {
+      "en": "safe (not dangerous)",
+      "tr": "güvenli",
+      "pos": "n",
+      "ipa": "[gyvænli]"
+    },
+    {
+      "en": "SALE",
+      "tr": "ucuzluk",
+      "pos": "n",
+      "ipa": "[uʤuzluk]"
+    },
+    {
+      "en": "body",
+      "tr": "vücut",
+      "pos": "n",
+      "ipa": "[vyʤut]"
+    },
+    {
+      "en": "guarantee",
+      "tr": "garanti",
+      "pos": "n",
+      "ipa": "[garanti]"
+    },
+    {
+      "en": "document",
+      "tr": "belge",
+      "pos": "n",
+      "ipa": "[bæʎgæ]"
+    },
+    {
+      "en": "traveler",
+      "tr": "gezgin",
+      "pos": "n",
+      "ipa": "[gæzgin]"
+    },
+    {
+      "en": "habit (custom)",
+      "tr": "alışkanlık",
+      "pos": "n",
+      "ipa": "[alıʃkanlık]"
+    },
+    {
+      "en": "to palate",
+      "tr": "damak",
+      "pos": "v",
+      "ipa": "[damak]"
+    },
+    {
+      "en": "civilization",
+      "tr": "uygarlık",
+      "pos": "n",
+      "ipa": "[ujgarlık]"
+    },
+    {
+      "en": "huge",
+      "tr": "kocaman",
+      "pos": "adj",
+      "ipa": "[koʤaman]"
+    },
+    {
+      "en": "geography",
+      "tr": "coğrafya",
+      "pos": "n",
+      "ipa": "[ʤorafja]"
+    },
+    {
+      "en": "result",
+      "tr": "sonuç",
+      "pos": "n",
+      "ipa": "[sonuʧ]"
+    },
+    {
+      "en": "salty",
+      "tr": "tuzlu",
+      "pos": "adj",
+      "ipa": "[tuzlu]"
+    },
+    {
+      "en": "to block (road)",
+      "tr": "engellemek",
+      "pos": "v",
+      "ipa": "[æŋællæmæk]"
+    },
+    {
+      "en": "bacterium",
+      "tr": "bakteri",
+      "pos": "n",
+      "ipa": "[baktæri]"
+    },
+    {
+      "en": "microbe",
+      "tr": "mikrop",
+      "pos": "n",
+      "ipa": "[mikrop]"
+    },
+    {
+      "en": "to kill",
+      "tr": "öldürmek",
+      "pos": "v",
+      "ipa": "[øldyrmæk]"
+    },
+    {
+      "en": "way (means, method)",
+      "tr": "usul",
+      "pos": "n",
+      "ipa": "[usuʎ]"
+    },
+    {
+      "en": "raw (uncooked)",
+      "tr": "çiğ",
+      "pos": "n",
+      "ipa": "[ʧi:]"
+    },
+    {
+      "en": "mustard",
+      "tr": "hardal",
+      "pos": "n",
+      "ipa": "[hardal]",
+      "role": "food"
+    },
+    {
+      "en": "spaghetti",
+      "tr": "spagetti",
+      "pos": "n",
+      "ipa": "[spagætti]",
+      "role": "food"
+    },
+    {
+      "en": "land mine",
+      "tr": "mayın",
+      "pos": "n",
+      "ipa": "[majın]"
+    },
+    {
+      "en": "bottle",
+      "tr": "şişe",
+      "pos": "n",
+      "ipa": "[ʃiʃæ]",
+      "role": "object"
+    },
+    {
+      "en": "eggplant",
+      "tr": "patlıcan",
+      "pos": "n",
+      "ipa": "[patlıʤan]",
+      "role": "food"
+    },
+    {
+      "en": "to count",
+      "tr": "saymak",
+      "pos": "v",
+      "ipa": "[sajmak]"
+    },
+    {
+      "en": "to fall",
+      "tr": "düşmek",
+      "pos": "v",
+      "ipa": "[dyʃmæk]"
+    },
+    {
+      "en": "visibility",
+      "tr": "görüş",
+      "pos": "n",
+      "ipa": "[gøryʃ]"
+    },
+    {
+      "en": "to debate",
+      "tr": "tartışmak",
+      "pos": "v",
+      "ipa": "[tartıʃmak]"
+    },
+    {
+      "en": "frying pan",
+      "tr": "tava",
+      "pos": "n",
+      "ipa": "[tava]",
+      "role": "place"
+    },
+    {
+      "en": "oven",
+      "tr": "fırın",
+      "pos": "n",
+      "ipa": "[fırın]",
+      "role": "place"
+    },
+    {
+      "en": "saucepan",
+      "tr": "tencere",
+      "pos": "n",
+      "ipa": "[tænʤæræ]",
+      "role": "object"
+    },
+    {
+      "en": "boxing",
+      "tr": "boks",
+      "pos": "n",
+      "ipa": "[boks]"
+    },
+    {
+      "en": "justice (fairness)",
+      "tr": "adalet",
+      "pos": "n",
+      "ipa": "[adalæt]"
+    },
+    {
+      "en": "alarm (warning)",
+      "tr": "alarm",
+      "pos": "n",
+      "ipa": "[aʎarm]"
+    },
+    {
+      "en": "God",
+      "tr": "allah",
+      "pos": "n",
+      "ipa": "[allah]"
+    },
+    {
+      "en": "city hall",
+      "tr": "belediye",
+      "pos": "n",
+      "ipa": "[bælædijæ]",
+      "role": "place"
+    },
+    {
+      "en": "memory",
+      "tr": "bellek",
+      "pos": "n",
+      "ipa": "[bællæk]",
+      "role": "object"
+    },
+    {
+      "en": "to paint",
+      "tr": "boyamak",
+      "pos": "v",
+      "ipa": "[bojamak]"
+    },
+    {
+      "en": "to behave",
+      "tr": "davranmak",
+      "pos": "v",
+      "ipa": "[davranmak]"
+    },
+    {
+      "en": "steering wheel",
+      "tr": "direksiyon",
+      "pos": "n",
+      "ipa": "[diræksʲon]"
+    },
+    {
+      "en": "diesel",
+      "tr": "dizel",
+      "pos": "adj",
+      "ipa": "[dizæl]"
+    },
+    {
+      "en": "peak",
+      "tr": "doruk",
+      "pos": "n",
+      "ipa": "[doruk], [zirvæ]",
+      "alts": [
+        "zirve"
+      ],
+      "role": "place"
+    },
+    {
+      "en": "currency (foreign ~)",
+      "tr": "döviz",
+      "pos": "n",
+      "ipa": "[døviz]"
+    },
+    {
+      "en": "straight",
+      "tr": "düz",
+      "pos": "adj",
+      "ipa": "[dyz]"
+    },
+    {
+      "en": "crew",
+      "tr": "ekip",
+      "pos": "n",
+      "ipa": "[ækip]"
+    },
+    {
+      "en": "safety",
+      "tr": "emniyet",
+      "pos": "n",
+      "ipa": "[æmnijæt]"
+    },
+    {
+      "en": "brunet",
+      "tr": "esmer",
+      "pos": "n",
+      "ipa": "[æsmær]",
+      "role": "person"
+    },
+    {
+      "en": "to break in (horse)",
+      "tr": "eğitmek",
+      "pos": "v",
+      "ipa": "[æitmæk], [tærbijæ ætmæk]",
+      "alts": [
+        "terbiye etmek"
+      ]
+    },
+    {
+      "en": "faculty (section)",
+      "tr": "fakülte",
+      "pos": "n",
+      "ipa": "[fakyʎtæ]",
+      "role": "place"
+    },
+    {
+      "en": "background (green ~)",
+      "tr": "fon",
+      "pos": "n",
+      "ipa": "[fon]"
+    },
+    {
+      "en": "gas",
+      "tr": "gaz",
+      "pos": "n",
+      "ipa": "[gaz]",
+      "role": "place"
+    },
+    {
+      "en": "flight delay",
+      "tr": "gecikme",
+      "pos": "n",
+      "ipa": "[gæʤikmæ]",
+      "role": "place"
+    },
+    {
+      "en": "necessary",
+      "tr": "gerekli",
+      "pos": "adj",
+      "ipa": "[gærækli]"
+    },
+    {
+      "en": "flu, influenza",
+      "tr": "grip",
+      "pos": "n",
+      "ipa": "[grip]"
+    },
+    {
+      "en": "customs",
+      "tr": "gümrük",
+      "pos": "n",
+      "ipa": "[gymryk]"
+    },
+    {
+      "en": "strength",
+      "tr": "güç",
+      "pos": "n",
+      "ipa": "[gyʧ]",
+      "role": "person"
+    },
+    {
+      "en": "strong",
+      "tr": "güçlü",
+      "pos": "adj",
+      "ipa": "[gyʧly]"
+    },
+    {
+      "en": "miss",
+      "tr": "hanımefendi",
+      "pos": "n",
+      "ipa": "[hanımæfændi]",
+      "role": "person"
+    },
+    {
+      "en": "damage",
+      "tr": "hasar",
+      "pos": "n",
+      "ipa": "[hasar]"
+    },
+    {
+      "en": "hepatitis",
+      "tr": "hepatit",
+      "pos": "n",
+      "ipa": "[hæpatit]"
+    },
+    {
+      "en": "permission",
+      "tr": "izin",
+      "pos": "n",
+      "ipa": "[izin]"
+    },
+    {
+      "en": "quality",
+      "tr": "kalite",
+      "pos": "n",
+      "ipa": "[kalitæ]"
+    },
+    {
+      "en": "calorie",
+      "tr": "kalori",
+      "pos": "n",
+      "ipa": "[kalori]"
+    },
+    {
+      "en": "blood",
+      "tr": "kan",
+      "pos": "n",
+      "ipa": "[kan]"
+    },
+    {
+      "en": "doorman",
+      "tr": "kapıcı",
+      "pos": "n",
+      "ipa": "[kapıʤı]",
+      "role": "place"
+    },
+    {
+      "en": "muscle",
+      "tr": "kas",
+      "pos": "n",
+      "ipa": "[kas]"
+    },
+    {
+      "en": "bone",
+      "tr": "kemik",
+      "pos": "n",
+      "ipa": "[kæmik]"
+    },
+    {
+      "en": "Certainly!",
+      "tr": "kesinlikle",
+      "pos": "phrase",
+      "ipa": "[kæsinliktæ]"
+    },
+    {
+      "en": "rental",
+      "tr": "kira",
+      "pos": "n",
+      "ipa": "[kira]"
+    },
+    {
+      "en": "to rent (sth from sb)",
+      "tr": "kiralamak",
+      "pos": "v",
+      "ipa": "[kiralamak]"
+    },
+    {
+      "en": "dried",
+      "tr": "kuru",
+      "pos": "adj",
+      "ipa": "[kuru]"
+    },
+    {
+      "en": "clothes",
+      "tr": "kıyafet",
+      "pos": "n",
+      "ipa": "[æʎbisæ], [kıjafæt]",
+      "alts": [
+        "kıyafet"
+      ],
+      "role": "object"
+    },
+    {
+      "en": "national",
+      "tr": "milli",
+      "pos": "adj",
+      "ipa": "[milli]"
+    },
+    {
+      "en": "rice, pilaf",
+      "tr": "pilav",
+      "pos": "n",
+      "ipa": "[pilav]"
+    },
+    {
+      "en": "portion",
+      "tr": "porsiyon",
+      "pos": "n",
+      "ipa": "[porsijon]",
+      "role": "food"
+    },
+    {
+      "en": "mail (letters, etc.)",
+      "tr": "posta",
+      "pos": "n",
+      "ipa": "[posta]"
+    },
+    {
+      "en": "exposure time",
+      "tr": "poz",
+      "pos": "n",
+      "ipa": "[poz]",
+      "role": "object"
+    },
+    {
+      "en": "bonus (money)",
+      "tr": "prim",
+      "pos": "n",
+      "ipa": "[prim]"
+    },
+    {
+      "en": "beard",
+      "tr": "sakal",
+      "pos": "n",
+      "ipa": "[sakal]"
+    },
+    {
+      "en": "to avoid (danger, task)",
+      "tr": "sakınmak",
+      "pos": "v",
+      "ipa": "[sakınmak]"
+    },
+    {
+      "en": "blond",
+      "tr": "sarışın",
+      "pos": "n",
+      "ipa": "[sarıʃın]",
+      "role": "person"
+    },
+    {
+      "en": "standard",
+      "tr": "standart",
+      "pos": "adj",
+      "ipa": "[standart]"
+    },
+    {
+      "en": "supposition",
+      "tr": "tahmin",
+      "pos": "n",
+      "ipa": "[tahmin]"
+    },
+    {
+      "en": "reinforcement (of army)",
+      "tr": "takviye",
+      "pos": "n",
+      "ipa": "[takvijæ]"
+    },
+    {
+      "en": "schedule",
+      "tr": "tarife",
+      "pos": "n",
+      "ipa": "[tarifæ]"
+    },
+    {
+      "en": "sum, total",
+      "tr": "toplam",
+      "pos": "n",
+      "ipa": "[toplam]"
+    },
+    {
+      "en": "whole (entire, complete)",
+      "tr": "tüm",
+      "pos": "n",
+      "ipa": "[tym], [bytyn]",
+      "alts": [
+        "bütün"
+      ]
+    },
+    {
+      "en": "convenient",
+      "tr": "uygun",
+      "pos": "adj",
+      "ipa": "[ujgun]"
+    },
+    {
+      "en": "sleep, sleeping",
+      "tr": "uyku",
+      "pos": "n",
+      "ipa": "[ujku]"
+    },
+    {
+      "en": "tax",
+      "tr": "vergi",
+      "pos": "n",
+      "ipa": "[værgi]",
+      "role": "object"
+    },
+    {
+      "en": "visa",
+      "tr": "vize",
+      "pos": "n",
+      "ipa": "[vizæ]"
+    },
+    {
+      "en": "yen",
+      "tr": "yen",
+      "pos": "n",
+      "ipa": "[jæn]",
+      "role": "object"
+    },
+    {
+      "en": "moss",
+      "tr": "yosun",
+      "pos": "n",
+      "ipa": "[josun]",
+      "role": "place"
+    },
+    {
+      "en": "altitude",
+      "tr": "yükseklik",
+      "pos": "n",
+      "ipa": "[juksæklik]"
+    },
+    {
+      "en": "to tower (over )",
+      "tr": "yükselmek",
+      "pos": "v",
+      "ipa": "[juksæʎmæk]"
+    },
+    {
+      "en": "pneumonia",
+      "tr": "zatürree",
+      "pos": "n",
+      "ipa": "[zatyræ]"
+    },
+    {
+      "en": "rich",
+      "tr": "zengin",
+      "pos": "adj",
+      "ipa": "[zæŋin]"
+    },
+    {
+      "en": "in advance (beforehand)",
+      "tr": "önceden",
+      "pos": "n",
+      "ipa": "[ønʤædæn]"
+    },
+    {
+      "en": "property (quality)",
+      "tr": "özellik",
+      "pos": "n",
+      "ipa": "[øzællik]"
+    },
+    {
+      "en": "good luck",
+      "tr": "şans",
+      "pos": "n",
+      "ipa": "[ʃans]"
+    },
+    {
+      "en": "chief (boss)",
+      "tr": "şef",
+      "pos": "n",
+      "ipa": "[ʃæf]",
+      "role": "person"
+    },
+    {
+      "en": "candidate",
+      "tr": "aday",
+      "pos": "n",
+      "ipa": "[adaj]"
+    },
+    {
+      "en": "to score",
+      "tr": "atmak",
+      "pos": "v",
+      "ipa": "[atmak]"
+    },
+    {
+      "en": "headline",
+      "tr": "başlık",
+      "pos": "n",
+      "ipa": "[baʃlık]"
+    },
+    {
+      "en": "branch",
+      "tr": "dal",
+      "pos": "n",
+      "ipa": "[dal]",
+      "role": "place"
+    },
+    {
+      "en": "straight (directly)",
+      "tr": "dosdoğru",
+      "pos": "n",
+      "ipa": "[dosdo:ru]"
+    },
+    {
+      "en": "feeling (emotion)",
+      "tr": "duygu",
+      "pos": "n",
+      "ipa": "[dujgu]"
+    },
+    {
+      "en": "enemy",
+      "tr": "düşman",
+      "pos": "adj",
+      "ipa": "[dyʃman]"
+    },
+    {
+      "en": "marriage (state)",
+      "tr": "evlilik",
+      "pos": "n",
+      "ipa": "[ævlilik]"
+    },
+    {
+      "en": "fact",
+      "tr": "gerçek",
+      "pos": "n",
+      "ipa": "[gærʧæk]"
+    },
+    {
+      "en": "to take away",
+      "tr": "götürmek",
+      "pos": "v",
+      "ipa": "[gøtyrmæk]"
+    },
+    {
+      "en": "migration",
+      "tr": "göç",
+      "pos": "n",
+      "ipa": "[gøʧ]",
+      "role": "place"
+    },
+    {
+      "en": "security",
+      "tr": "güvenlik",
+      "pos": "n",
+      "ipa": "[gyvænlik]",
+      "role": "place"
+    },
+    {
+      "en": "to remind of",
+      "tr": "hatırlatmak",
+      "pos": "v",
+      "ipa": "[hatırlatmak]"
+    },
+    {
+      "en": "to feel",
+      "tr": "hissetmek",
+      "pos": "v",
+      "ipa": "[hissætmæk]"
+    },
+    {
+      "en": "chambermaid",
+      "tr": "hizmetçi",
+      "pos": "n",
+      "ipa": "[hizmæʧi]",
+      "role": "person"
+    },
+    {
+      "en": "speed",
+      "tr": "hız",
+      "pos": "n",
+      "ipa": "[hız]"
+    },
+    {
+      "en": "hero",
+      "tr": "kahraman",
+      "pos": "n",
+      "ipa": "[kahraman]"
+    },
+    {
+      "en": "spouse (wife)",
+      "tr": "karı",
+      "pos": "n",
+      "ipa": "[karı]",
+      "role": "person"
+    },
+    {
+      "en": "cashier (ticket seller)",
+      "tr": "kasiyer",
+      "pos": "n",
+      "ipa": "[kasijær]"
+    },
+    {
+      "en": "violin",
+      "tr": "keman",
+      "pos": "n",
+      "ipa": "[kæman]"
+    },
+    {
+      "en": "spouse, partner",
+      "tr": "koca",
+      "pos": "n",
+      "ipa": "[æʃ], [koʤa]",
+      "alts": [
+        "koca"
+      ],
+      "role": "person"
+    },
+    {
+      "en": "to make easier",
+      "tr": "kolaylaştırmak",
+      "pos": "v",
+      "ipa": "[kolajlaʃtırmak]"
+    },
+    {
+      "en": "to have а fracture",
+      "tr": "kırılmak",
+      "pos": "v",
+      "ipa": "[kırılmak]"
+    },
+    {
+      "en": "busy",
+      "tr": "meşgul",
+      "pos": "adj",
+      "ipa": "[mæʃguʎ]"
+    },
+    {
+      "en": "stop, halt (in journey)",
+      "tr": "mola",
+      "pos": "n",
+      "ipa": "[mola]"
+    },
+    {
+      "en": "groom",
+      "tr": "nişanlı",
+      "pos": "n",
+      "ipa": "[niʃanlı]"
+    },
+    {
+      "en": "princess",
+      "tr": "prenses",
+      "pos": "n",
+      "ipa": "[prænsæs]"
+    },
+    {
+      "en": "robot",
+      "tr": "robot",
+      "pos": "n",
+      "ipa": "[robot]",
+      "role": "object"
+    },
+    {
+      "en": "consent (agreement)",
+      "tr": "rıza",
+      "pos": "n",
+      "ipa": "[rıza]"
+    },
+    {
+      "en": "to hide",
+      "tr": "saklanmak",
+      "pos": "v",
+      "ipa": "[saklanmak]"
+    },
+    {
+      "en": "sleepless",
+      "tr": "uykusuz",
+      "pos": "adj",
+      "ipa": "[ujkusuz]"
+    },
+    {
+      "en": "writer",
+      "tr": "yazar",
+      "pos": "n",
+      "ipa": "[jazar]",
+      "role": "person"
+    },
+    {
+      "en": "lily",
+      "tr": "zambak",
+      "pos": "n",
+      "ipa": "[zambak]"
+    },
+    {
+      "en": "EXIT",
+      "tr": "çıkış",
+      "pos": "n",
+      "ipa": "[ʧıkıʃ]"
+    },
+    {
+      "en": "short story",
+      "tr": "öykü",
+      "pos": "n",
+      "ipa": "[øjky]"
+    }
+  ]
+}
